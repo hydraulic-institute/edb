@@ -1,8 +1,9 @@
-Pipe Material,Typical C,Range
-Asbestos Cement,140,
-Cast Iron,130,130-140
-"PVC, HDPE",140,135-150
-Fiber Glass Pipe (FRP),150,
-Cement Mortar Lined Ductile Iron or Steel,140,120-145
-New Cast Iron or Welded Steel (unlined),120,100-140
-Concrete,120,130-140
+,text,numeric,numeric
+heading,Pipe Material,Typical C,Range
+data,Asbestos Cement,140,
+data,Cast Iron,130,130-140
+data,"PVC, HDPE",140,135-150
+data,Fiber Glass Pipe (FRP),150,
+data,Cement Mortar Lined Ductile Iron or Steel,140,120-145
+data,New Cast Iron or Welded Steel (unlined),120,100-140
+data,Concrete,120,130-140

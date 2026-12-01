@@ -133,13 +133,13 @@ In addition to the Darcy Weisbach equation, the Hazen Williams equation is also 
 =+=
 <span class= equation-label >(Eq. 3.A.7)</span>
 [units=us]
-$$v = 1.318 · C · R<sup>0.63</sup> · S<sup>0.54</sup>$$
+v = 1.318 · C · R<sup>0.63</sup> · S<sup>0.54</sup>
 =+=
 
 =+=
 <span class= equation-label >(Eq. 3.A.7)</span>
 [units=metric]
-$$v = 0.849 · C · R<sup>0.63</sup> · S<sup>0.54</sup>$$
+v = 0.849 · C · R<sup>0.63</sup> · S<sup>0.54</sup>
 =+=
 
 where:
@@ -147,7 +147,7 @@ where:
 - v is velocity in <units us="ft/s" metric="m/s"/>
 - C is the Hazen Williams coefficient
 - R is hydraulic radius in <units us="ft" metric="m"/>
-- S is friction slop in <units us="ft/ft" metric="m/m"/>
+- S is friction slope in <units us="ft/ft" metric="m/m"/>
 
 Equation 3.A.7 can be rearranged to solve for head loss (h<sub><i>l</i></sub>) as showin in Equation 3.A.8 considering the following:
 
@@ -157,14 +157,14 @@ Equation 3.A.7 can be rearranged to solve for head loss (h<sub><i>l</i></sub>) a
 
 =+=
 <span class= equation-label >(Eq. 3.A.8)</span>
-[units=us]
-$$h_{l} = {{4.72 · Q<sup>1.852</sup> · L}\over C<sup>1.852</sup> · D<sup>4.87</sup>}
+[units = us]
+$$ h_l = {{4.72 · Q^{1.852} · L} \over {C^{1.852} · D^{4.87}}} $$
 =+=
 
 =+=
 <span class= equation-label >(Eq. 3.A.8)</span>
-[units=metric]
-$$h_{l} = {{10.65 · Q<sup>1.852</sup> · L}\over C<sup>1.852</sup> · D<sup>4.87</sup>}
+[units = metric]
+$$ h_l = {{10.65 · Q^{1.852} · L} \over {C^{1.852} · D^{4.87}}} $$
 =+=
 
 where:
@@ -183,20 +183,20 @@ scrolling: false
 =|=
 <div class="table-label">Tbl. 3.A.2</div>
 
-In addition to Table 3.A.2, AWWA Manual M-11, Steel Pipe – A Guide for Design and Installation for cement mortar lined steel pipe design offers a relationship between C Factors and pipe diameters for water service included as Equations 3.A.9 and 3.A.10 for new mortar lined steel pipe and aged pipes respectively.
+In addition to Table 3.A.2, AWWA Manual M-11, *Steel Pipe: A Guide for Design and Installation* for cement mortar lined steel pipe design offers a relationship between C Factors and pipe diameters for water service included as Equations 3.A.9 and 3.A.10 for new mortar lined steel pipe and aged pipes respectively.
 
 New mortar lined steel pipe:
 
 =+=
 <span class= equation-label >(Eq. 3.A.9)</span>
 [units=us]
-$$C = 140 + 0.17 · D
+C = 140 + 0.17 · D
 =+=
 
 =+=
 <span class= equation-label >(Eq. 3.A.9)</span>
 [units=metric]
-$$C = 140 + 0.0066929 · D
+C = 140 + 0.0066929 · D
 =+=
 
 where:
@@ -208,13 +208,13 @@ Aged pipe conditions for long term considerations of lining deterioration, slime
 =+=
 <span class= equation-label >(Eq. 3.A.10)</span>
 [units=us]
-$$C = 130 + 0.16 · D
+C = 130 + 0.16 · D
 =+=
 
 =+=
 <span class= equation-label >(Eq. 3.A.10)</span>
 [units=metric]
-$$C = 130 + 0.0062992 · D
+C = 130 + 0.0062992 · D
 =+=
 
 where:
