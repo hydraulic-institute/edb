@@ -38,8 +38,6 @@ Once installed, you can open the `edb` directory.  **Important** - to develop co
 
 Visual Studio Code allows you to open a folder - `edb` - which is the most efficient way of working.  This will give you a side panel on the left side of the screen that you can use to navigate and open any file in the directory structure.  Under the `/source` directory, you should see folders like `01_system-curves` and a number of `.md` files - among other types.  As will be explained below, you will do all of your work by creating and editing `.md` text files and `.csv` data files (for tables and charts).
 
-
-
 ## Python Setup
 
 To build EDB content, you will need Python installed, and you will need to install a series of dependencies.
@@ -51,8 +49,6 @@ Download and install Python version 3.7 or above [here](https://www.python.org/d
 This is because some of the libraries are not available beyond 3.11
 
 During installation, make sure you add Python to your path, and check off the following options:
-
-
 
 After you install Python, close the Command Prompt (if you already have it open) and re-launch it.  Navigate to into the `edb` directory using the `cd` command (`cd C:\projects\edb`).
 
@@ -115,8 +111,6 @@ This builds the EDB content and launches a web server locally on your machine.  
 
 You should see the web site:
 
-
-
 # Creating Content
 
 All content is created in the `/source` directory.  The contents of each of the directories (Topics) includes a top level `index.md` which contains the menu title for the topic. Each topic will contain additional `.md` files which become HTML pages, along with additional data like images and csv file to support the pages.  **Sub-directories in topics are not supported**.
@@ -144,8 +138,6 @@ The following metadata attributes are supported:
 - **author** - optional text to indicate who wrote the page.  Will be injected at the end of the page.
 - **date** - optional date of last update.
 - **description** - meta description used in search engine results.  (`<meta name='description' content='{description}'>`)
-
-
 
 ## Directory (Section Headings)
 
@@ -237,8 +229,6 @@ Special Section
 - Special paragraph
 ```
 
-
-
 ## Page Content
 
 All pages can contain general text.  Text is entered using Markdown, a simplified
@@ -269,8 +259,6 @@ And a numberd list
 It is rendered like this:
 
 ---
-
-
 
 # Heading 1
 
@@ -330,8 +318,6 @@ Here is some sample Markdown text with subscript:
 The US customary symbol N<sub>SS</sub> is sometimes used to designate suction specific speed.
 ```
 
-
-
 #### Special Characters
 
 The `special_characters_code.csv` file has (most) all of the unicode keys for special characters.
@@ -345,8 +331,6 @@ Here is some sample Markdown text with subscript:
 ```
 The following is a rho character: <span>Ρ</span>
 ```
-
-
 
 #### Helpful links:
 
@@ -377,8 +361,6 @@ $$ \Delta h_f = { {fL \over D} * v^2  \over 2g}$$
 
 This block will compile and be typset as the following:
 
-
-
 Equations are displayed in italics when wrapped with `$$`.  To prevent a variable or constant from being italicized, use `\mathrm{<var>}`:
 
 ```
@@ -388,8 +370,6 @@ $$ \mathrm{\Delta} \mathrm{h}_{stat} = (z_{destination} - z_{supply}) + {(p_{des
 ```
 
 This block will compile and be typset as the following:
-
-
 
 #### About LaTeX
 
@@ -405,8 +385,6 @@ You may find the following links instructive - however remember that there is a 
 - [https://en.wikibooks.org/wiki/LaTeX/Mathematics](https://en.wikibooks.org/wiki/LaTeX/Mathematics)
 - [https://www.youtube.com/watch?v=DvDO1mea1w0](https://www.youtube.com/watch?v=DvDO1mea1w0)
 
-
-
 #### Numbered Equations
 
 Often within text content you will want to embed references to equations, figures, calculations, tables, demonstrators etc.  You may apply labels (i.e. Eq. 2.1) to equations by embedding using `<div>` element with class `figure-label`, `equation-label`, `calculation-label`, `demo-label` before, afer or in the first line within the block.  These classes are defined in `style.less`:
@@ -417,8 +395,6 @@ Often within text content you will want to embed references to equations, figure
 $$ \sqrt {x + 9} $$
 =+= 
 ```
-
-
 
 ### Tables
 
@@ -460,15 +436,22 @@ This allows you to select specific columns you've "tagged" in a csv file to disp
 - **wrap_cols: column(s)** -
 Tables by default do not word-wrap cell contents.  If you want to word-wrap a particular column or columns in your table, enter the actual data column numbers (starting at number 1), separated by a comma to force the content in those columns to wrap.
 
-
-
-
 #### Using TAGS for tables
 
 1. Here is an example of using *tags* to select specific columns to display from a csv file.  This way, a csv file can be used for multiple tables as shown in section 04 - Piping Materials.
-  `|= itle: Threaded Steel Pipe Flanges per ASME B16.5 (Class 150, 300) ata-us: flange-16.5-150-300-us.csv ata-metric: flange-16.5-150-300-metric.csv olumn_tags: Th |=`
-  n this example, the columns that will be included will be the ones tagged with 'Th' on the *tags* row in the CSV files.
-  he CSV file(s) can be used for multiple flanges.
+
+```
+=|=
+   title: Threaded Steel Pipe Flanges per ASME B16.5 (Class 150, 300)
+   data-us: flange-16.5-150-300-us.csv
+   data-metric: flange-16.5-150-300-metric.csv
+   fixed-columns: 2
+   column_tags: Th
+=|=
+```
+   
+   In this example, the columns that will be included will be the ones tagged with 'Th' on the *tags* row in the CSV files.
+   he CSV file(s) can be used for multiple flanges.
 
 **Remember, CSV files are not Excel files - which end in a .xlsx extension**.  While it is convenient to edit CSV files in Excel, you must always remember to save as CSV (which have a .csv extension).  When opening a CSV in VSCode or whatever Markdown editor you are using, you will clearly see that CSV means "comman separated values".  CSV files are just straight text files, with rows on each line, columns separated by commas.
 
@@ -482,12 +465,11 @@ The first row contains meta data to describe the column data.  Each column, exce
 
 - **text** - the column data will be formatted as standard text.  Left justified.
 - **numeric** - the column data will be formatted as a number (Right justified).  *Note, the application does not handle specifying decimal places - whatever is written in the CSV file is displayed to the user.*
-- **image::`max-width in pixels`wx`max-height in pixels`h** - the column data contains an image.  The max-width and the max-height must be noted if any size is desired other than the default which is *100wx100h*. 
+- **image::**`max-width in pixels`**wx**`max-height in pixels`**h** - the column data contains an image.  The max-width and the max-height must be noted if any size is desired other than the default which is *100wx100h*.
+
 ```
 Ex:  image::200wx200h
 ```
-
-
 
 #### Row Meta Data - First column of every (other) row
 
@@ -499,8 +481,6 @@ The first column of every row in the CSV file should always contain the followin
     - One thing to note is to make sure the CSV file does NOT have extra empty columns at the end.
 - **tags** - *(OPTIONAL)* The row contains tags (see above).  Columns with no tag or "All" will be included in every table generated.  Columns with "None" will not be included at all.  Otherwise, the tag will be searched in the `tag` row.
 - **data** - The row is interpreted as standard data - not a heading.
-
-
 
 #### Example
 
@@ -539,16 +519,11 @@ data,ASME 16.5,150,1.81,1.88,24.25
 Notice the leading comma - this is because the first column on the first row is blank.  In this case, the first row defines the first column as text data, and the other three as numeric data - which is displayed differently in the HTML.
 
 Each subsequent row is either a heading or data.
-  
 
 ### Scrolling Logos
 
 Scrolling Logos can be placed in any page by using  *custom extension* markdown syntax.  Here is an example of the existing scrolling logos on the Home page.
 Notice the section will be wrapped with horizontal rulers.  
-
-  
-  
-
 
 To include Scrolling Logos on a page, a subfolder under the `source` folder should be created for the logos (ex:  `source/logos`). Once generated, images should be stored in this folder.
 
@@ -560,8 +535,6 @@ To include Scrolling Logos on a page, a subfolder under the `source` folder shou
 - Horizontal resolution:  96 dpi (min) 150dpi (max)
 - Vertical resolution: same as above
 - Bit depth:  24 (min) 32 (max)
-
-
 
 #### Scrolling Images Markdown
 
@@ -580,8 +553,6 @@ footer_style: text-align:left;font-size:smaller;
 - `title_style` - Use standard css styling.  See the example above. 
 - `footer_text` - This is any text desired below the scrolling images.
 - `footer_style` - Use standard css styling.  See the example above.
-
-
 
 ### Definitions and References Tables
 
@@ -603,10 +574,10 @@ The first row must contain Section information as noted in the following bullets
 1. *Column A* should contain a Section Title (*"Hydraulic Institute Reference Standards and Guidelines",  "Pump Types"*, etc) to separate the sections. The Section name will be displayed on the webpage. Please do not put any other information in *Column A* other than a section title.
 2. Continuing on the same row as the Section Title (*Column A*), *Column B* and on should contain that section's table headers.
 3. Any column after *Column B* can contain an image identifier that will be displayed between the Section Header and the table. This column will otherwise be ignored.:
-  - Identify the image with: *"Image?filename.png"* 
-  - If there is no image available, until you have one, please use: *"Image?image_not_available.png"*
-  - To limit the size of the file, *"Image?filename.png?75%"* (100% is default)
-  - The image should be saved to the source section `images` folder.  Ex:  `source/00_introduction-definitions-references/images/filename.png`
+   - Identify the image with: *"Image?filename.png"* 
+   - If there is no image available, until you have one, please use: *"Image?image_not_available.png"*
+   - To limit the size of the file, *"Image?filename.png?75%"* (100% is default)
+   - The image should be saved to the source section `images` folder.  Ex:  `source/00_introduction-definitions-references/images/filename.png`
 4. Any comments should come after the last column of actual data.  The heading for a comment column can be one of: *Comment, Search, or an empty string*.  The first column that matches any of these strings will be ignored and no more columns will be parsed for that section.
 5. Data should follow the Section/Header row and should be aligned underneath the appropriate header title.
 6. To automatically generate a consistent URL for a column, the header for that column should be followed by "::" and then the URL. Insert *"{{REF}}"* into the URL to designate where the column data should be inserted into the URL.  A link will automatically be generated using the data in the column.
@@ -616,13 +587,13 @@ The first row must contain Section information as noted in the following bullets
 
 1. Acronyms and Definitions tables are unique in that page tags are generated for Acronyms and links are generated in the Definitions table that link back to the tags automatically. All notes above in the *"Resources & References Tables"* section apply to this section.
 2. ACRONYMS - *Column A* of the first row will be the section name as noted above. If the title of the section is *"Acronyms"*, the section will be parsed as Acronyms.
-  - *Column B* will be the first heading and should be *"Term"*.  The data under this heading should be an acronym.  The acronym will be linked to the Definition in the 2nd table (below).
-  - *Column C* should be *"Description"* and the data under this heading should spell out the Acronym in *Column B*	
-  - Any other columns after *Column C* should follow the guidelines in *"Resources & References Tables"*.
+   - *Column B* will be the first heading and should be *"Term"*.  The data under this heading should be an acronym.  The acronym will be linked to the Definition in the 2nd table (below).
+   - *Column C* should be *"Description"* and the data under this heading should spell out the Acronym in *Column B*	
+   - Any other columns after *Column C* should follow the guidelines in *"Resources & References Tables"*.
 3. DEFINITIONS - *Column A*, the section title, should be *"Definitions"*.
-  - *Column B* will be the first heading and should be *"Term"* (as above). The data should be terms you want to define. If an acronym from th Acronyms section applies to a Term, make sure to include the Acronym after the title in parenthesis.
-  - *Column C* should be *"Description"* as above and should describe the term.
-  - Links will be autogenerated from the Acronym table to the Definitions table.
+   - *Column B* will be the first heading and should be *"Term"* (as above). The data should be terms you want to define. If an acronym from th Acronyms section applies to a Term, make sure to include the Acronym after the title in parenthesis.
+   - *Column C* should be *"Description"* as above and should describe the term.
+   - Links will be autogenerated from the Acronym table to the Definitions table.
 
 Refer to the ***Infroduction, Definitions, References & Resources** Section and the table_of_acronyms-definitions.csv file.
 
@@ -650,8 +621,6 @@ series: 4, 3
 series_title_index: 0
 =/=
 ```
-
-
 
 ### Images
 
@@ -705,8 +674,6 @@ External links follow standard Markdown link syntax.  Often, links to external s
 <a href="http://example.com/" target="_blank">example</a>
 ```
 
-
-
 ### Sales Links
 
 Hydraulic Institute offer seminars, courses, books, and resources that deliver added value to readers of the EDB.  
@@ -724,15 +691,11 @@ hide_price: true
 =^=
 ```
 
-
-
 ### Interactive Demonstrators
 
 Some pages within the EDB will be interactive applications - allowing users to get a better understanding of a particular topic.  These interactive application pages will be created by software developers using JavaScript.
 
 ---
-
-
 
 ## Process for Updated UNIT CONVERSION Data
 
@@ -742,18 +705,18 @@ Some pages within the EDB will be interactive applications - allowing users to g
 
 1. Spreadsheets with Unit Conversion data are in `kb/unit-converter` folder.
 2. When any of these files change, the `generate/static/unit-conversions.json` file needs to be rebuilt.
-  Run the build file in the `kb/unit-converter` folder
-  - `python kb/unit-converter/build.py`
-  - This will parse all of the `xlsx` files and build the `unit-conversions.json` file.  
-    - This file is used by the *Unit Conversion Tool*
+
+   Run the build file in the `kb/unit-converter` folder
+   - `python kb/unit-converter/build.py`
+   - This will parse all of the `xlsx` files and build the `unit-conversions.json` file.  
+     - This file is used by the *Unit Conversion Tool*
 3. If any of the labels have changed in `kb/unit-converter/volume.xlsx`, you MUST modify `source/javascript/tank_calculators.js`
-  The `tank-demo` vue component has a mapping dictionary, `conversion_mapper`.
-  - Update the value of the key/value pair to match the label from the `volume.xlsx` file.
-  - If any of the mapping is in error, you will see `<map-error>` in the conversion table on the tank calculator webpage.
+
+   The `tank-demo` vue component has a mapping dictionary, `conversion_mapper`.
+   - Update the value of the key/value pair to match the label from the `volume.xlsx` file.
+   - If any of the mapping is in error, you will see `<map-error>` in the conversion table on the tank calculator webpage.
 
 ---
-
-
 
 ## Process for Updated PIPE MATERIALS Data
 
@@ -764,8 +727,6 @@ Some pages within the EDB will be interactive applications - allowing users to g
 - *All python commands are run from the edb root directory*
 - *This process generates the tables for the* `Pipe, Flange & Motor Dimensions` *section (aka Section 4).  It also generates the json data for the* `Pipe Friction Loss Calculator` *in the* `Calculators` *section.*
 
-
-
 ### Prep the Data
 
 1. Download the new Pipe Materials spreadsheet to your Downloads folder.
@@ -774,44 +735,39 @@ Some pages within the EDB will be interactive applications - allowing users to g
 4. Save the *"Pipe Data"* tab from the spreadsheet as a separate CSV file (UTF-8 encoded) as: *"Section IV - Pipe-Tube Data.csv"*
 5. Replace the existing files in the `edb/kb/friction-loss` folder with these 2 files.
 6. Open the `edb/kb/friction-loss/Section IV - Pipe-Tube Data.csv` file.
-  Add a new row under the header row (which is/should be at row 4)
-    On that new row, put the word *"include"* in every column that you want displayed on the tables in **Section IV** on the EDL website.
-  - Make sure to always *"include"* the **Group Name, Sub-Division and Sub-Division Name**.
 
-
+   Add a new row under the header row (which is/should be at row 4)
+     On that new row, put the word *"include"* in every column that you want displayed on the tables in **Section IV** on the EDL website.
+   - Make sure to always *"include"* the **Group Name, Sub-Division and Sub-Division Name**.
 
 ### Build the tables and json file for the Friction Calculator
 
 1. Run the friction-loss build file:
-  `$> python kb/friction-loss/build-full.py`
-    This will parse the `edb/kb/friction-loss/Section IV - Pipe-Tube Data.csv` file (filename is hard coded in the script `edb/kb/friction-loss/build-full.py`), generate .csv files for each Group Name-Sub-Division Name grouped by Sub-Division.  It will dump these files in the `edb/kb/friction-loss/piping-losses` folder. (see the file naming convention below)
-    A single file `processed.csv` will be generated in that same folder at the same time.  It will contain all of the data from the individual .csv files.
-    Finally, the individual .csv files of the same material type wil be combined into a single .csv file and will be deposited in the `edb/source/04_piping-materials-IV/table-data` folder.
-    This will generate the data tables in `edb/source/04_piping-materials-IV/table-data`.
-    These tables are referenced in the *.md files in `edb/source/04_piping-materials-IV`
-  - This build will also generate the `friction-loss-materials-full.json` file in the `edb/generate/static` folder.
-    - This file is used by the friction calculator implemented in the `edb/source/javascript/calculators.js` file.  
 
-      File Naming Convention:
-  - The file names are auto-created based on the **Group Name** and then the **Sub-Division Name**:    
+   `$> python kb/friction-loss/build-full.py`
+     This will parse the `edb/kb/friction-loss/Section IV - Pipe-Tube Data.csv` file (filename is hard coded in the script `edb/kb/friction-loss/build-full.py`), generate .csv files for each Group Name-Sub-Division Name grouped by Sub-Division.  It will dump these files in the `edb/kb/friction-loss/piping-losses` folder. (see the file naming convention below)
+     A single file `processed.csv` will be generated in that same folder at the same time.  It will contain all of the data from the individual .csv files.
+     Finally, the individual .csv files of the same material type wil be combined into a single .csv file and will be deposited in the `edb/source/04_piping-materials-IV/table-data` folder.
+     This will generate the data tables in `edb/source/04_piping-materials-IV/table-data`.
+     These tables are referenced in the *.md files in `edb/source/04_piping-materials-IV`
+   - This build will also generate the `friction-loss-materials-full.json` file in the `edb/generate/static` folder.
+     - This file is used by the friction calculator implemented in the `edb/source/javascript/calculators.js` file.  
 
-  `<Group Name Initials>_<First 4 letters of each of the words in the Sub-Division Name followed by '-'>.csv`
-  - Ex:  **Group:** Steel Pipe   
+       File Naming Convention:
+   - The file names are auto-created based on the **Group Name** and then the **Sub-Division Name**:
 
-    **Sub-Division Name:** Welded and Seamless Wrought Steel Pipe   
+   `<Group Name Initials>_<First 4 letters of each of the words in the Sub-Division Name followed by '-'>.csv`
+   - Ex:  **Group:** Steel Pipe   
 
-    Filename generated:  `sp_weld-and-seam-wrou-stee-pipe.csv`   
+     **Sub-Division Name:** Welded and Seamless Wrought Steel Pipe   
 
-
-
+     Filename generated:  `sp_weld-and-seam-wrou-stee-pipe.csv`
 
 ### Note
 
 - There is a special case for *Plastic Pipes* in the `build-full.py` file.  Instead of *Wall Thickness, inches* heading and selector, *Plastic Pipes* has *Minimum Thickness, inches* for the heading and selector.
 
 ---
-
-
 
 ## Process for Updated FLANGE Data
 
@@ -823,24 +779,22 @@ Some pages within the EDB will be interactive applications - allowing users to g
 2. Rename the new file to *"Section IV - Flange Data.xlsx"*.
 3. Replace the existing file in the `source/04_piping-materials-IV/table-data` folder.
 4. For each tab in the spreadsheet:
-  There exists a CSV file for each tab in the spreadsheet in this same folder.
-    Copy JUST the data (US or Metric) and replace the data in the existing CSV file.
-    There is a row under the *header* row called *tags*.  This row is for tagging the columns you want to who on the table.
-  - If you leave a column blank or tag it 'All', it WILL be included.
-  - If you tag the column 'None', it will NOT be included
-  - For the files with multiple types of flanges, the appropriate *"Section IV - Flange Data.xlsx"* tab/sheet will have a row of *tags* that can be copy/pasted into the appropriate CSV file in the *tags* row.
-  Save the file.
 
-
+   There exists a CSV file for each tab in the spreadsheet in this same folder.
+     Copy JUST the data (US or Metric) and replace the data in the existing CSV file.
+     There is a row under the *header* row called *tags*.  This row is for tagging the columns you want to who on the table.
+   - If you leave a column blank or tag it 'All', it WILL be included.
+   - If you tag the column 'None', it will NOT be included
+   - For the files with multiple types of flanges, the appropriate *"Section IV - Flange Data.xlsx"* tab/sheet will have a row of *tags* that can be copy/pasted into the appropriate CSV file in the *tags* row.
+   Save the file.
 
 ### Build the tables
 
 1. The tables will automatically be built in the `output.py` file in the `table_data()` function when you build the system:
-  `python serve.py`
+
+   `python serve.py`
 
 ---
-
-
 
 ## Auto-Generated Content
 
@@ -951,23 +905,17 @@ The HI DATATOOL is deployed to **Netlify.com** and served to the public from the
 
 ## Deploying to Beta & Production
 
-
-
 #### Beta Site
 
 We have a Beta account on **Netlify.com** - [https://datatool-beta.pumps.org](https://datatool-beta.pumps.org) (also `edl-beta.netlify.app`)
 
 - Login with `higladetech@gmail.com`
 
-
-
 #### Production Site
 
 We have a Production account on **Netlify.com** [https://datatool.pumps.org](https://datatool.pumps.org) (also `edl-prod.netlify.app`)
 
 - Login with `erdb@gladetech.net`
-
-
 
 #### Phase 2 Information
 
@@ -1022,8 +970,6 @@ To Deploy:
 - Follow any additional instructions.  Include a description if you are able.
 - Your website will be deployed!
 
-
-
 # Website PDF Generation
 
 Relies on `pandoc`
@@ -1040,7 +986,6 @@ python3 build-pdf
 ```
 
 sudo apt-get install chromium-browser
- 
 
 # On Windows:
 
@@ -1054,35 +999,19 @@ Install texlive at:  [https://tug.org/texlive/windows.html](https://tug.org/texl
 
 Install the `Markdown PDF` extension in Visual Studio Code
 
-  
-  
-
-
 Open the markdown file in Visual Studio Code
 
 **Either:**
 
 - Click in the searchbar at the top of VSC and select
-`Show and Run Commands`  
-  
-
-
-  
-  
+`Show and Run Commands`
 
 **OR**
 
-- Press `F1`  
-  
-
+- Press `F1`
 
 **Finally:**
 
 - Type `export` and you should see `markdown...` options
-
-  
-  
-
-
 - Select whatever option you want and it should download the converted file to the same directory as your markdown file
 
