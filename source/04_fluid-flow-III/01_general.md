@@ -13,8 +13,8 @@ A <a href="/tools/frictional-losses.html" target="_blank">Frictional Loss Calcul
 
 The resistance to the incompressible flow of any fluid (head loss) in any pipe may be computed from Equation 3.A.1:
 
+<div class="equation-label" >(Eq. 3.A.1)</div>
 =+=
-<span class= equation-label >(Eq. 3.A.1)</span>
 $$ h_f = f · {L \over D} · {v^2 \over 2·g} $$ 
 =+=
 
@@ -29,8 +29,8 @@ where:
 
 The Colebrook Equation (Eq. 3.A.2) offers a reliable means for computing the **Darcy-Weisbach friction factor (*f*)** to be used in Equation 3.A.1.
 
+<div class="equation-label" >(Eq. 3.A.2)</div>
 =+=
-<span class= equation-label >(Eq. 3.A.2)</span>
 $$ {1 \over \sqrt f} = -2 × \log_{10}({\epsilon \over {3.7·D}} + {2.51 \over Re · \sqrt f}) $$
 =+=
 
@@ -41,8 +41,8 @@ where:
 
 Another common form, which can be solved without iteration, is shown in Equation 3.A.3.
 
+<div class="equation-label" >(Eq. 3.A.3)</div>
 =+=
-<span class= equation-label >(Eq. 3.A.3)</span>
 $$ {1 \over \sqrt f} = -2 × \log_{10}({\epsilon/D \over 3.7} + {5.74 \over Re^{0.9}}) $$
 =+=
 
@@ -53,8 +53,8 @@ fluid properties, and flow conditions. It is used as the basis for the Moody Dia
 
 The Reynolds number is defined as: 
 
+<div class="equation-label" >(Eq. 3.A.4)</div>
 =+=
-<span class= equation-label >(Eq. 3.A.4)</span>
 $$ Re = {ρ·v·D \over μ} = {v·D \over 𝜈} = {Q·D \over {𝜈·A}} $$
 =+=
 
@@ -101,8 +101,8 @@ Values of (*f*) may be obtained directly from Fig. 3.A.1 based on the Reynolds N
 
 If the Reynolds Number is less than 2000, the flow is laminar and the friction factor for any fluid in any pipe is given by the equation 3.A.5.
 
+<div class="equation-label" >(Eq. 3.A.5)</div>
 =+=
-<span class= equation-label >(Eq. 3.A.5)</span>
 $$ f = {64 \over Re}$$
 =+=
 
@@ -110,36 +110,36 @@ $$ f = {64 \over Re}$$
 If the Reynolds Number is above 4000, the flow will usually be turbulent, and the **Moody Diagram** pictured below can be used to determine the friction factor. The range Re = 2000–4000 is called the critical zone in which the flow may be highly unstable and the friction factor indeterminate.
 
 ![](./images/moody-diagram-2.png#center "")
-<div class="figure-label">(Fig. 3.A.1)</div>
+<div class="figure-label">Fig. 3.A.1</div>
 
 ### Kinematic Viscosity
 
 Values of the kinematic viscosity (*v*) at various temperatures are given in Fig. 3.A.2 for a number of different fluids. The Reynolds Number is calculated using Equation 3.A.4. It is absolutely essential that viscosities obtained from sources be expressed in the correct units, typically cm^2/s (Stokes) or ft^2/s. Kinematic viscosities measured in stokes or centistokes may be converted to viscosity in ft^2/s by equations 3.A.6.
 
+<div class="equation-label" >(Eq. 3.A.6)</div>
 =+=
-<span class= equation-label >(Eq. 3.A.6)</span>
 $$v(ft^2/s) = 0.00107639 · stokes = 0.0000107639 · centistokes$$
 =+=
 
 Additional information on viscosity can be found <a href="/fluid-properties-II/viscosity.html" target="_blank">here</a>.
 
 ![](./images/Kinematic-Viscosity-Fluids.png#center "")
-<div class="figure-label">(Fig. 3.A.2)</div>
+<div class="figure-label">Fig. 3.A.2</div>
 
 ### Hazen Williams Equation
 
 In addition to the Darcy Weisbach equation, the Hazen Williams equation is also used to calculate headloss in closed conduits.  The Hazen Williams equation has been used for many years in water supply engineering and became popular because it is an explicit equation providing a direction solution.   It is an easy to use, well documented, explicit equation, based upon field testing of existing pipes in service.  However, it is only applicable to water at standard temperature within a limited diameter and velocity range that generally applies to the transition zone of the Moody diagram.  The original form of the Hazen Williams equation is presented as Equation 3.A.7.
 
+<div class="equation-label" >(Eq. 3.A.7)</div>
 =+=
-<span class= equation-label >(Eq. 3.A.7)</span>
 [units=us]
-v = 1.318 · C · R<sup>0.63</sup> · S<sup>0.54</sup>
+$$ v = 1.318 · C · R<sup>0.63</sup> · S<sup>0.54</sup> $$
 =+=
 
+<div class="equation-label" >(Eq. 3.A.7)</div>
 =+=
-<span class= equation-label >(Eq. 3.A.7)</span>
 [units=metric]
-v = 0.849 · C · R<sup>0.63</sup> · S<sup>0.54</sup>
+$$ v = 0.849 · C · R<sup>0.63</sup> · S<sup>0.54</sup> $$
 =+=
 
 where:
@@ -149,28 +149,28 @@ where:
 - R is hydraulic radius in <units us="ft" metric="m"/>
 - S is friction slope in <units us="ft/ft" metric="m/m"/>
 
-Equation 3.A.7 can be rearranged to solve for head loss (h<sub><i>l</i></sub>) as showin in Equation 3.A.8 considering the following:
+Equation 3.A.7 can be rearranged to solve for head loss (h<sub><i>f</i></sub>) as showin in Equation 3.A.8 considering the following:
 
-- Friction slope (S) is the head loss (h<sub><i>l</i></sub>) divided by length (L).
+- Friction slope (S) is the head loss (h<sub><i>f</i></sub>) divided by length (L).
 - The hydraulic radius (R) is the area divided by the wetted perimeter; therefore, R is the diameter (D) divided by four (4) for full circular pipes.
 - Flow rate (Q) is velocity (v) times area (A).
 
+<div class="equation-label" >(Eq. 3.A.8)</div>
 =+=
-<span class= equation-label >(Eq. 3.A.8)</span>
 [units = us]
-$$ h_l = {{4.72 · Q^{1.852} · L} \over {C^{1.852} · D^{4.87}}} $$
+$$ h_f = {{4.72 · Q^{1.852} · L} \over {C^{1.852} · D^{4.87}}} $$
 =+=
 
+<div class="equation-label" >(Eq. 3.A.8)</div>
 =+=
-<span class= equation-label >(Eq. 3.A.8)</span>
 [units = metric]
-$$ h_l = {{10.65 · Q^{1.852} · L} \over {C^{1.852} · D^{4.87}}} $$
+$$ h_f = {{10.65 · Q^{1.852} · L} \over {C^{1.852} · D^{4.87}}} $$
 =+=
 
 where:
 
-- h<sub><i>l</i></sub> is friction head loss in <units us="ft" metric="m"/>
-- Q is flow rate in <units us="ft<sup>3</sup>/s" metric="m<sup>3</sup>/s"/>
+- h<sub><i>f</i></sub> is friction head loss in <units us="ft" metric="m"/>
+- Q is flow rate in <units us="ft^3^/s" metric="m^3^/s"/>
 - L is pipe length in <units us="ft" metric="m"/>
 - D is diameter in <units us="ft" metric="m"/>
 
@@ -187,16 +187,16 @@ In addition to Table 3.A.2, AWWA Manual M-11, *Steel Pipe: A Guide for Design an
 
 New mortar lined steel pipe:
 
+<div class="equation-label" >(Eq. 3.A.9)</div>
 =+=
-<span class= equation-label >(Eq. 3.A.9)</span>
 [units=us]
-C = 140 + 0.17 · D
+$$ C = 140 + 0.17 · D $$
 =+=
 
+<div class="equation-label" >(Eq. 3.A.9)</div>
 =+=
-<span class= equation-label >(Eq. 3.A.9)</span>
 [units=metric]
-C = 140 + 0.0066929 · D
+$$ C = 140 + 0.0066929 · D $$
 =+=
 
 where:
@@ -205,16 +205,16 @@ where:
 
 Aged pipe conditions for long term considerations of lining deterioration, slime buildup, etc.:  
 
+<div class="equation-label" >(Eq. 3.A.10)</div>
 =+=
-<span class= equation-label >(Eq. 3.A.10)</span>
 [units=us]
-C = 130 + 0.16 · D
+$$ C = 130 + 0.16 · D $$
 =+=
 
+<div class="equation-label" >(Eq. 3.A.10)</div>
 =+=
-<span class= equation-label >(Eq. 3.A.10)</span>
 [units=metric]
-C = 130 + 0.0062992 · D
+$$ C = 130 + 0.0062992 · D $$
 =+=
 
 where:
@@ -233,7 +233,7 @@ Figure 3.A.3 illustrates how the C Factor varies with diameter assuming water at
 
 
 ![](./images/c-factor.png#center "")
-<div class="figure-label">(Fig. 3.A.3)</div>
+<div class="figure-label">Fig. 3.A.3</div>
 
 Despite the limitations identified above, the range of applicability falls into the general range of use for most municipal water conveyance systems. 
 

@@ -14,8 +14,9 @@ When liquids contain solids the specific gravity of the mixture needs to be cons
 **a)** The formula for specific gravity of a solids-liquids
 mixture or slurry, S<sub>m</sub> is:
 
+
+<div class="equation-label" >(Eq. 2.B.1)</div>
 =+=
-<span class= equation-label >(Eq. 2.B.1)</span>
 $$ S_{m} = {{S_{s} · S_{l}} \over {S_{s} + C_{w}·(S_{l} - S{s})}} $$
 =+=
 
@@ -40,7 +41,7 @@ specific gravities of solid liquid mixtures are shown
 below.
 
 ![](./images/CSG.png#center "")
-<div class="figure-label">(Fig. 2.B.1)</div>
+<div class="figure-label">Fig. 2.B.1</div>
 
 Where pumps are to be applied to mixtures which are both corrosive and abrasive, the predominant factor causing wear should be identified and the materials of construction selected accordingly. 
 This often results in a compromise and in many cases can only be decided as a result of test or operational experience.
@@ -51,13 +52,14 @@ For any slurry pump application a complete description
 of the mixture components is required in order to select 
 the correct type of pump and materials of construction.
 
+
+<div class="equation-label" >(Eq. 2.B.2)</div>
 =+=
-<span class= equation-label >(Eq. 2.B.2)</span>
 $$ C_{w} = {weight\, of\, dry\, solids \over { weight\, of\, dry\, solids\, + weight\, of\, liquid\, phase }} $$
 =+=
 
+<div class="equation-label" >(Eq. 2.B.3)</div>
 =+=
-<span class= equation-label >(Eq. 2.B.3)</span>
 $$ C_{v} = {volume\, of\, dry\, solids \over { volume\, of\, dry\, solids\, + volume\, of\, liquid\, phase }} $$
 =+=
 
@@ -68,15 +70,16 @@ Figure 2.B.3.
 **c)** Slurry flow requirements can be determined from
 the expression:
 
+
+<div class="equation-label" >(Eq. 2.B.4)</div>
 =+=
-<span class= equation-label >(Eq. 2.B.4)</span>
 [units = us]
 $$ Q_{m} = {{4 · [dry\, solids\, (in\, tons\, per\, hour)]} \over {C_{w} · S_{m}}} $$
 =+=
 
-=+=
-<span class= equation-label >(Eq. 2.B.4)</span>
 
+<div class="equation-label" >(Eq. 2.B.4)</div>
+=+=
 [units = metric]
 $$ Q_{m} = {{0.9085 · [dry\, solids\, (in\, tons\, per\, hour)]} \over {C_{w} · S_{m}}} $$
 =+=
@@ -154,17 +157,17 @@ shown in Figure 2.B.4.
 ### Approximate Comparison of Hardness Values of Common Ores and Minerals [1]
 
 ![](./images/IIB-4.png#center "")
-<div class="figure-label">(Fig. 2.B.2)</div>
+<div class="figure-label">Fig. 2.B.2</div>
 
 ### Nomograph of the Relationship of Concentration to Specific Gravity in Aqueous Slurries [2]
 
 ![](./images/IIB-5.png#center "")
-<div class="figure-label">(Fig. 2.B.3)</div>
+<div class="figure-label">Fig. 2.B.3</div>
 
 ### Classification of Pumps According to Solid Size [3]
 
 ![](./images/IIB-6-new.jpg#center "")
-<div class="figure-label">(Fig. 2.B.4)</div>
+<div class="figure-label">Fig. 2.B.4</div>
 
 ### References
 1. Hydraulic Institute, Engineering Data Book, Second Edition, 1990, Figure IIB-4.

@@ -228,7 +228,7 @@ scrolling: false
 
 Using a second-order polynomial curve fit, we get the pump curve [Equation 1.I.1](#eq1i1)
 
-<div class="equation-label"><a id="eq1i1"></a>Eq. 1.I.1 Polynomial fit of table data</div>
+<div class="equation-label"><a id="eq1i1"></a>(Eq. 1.I.1 Polynomial fit of table data)</div>
 =+=
 $$ \Delta h_{pump} = 380 - (0.06·Q)-(0.0018·Q^2) $$
 =+=

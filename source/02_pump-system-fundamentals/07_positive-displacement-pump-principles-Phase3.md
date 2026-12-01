@@ -68,7 +68,7 @@ Leakage paths differ by pump type. Rotary pumps may leak across rotor-to-casing,
 ### Volumetric Efficiency
 Pump volumetric efficiency is defined in [Eq. 1.G.1](#eq1g1). It compares actual delivered pump flow with theoretical flow at the same displacement and speed. Volumetric efficiency equals actual flow divided by theoretical flow expressed as a percent. The relationship provides a convenient measure of how effectively the pump converts geometric displacement into delivered liquid volume.
 
-<div class="equation-label"><a id="eq1g1"></a>Eq. 1.G.1 Volumetric efficiency</div>
+<div class="equation-label"><a id="eq1g1"></a>(Eq. 1.G.1 Volumetric efficiency)</div>
 
 =+=
 [units us]
@@ -102,7 +102,7 @@ Net positive inlet pressure available (**NPIPA**) in [Eq. 1.G.2](#eq1g2), descri
 
 In reciprocating systems, the instantaneous pressure at the pump inlet can be affected by cyclic flow and the associated acceleration pressure in the suction piping. In rotary systems, inlet piping losses, speed, viscosity, and the time available for chamber filling can be important. In either case, inlet conditions should be evaluated at the pump connection and for the actual liquid temperature and vapor pressure.
 
-<div class="equation-label"><a id="eq1g2"></a>Eq. 1.G.2 Volumetric efficiency</div>
+<div class="equation-label"><a id="eq1g2"></a>(Eq. 1.G.2 Volumetric efficiency)</div>
 
 =+=
 
@@ -127,7 +127,7 @@ NPIP and net positive suction head (NPSH), describe related inlet-pressure margi
 
 The relationship between NPIP and NPSH is shown in [Eq. 1.G.3](#eq1g3).
 
-<div class="equation-label"><a id="eq1g3"></a>Eq. 1.G.3 NPIP and NPSH</div>
+<div class="equation-label"><a id="eq1g3"></a>(Eq. 1.G.3 NPIP and NPSH)</div>
 =+=
 [units us]
 

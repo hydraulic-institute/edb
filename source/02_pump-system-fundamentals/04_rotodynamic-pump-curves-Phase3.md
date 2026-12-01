@@ -41,7 +41,7 @@ Efficiency
 
 The **Pump efficiency versus flow curve** is shown as a percentage on most pump curves. It shows pump efficiency at various flow rates and the flow rate where efficiency is at a maximum is called the pump’s **best efficiency point (BEP)**. BEP is an important operating point that is further described later in this section. Pump efficiency is defined by [Eq. 1.D.3](#eq1d3) as the ratio of pump output power and pump input power.
 
-<div class="equation-label"><a id="eq1d3"></a>Eq. 1.D.3 Pump efficiency</div>
+<div class="equation-label"><a id="eq1d3"></a>(Eq. 1.D.3 Pump efficiency)</div>
 
 =+=
 $$ η_{p} = {P_{w} \over P_{p}}  $$
@@ -70,7 +70,7 @@ Input Power
 
 The **pump input power curve** shows the amount of input power required for different flow rates. This is the power used to select the driver and can be determined by [Eq. 1.D.4](#eq1d4).
 
-<div class="equation-label"><a id="eq1d4"></a>Eq. 1.D.4 Pump input power</div>
+<div class="equation-label"><a id="eq1d4"></a>(Eq. 1.D.4 Pump input power)</div>
 
 =+=
 [units = us]
@@ -92,7 +92,7 @@ where:
 
 Pump input power can also be determined if the amount of power absorbed by the fluid (pump output power, P<sub>w</sub>) and pump efficiency (η<sub>p</sub>) are known by rearranging the [Eq. 1.D.3](#eq1d3), as shown in [Eq. 1.D.5](#eq1d5).
 
-<div class="equation-label"><a id="eq1d5"></a>Eq. 1.D.5 Pump input power from pump output power and efficiency</div>
+<div class="equation-label"><a id="eq1d5"></a>(Eq. 1.D.5 Pump input power from pump output power and efficiency)</div>
 
 =+=
 $$ P_p = {P_{w} \over η_{p}}  $$
@@ -217,19 +217,19 @@ Rotodynamic pump performance can be altered to meet a design point by adjusting 
 
 Because the affinity rules are based on similarity, they are applied to determine the pump performance change with respect to rotational speed change. Under the assumption that changing the speed of a pump maintains the same efficiencies, the affinity rule equations show the relationships between pump parameters, flow (Q), head (H), and power (P), as a function of rotational speed (n) change.
 
-<div class="equation-label"><a id="eq1d6a"></a>Eq. 1.D.6a Affinity rule for flow rate as a function of rotational speed</div>
+<div class="equation-label"><a id="eq1d6a"></a>(Eq. 1.D.6a Affinity rule for flow rate as a function of rotational speed)</div>
 
 =+=
 $$ {Q_2 \over Q_1} = {n_2 \over n_1} $$
 =+=
 
-<div class="equation-label"><a id="eq1d6b"></a>Eq. 1.D.6b Affinity rule for head as a function of rotational speed</div>
+<div class="equation-label"><a id="eq1d6b"></a>(Eq. 1.D.6b Affinity rule for head as a function of rotational speed)</div>
 
 =+=
 $$ {H_2 \over H_1} = ({n_2 \over n_1})^2 $$
 =+=
 
-<div class="equation-label"><a id="eq1d6c"></a>Eq. 1.D.6c Affinity rule for power as a function of rotational speed</div>
+<div class="equation-label"><a id="eq1d6c"></a>(Eq. 1.D.6c Affinity rule for power as a function of rotational speed)</div>
 =+=
 
 $$ {P_2 \over P_1} = ({n_2 \over n_1})^3  $$
@@ -393,7 +393,7 @@ A pump designed with a 10-5/8 in diameter impeller will be operating in a chemic
 
 Substituting impeller diameter (D) for rotational speed (n) into the affinity rule equation for flow rate ([Eq. 1.D.6a](#eq1d6a)), we get [Eq. 1.D.7a](#eq1d7a) and the new impeller diameter can be calculated as shown in [Calc.1.D.7a](#calc1d7a). 
 
-<div class="equation-label"><a id="eq1d7a"></a>Eq. 1.D.7a Affinity rule for flow and impeller diameter</div>
+<div class="equation-label"><a id="eq1d7a"></a>(Eq. 1.D.7a Affinity rule for flow and impeller diameter)</div>
 
 =+=
 $$ {Q_2 \over Q_1} = {D_2 \over D_1} $$
@@ -415,7 +415,7 @@ $$ D_2 = {2000 \over 2100} · 10.625 = 10.12\,in $$
 
 Substituting impeller diameter (D) for rotational speed (n) into the affinity rule equation for head ([Eq. 1.D.6b](#eq1d6b)), we get [Eq. 1.D.7b](#eq1d7b) and the new head can be calculated as shown in [Calc.1.D.7b](#calc1d7b). 
 
-<div class="equation-label"><a id="eq1d7b"></a>Eq. 1.D.7b Affinity rule for head and impeller diameter</div>
+<div class="equation-label"><a id="eq1d7b"></a>(Eq. 1.D.7b Affinity rule for head and impeller diameter)</div>
 
 =+=
 $$ {H_2 \over H_1} = ({D_2 \over D_1})^2 $$
@@ -473,10 +473,10 @@ The following is not a complete list, but it discusses some alternate impeller t
 **Angle trimming:** Mixed flow impellers have outlets that are angled where the front and rear shrouds are at different diameters, as shown in [Fig. 1.D.21](#fig1d21). For these impellers, trimming may require the angle to change. Decreasing the angle will flatten the pump curve, and increasing the angle will steepen the pump curve. For these impellers, trimming is done to achieve a mean diameter. Trimming impellers at an angle is typically done on vertical turbine pumps or pumps with Francis-vane impellers, but the angle trim could be applied to radial flow impellers.
 
 ![](./images/pc-fig-1d21-angle-trimming-impeller.png#center "")
-<div class="figure-label"><a id="fig1d21"></a>Fig. 1.D.21 Mixed flow impeller defining angle (&theta;) and mean diameter (D<sub>RMS</sub>) for trimming (left), Impeller before trimming (center), Impeller after trimming with increased angle (right)</div>.
+<div class="figure-label"><a id="fig1d21"></a>Fig. 1.D.21 Mixed flow impeller defining angle &theta; and mean diameter D<sub>RMS</sub> for trimming left, Impeller before trimming center, Impeller after trimming with increased angle right</div>.
 
 ![](./images/pc-fig-1d22-effect-angle-trimming-increased-angle.png#center "")
-<div class="figure-label"><a id="fig1d22"></a>Fig. 1.D.22 Qualitative effect of increasing angle (&theta;) when trimming impeller.</div>
+<div class="figure-label"><a id="fig1d22"></a>Fig. 1.D.22 Qualitative effect of increasing angle &theta; when trimming impeller.</div>
 
 =atag=
 Vane Trailing Edge Profiling

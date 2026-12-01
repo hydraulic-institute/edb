@@ -195,8 +195,11 @@ Examples in content: `source/02_pump-system-fundamentals/02_sys-curves-Phase3.md
 
 ### Formulas (`=+=`)
 
+Equation labels should be in parentheses.
+Figure and table labels should not. 
+
 ```markdown
-<div class="equation-label"><a id="eq1b3"></a>Eq. 1.B.3 </div>
+<div class="equation-label"><a id="eq1b3"></a>(Eq. 1.B.3)</div>
 =+=
 $$ Δh_{stat} = ... $$
 =+=
@@ -211,7 +214,7 @@ $$ ... $$
 =+=
 ```
 
-**Important:** Formulas are wrapped in `<div class="formula">` (not `<p>`). MathJax display math inserts block elements; putting them inside `<p>` causes the browser to close the paragraph early so the equation label and formula layout break.
+**Important:** Hard coded formulas are wrapped in `<div class="formula">` (not `<p>`). MathJax display math inserts block elements; putting them inside `<p>` causes the browser to close the paragraph early so the equation label and formula layout break.
 
 ### Anchor tags (`=atag=`)
 

@@ -14,13 +14,13 @@ Degrees API is a scale used to measure the relative density of petroleum liquids
 
 The relation of Degrees A.P.I. to Specific Gravity (sg) is expressed by the following formula: 
 
+<div class="equation-label" >(Eq. 2.D.1)</div>
 =+=
-<span class= equation-label >(Eq. 2.D.1)</span>
 $$ {Degrees\,A.P.I. = {141.5 \over sg} - 131.5} $$
 =+=
 
+<div class="equation-label" >(Eq. 2.D.2)</div>
 =+=
-<span class= equation-label >(Eq. 2.D.2)</span>
 $$ {sg = {141.5 \over {131.5 + Degrees\,A.P.I.}}} $$
 =+=
 
@@ -29,8 +29,8 @@ and 50% humidity. Assumed weight of 1 gallon of water at 60°F in air is 8.32828
 
 To determine the resulting specific gravity by mixing oils of different specific gravities:
 
+<div class="equation-label" >(Eq. 2.D.3)</div>
 =+=
-<span class= equation-label >(Eq. 2.D.3)</span>
 $$ {ρ = {{mρ_{1} + nρ_{2}} \over {m+n}}} $$
 =+=
 
@@ -66,7 +66,7 @@ hide_price: true
 ### Temperature-Volume Relation for Oil
 
 ![](./images/temp-vol-oil.png#center "")
-<div class="figure-label">(Fig. 2.D.1)</div>
+<div class="figure-label">Fig. 2.D.1</div>
 
 ### Specific Gravities vs. Degrees Baumé
 
@@ -126,22 +126,22 @@ meter determines the °Brix as a function of the specific gravity of the solutio
 -	From the graph it can be seen that, viscosity is directly proportional to degrees of Brix value, and it is inversely proportional to the temperature.
 
 ![](./images/Brix2.png#center "")
-<div class="figure-label">(Fig. 2.D.2)</div>
+<div class="figure-label">Fig. 2.D.2</div>
 
 ![](./images/Brix3.png#center "")
-<div class="figure-label">(Fig. 2.D.3)</div>
+<div class="figure-label">Fig. 2.D.3</div>
 
 ![](./images/Brix4.png#center "")
-<div class="figure-label">(Fig. 2.D.4)</div>
+<div class="figure-label">Fig. 2.D.4</div>
 
 ![](./images/Brix5.png#center "")
-<div class="figure-label">(Fig. 2.D.5)</div>
+<div class="figure-label">Fig. 2.D.5</div>
 
 ![](./images/Brix6.png#center "")
-<div class="figure-label">(Fig. 2.D.6)</div>
+<div class="figure-label">Fig. 2.D.6</div>
 
 ![](./images/Brix7.png#center "")
-<div class="figure-label">(Fig. 2.D.7)</div>
+<div class="figure-label">Fig. 2.D.7</div>
 
 =^=
 title: Sealless Rotodynamic Pumps for Nomenclature, Definitions, Application, Operation, and Test

@@ -20,8 +20,10 @@ Specific Speed
 Specific speed (Ns) is used with US customary units and defined in [Eq. 1.E.1](#eq1e1) as an index relating pump rotational speed, best efficiency point flow rate, and head per stage. 
 
 
-<div class="equation-label"><a id="eq1e1"></a>Eq. 1.E.1 Specific speed U.S. Units</div>
+<div class="equation-label"><a id="eq1e1"></a>(Eq. 1.E.1 Specific speed U.S. Units)</div>
+=+=
 $$ Ns = { {n·Q^{0.5} } \over {H^{0.75} } } $$ 
+=+=
 
 where:
 
@@ -32,8 +34,10 @@ where:
 
 Specific speed (n<sub>s</sub>) is used with metric units and is defined in [Eq. 1.E.2](#eq1e2) using the same relationship as [Eq. 1.E.1](#eq1e1), with flow rate expressed in cubic meters per second and head expressed in meters.
 
-<div class="equation-label"><a id="eq1e2"></a>Eq. 1.E.2 Specific speed metric units</div>
+<div class="equation-label"><a id="eq1e2"></a>(Eq. 1.E.2 Specific speed metric units)</div>
+=+=
 $$ n_s = { {n·Q^{0.5} } \over {H^{0.75} } } $$
+=+=
 
 where:
 
@@ -72,8 +76,10 @@ hide_price: true
 ### Type Number
  **Type number**, K, is defined in [Eq. 1.E.3](#eq1e3) as a dimensionless form of specific speed calculated at the pump best efficiency point. Note, that to obtain a dimensionless value, the specified units of measure for each variable defined in [Eq. 1.E.3](#eq1e3) may be different than the units of measure assigned to that variable in other parts of the HI Data Tool.  Close attention to the units of measure for the variables in all calculations are advised.
 
+
+<div class="equation-label"><a id="eq1e3"></a>(Eq. 1.E.3)</div> 
+
 =+=
-<div class="equation-label"><a id="eq1e3"></a>Eq. 1.E.3</div>
 $$ K = {{2·π·n·Q'^{0.5}} \over {(g·H')^{0.75}}} $$
 =+=
 
@@ -105,9 +111,11 @@ As outlined in [Eq. 1.E.4](#eq1e4) for U.S. customary units and [Eq. 1.E.5](#eq1
 
 Suction specific speed (Nss) is used with U.S. customary units, as shown in [Eq. 1.E.4](#eq1e4).
 
-<div class="equation-label"><a id="eq1e4"></a>Eq. 1.E.4 Suction specific speed US units</div>
+<div class="equation-label"><a id="eq1e4"></a>(Eq. 1.E.4 Suction specific speed US units)</div>
 
+=+=
 $$ Nss = { {n·Q'^{0.5} } \over {NPSH3^{0.75} } } $$
+=+=
 
 where:
 
@@ -120,9 +128,11 @@ where:
 
 Suction Specific speed, (S) is used with metric units, aas shown in [Eq. 1.E.5](#eq1e5)
 
-<div class="equation-label"><a id="eq1e5"></a>Eq. 1.E.5 Suction specific speed netric units</div>
+<div class="equation-label"><a id="eq1e5"></a>(Eq. 1.E.5 Suction specific speed metric units)</div>
 
+=+=
 $$ S = { {n·Q'^{0.5} } \over {NPSH3^{0.75} } } $$
+=+=
 
 where:
 
@@ -184,8 +194,9 @@ Net Positive Suction Head (NPSH)
 
 The **net positive suction head available (NPSHA)**, which is the NPSH available at the pump site, is defined in [Eq. 1.E.6](#eq1e6) as the absolute suction head above the liquid vapor pressure head.
 
+<div class="equation-label"><a id="eq1e6"></a>(Eq. 1.E.6 Net Positive Suction Head Available)</div>
+
 =+=
-<div class="equation-label"><a id="eq1e6"></a>Eq. 1.E.6 Net Positive Suction Head Available</div>
 $$ NPSHA = {h_{sa}} - {h_{vp}}={h_{atm}+h_{s}-h_{vp}} $$
 =+=
 
@@ -231,8 +242,9 @@ In addition to contributing to the NPSHA, a minimum submergence is also needed t
 
 The minimum submergence required to prevent strong air core vortices is based in part on a dimensionless flow parameter, the Froud number, defined in [Eq. 1.E.7](#eq1e7).
 
+<div class="equation-label"><a id="eq1e7"></a>(Eq. 1.E.7 Froud number)</div>
+
 =+=
-<div class="equation-label"><a id="eq1e7"></a>Eq. 1.E.7 Froud number</div>
 $$ F_{D} = {{V} \over {(g · D)^{0.5}}} $$
 =+=
 
@@ -245,8 +257,9 @@ where:
 
 Minimum submergence per ANSI/HI 9.8 is provided in [Eq. 1.E.8](#eq1e8). Consistent units must be used for V, D, and g so that F<sub>D</sub> is dimensionless and the units for minimum submergence (S) are those used for D. Section 9.8.6 of <a href="https://www.pumps.org/?s=9.8+Rotodynamic+Pumps+for+Pump+Intake+&post_type=#page-title" target="_blank">ANSI/HI 9.8</a> provides further information on the background and development of this relationship. The minimum submergence (S) is illustrated in [Fig. 1.E.8](#fig1e8) for a vertical pump with a suction bell, and a pipe outlet with flared opening.
 
+<div class="equation-label"><a id="eq1e8"></a>(Eq. 1.E.8 Minimum submergence)</div>
+
 =+=
-<div class="equation-label"><a id="eq1e8"></a>Eq. 1.E.8 Minimum submergence</div>
 $$ S = D · (1 + 2.3·F_{D}) $$
 =+=
 

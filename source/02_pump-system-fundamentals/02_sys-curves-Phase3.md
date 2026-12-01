@@ -30,7 +30,7 @@ Bernoulli equation
 ### Bernoulli Equation Expressed in Terms of Head
 Based on the conservation of energy, the Bernoulli equation describes the relationship between three energy terms for a fluid that is both incompressible and has no frictional loss and no added energy, such as from heat transfer, chemical reactions or a pump. Defined in [Eq. 1.B.1](#eq1b1), the head in Bernoulli systems always remains constant (assuming no energy is added or removed at the boundaries), which is a simplification that is addressed in following sections. The components of the energy expressed in the Bernoulli equation are pressure head, velocity head, and elevation head.
 
-<div class="equation-label"><a id="eq1b1"></a>Eq. 1.B.1 </div>
+<div class="equation-label"><a id="eq1b1"></a>(Eq. 1.B.1) </div>
 =+=
 [units us]
 
@@ -58,7 +58,7 @@ Where:
 Applying the Bernoulli equation to an example system in [Fig. 1.B.2](#fig1b2), it illustrates that when evaluating the energy at two points in a piping system when frictional losses are ignored, the energy components are simply exchanged (i.e., pressure for potential, potential for velocity, velocity for pressure, etc.) with the total energy or head remaining constant. [Calc. 1.B.1a](#calc1b1a) and [Calc. 1.B.1b](#calc1b1b) show the total head relative to the datum is equivalent for points 1 and 2 <units us = "(12.6 ft)" metric = "(3.8 m)"></units> even though the static pressures, elevation heads, and velocities are different. These calculations illustrate the Bernoulli energy transfer with point 2 having lower pressure head, greater elevation head, and greater velocity head than point 1, but having the same total head.
 
 ![](./images/PF-02-SC-Bernoulli-02.png "")
-<div class="figure-label"><a id="fig1b2"></a>Fig. 1.B.2 Bernoulli illustration of static pressure difference at points 1 and 2 based on elevation head and velocity head difference (see Calcs. 1.B.1a and 1.B.1b for equivalent total head)</div>
+<div class="figure-label"><a id="fig1b2"></a>Fig. 1.B.2 Bernoulli illustration of static pressure difference at points 1 and 2 based on elevation head and velocity head difference see Calcs. 1.B.1a and 1.B.1b for equivalent total head</div>
 
 <div class="calculation-label"><a id="calc1b1a"></a>Calc. 1.B.1a Total head h<sub>1</sub> with respect to datum per Fig. 1.B.2</div>
 
@@ -98,7 +98,7 @@ To determine the pump total head (H) or total differential system head (Δh<sub>
 
 Considering the addition of frictional head losses, we get [Eq. 1.B.2](#eq1b2) describing the pump total head (H), followed by substituting terms and rearranging the grouping of terms. This illustrates that the system head plotted on the system curve and the pump total head (H) will be identical during operation due to energy conservation and therefore, the system operating point will be the flow and head defined by the intersection of the pump and system curve. Refer to [Operating Point](./operating-point-phase3.html) section for additional details.
 
-<div class="equation-label"><a id="eq1b2"></a>Eq. 1.B.2 </div>
+<div class="equation-label"><a id="eq1b2"></a>(Eq. 1.B.2) </div>
 =+=
 $$ H = [Δh_Bernoulli]+[Σh_f] $$
 
@@ -130,17 +130,17 @@ $$ Σh_f=h_{fd}+h_{fs} $$
 
 It is common to group items 1–4 based on being dependent or independent of velocity. Items 1 and 3, pressure head and elevation head, are velocity independent and may be grouped together as differential static head (Δh<sub>stat</sub>) as illustrated in [Eq. 1.B.3](#eq1b3). Items 2 and 4 are velocity dependent and may be grouped together as dynamic head (Δh<sub>dyn</sub>) as illustrated in [Eq. 1.B.4](#eq1b4). The pump total head (H) can then be defined as shown in [Eq. 1.B.5](#eq1b5) based on static and dynamic groupings.
 
-<div class="equation-label"><a id="eq1b3"></a>Eq. 1.B.3 </div>
+<div class="equation-label"><a id="eq1b3"></a>(Eq. 1.B.3) </div>
 =+=
 $$ Δh_{stat} = ({{p_{2}-p_{1}} \over {ρ·g}})+(Z_2-Z_1) $$
 =+=
 
-<div class="equation-label"><a id="eq1b4"></a>Eq. 1.B.4 </div>
+<div class="equation-label"><a id="eq1b4"></a>(Eq. 1.B.4) </div>
 =+=
 $$ Δh_{dyn} = ({{v_{2}^{2}-v_{1}^{2}} \over {2·g}})+(h_{fd}+h_{fs}) $$
 =+=
 
-<div class="equation-label"><a id="eq1b5"></a>Eq. 1.B.5 </div>
+<div class="equation-label"><a id="eq1b5"></a>(Eq. 1.B.5) </div>
 =+=
 $$ Δh_{system}=H = Δh_{stat}+ Δh_{dyn} $$
 =+=

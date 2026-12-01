@@ -36,13 +36,13 @@ Pressure and head are directly related in pump systems. Head is energy per unit 
 
 </center>
 
-<div class="figure-label"><a id="fig1a1"></a>Fig. 1.A.1 Illustration of static pressure gauge reading and pressure head relationship with respect to elevation head (Z) with specific gravity of 1.0</div>
+<div class="figure-label"><a id="fig1a1"></a>Fig. 1.A.1 Illustration of static pressure gauge reading and pressure head relationship with respect to elevation head Z with specific gravity of 1.0</div>
 
 =atag=
 Pressure and Head Equations
 =atag=
 
-<div class="equation-label"><a id="eq1a1a"></a>Eq. 1.A.1a </div>
+<div class="equation-label"><a id="eq1a1a"></a>(Eq. 1.A.1a) </div>
 
 =+=
 
@@ -58,7 +58,7 @@ $$ h = {{p_{g}} \over ρ·g} $$
 
 =+=
 
-<div class="equation-label"><a id="eq1a1b"></a>Eq. 1.A.1b </div>
+<div class="equation-label"><a id="eq1a1b"></a>(Eq. 1.A.1b) </div>
 
 =+=
 
@@ -87,7 +87,7 @@ Where:
 </ul>
 
 It is also common to express the pressure and head relationship using specific gravity (s), which is the relative density of the liquid to water at standard conditions. Specific gravity is defined by [Eq. 1.A.2](#eq1a2), and values of specific gravity for water and other liquids can be found in the fluid properties section [Link].
-<div class="equation-label"><a id="eq1a2"></a>Eq. 1.A.2 </div>
+<div class="equation-label"><a id="eq1a2"></a>(Eq. 1.A.2) </div>
 
 =+=
 $$ s = {ρ_{L} \over ρ_{w}} $$
@@ -101,7 +101,7 @@ where:
 
 Using specific gravity and a unit-conversion constant, head can be calculated from pressure as outlined in [Eq. 1.A.3](#eq1a3).
 
-<div class="equation-label"><a id="eq1a3"></a>Eq. 1.A.3 </div>
+<div class="equation-label"><a id="eq1a3"></a>(Eq. 1.A.3) </div>
 
 =+=
 $$ h = {{C_{units}·p} \over s} $$
@@ -121,7 +121,7 @@ Total Head and Pressure
 ### What is Total Head and Total pressure?
 The total energy at a specific location or point in the system includes both potential (static) and kinetic (dynamic or velocity) energy and the terms total head or total pressure are used. As described in the Bernoulli equation in the System Curve section [Link], in pumping systems there is a need to understand the total energy at a specific location or the total differential that the pump is required to develop. Total head and total pressure at a location in the pump system include energy due to liquid elevation (Z), static pressure (p<sub>g</sub>), and velocity. They represent the energy at that location if the flow were brought to a stop (to zero velocity) without any energy losses. Total head (h<sub>t</sub>, [Eq. 1.A.6](#eq1a6)) at a specific location in the system includes both static head (h<sub>stat</sub>, [Eq. 1.A.4](#eq1a4)) and dynamic head, which is referred to as velocity head (h<sub>v</sub>, [Eq. 1.A.5](#eq1a5)). Total pressure (p<sub>t</sub> also known as stagnation pressure, [Eq. 1.A.8](#eq1a8)) at a specific location in the system is the same concept as total head but in units of pressure, including both static pressure (p<sub>g</sub>) and velocity pressure (p<sub>v</sub>) as known as dynamic pressure, [Eq. 1.A.7](#eq1a7).
 
-<div class="equation-label"><a id="eq1a4"></a>Eq. 1.A.4 </div>
+<div class="equation-label"><a id="eq1a4"></a>(Eq. 1.A.4) </div>
 
 =+=
 
@@ -129,7 +129,7 @@ $$ h_{stat}=Z+h_{g} $$
 
 =+=
 
-<div class="equation-label"><a id="eq1a5"></a>Eq. 1.A.5 </div>
+<div class="equation-label"><a id="eq1a5"></a>(Eq. 1.A.5) </div>
 
 =+=
 
@@ -137,7 +137,7 @@ $$ h_{v} = {v^2 \over {2·g}} $$
 
 =+=
 
-<div class="equation-label"><a id="eq1a6"></a>Eq. 1.A.6 </div>
+<div class="equation-label"><a id="eq1a6"></a>(Eq. 1.A.6) </div>
 
 =+=
 
@@ -145,7 +145,7 @@ $$ h_{t}= h_{stat}+ h_{v} $$
 
 =+=
 
-<div class="equation-label"><a id="eq1a7"></a>Eq. 1.A.7 </div>
+<div class="equation-label"><a id="eq1a7"></a>(Eq. 1.A.7) </div>
 
 =+=
 
@@ -161,7 +161,7 @@ $$ p_{v} = {1 \over {2}} · ρ · v^2 $$
 
 =+=
 
-<div class="equation-label"><a id="eq1a8"></a>Eq. 1.A.8 </div>
+<div class="equation-label"><a id="eq1a8"></a>(Eq. 1.A.8) </div>
 
 =+=
 

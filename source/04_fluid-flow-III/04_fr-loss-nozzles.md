@@ -10,8 +10,8 @@ hide_units: true
 
 The actual discharge from nozzles will vary from 90% to 95% of the theoretical discharge.
 
+<div class='equation-label'>(Eq. 3.D.1)</div>
 =+= 
-<span class='equation-label'>(Eq. 3.D.1)</span>
 $$  Q = 19.636·C·{d_1}^2·\sqrt {h} $$
 =+= 
 

@@ -41,19 +41,19 @@ consistencies (C<sub>2</sub> > C<sub>1</sub>).
 
 **Friction loss curve for chemical pulp C<sub>2</sub> > C<sub>1</sub>** 
 ![](./images/fig3_E_1.png#center "")
-<div class="figure-label">(Fig. 3.E.1)</div>
+<div class="figure-label">Fig. 3.E.1</div>
 **Friction loss curve for mechanical pulp C<sub>2</sub> > C<sub>1</sub>** 
 ![](./images/fig3_E_2.png#center "")
-<div class="figure-label">(Fig. 3.E.1)</div>
+<div class="figure-label">Fig. 3.E.1</div>
 
 The frictional loss curve for chemical pulp can be conveniently divided into three regions, as illustrated by the shaded areas of Figures 3.E.3 and 3.E.4.
 
 **Friction loss curve for chemical pulp, shaded to show individual regions**
 ![](./images/fig3_E_3.png#center "")
-<div class="figure-label">(Fig. 3.E.3)</div>
+<div class="figure-label">Fig. 3.E.3</div>
 **Friction loss curve for mechanical pulp, shaded to show individual regions**
 ![](./images/fig3_E_4.png#center "")
-<div class="figure-label">(Fig. 3.E.4)</div>
+<div class="figure-label">Fig. 3.E.4</div>
 
 Regions shown in Fig. 3.E.3 may be described as follows:
 
@@ -157,8 +157,8 @@ pipe frictional losses in each of the regions.
 of v<sub>max</sub> is determined using Equation
 (3.E.1) and data given in Table I.
 
+<div class="equation-label" >(Eq. 3.E.1)</div>
 =+=
-<span class= equation-label >(Eq. 3.E.1)</span>
 $$ v_{max} = {K'·C^{σ}} (ft/s) $$
 =+=
 
@@ -189,8 +189,8 @@ the value of flow resistance (Δh/L) may be calculated
 using equation 3.E.2 and data given in Table II
 and the appendices.
 
+<div class="equation-label" >(Eq. 3.E.2)</div>
 =+=
-<span class= equation-label >(Eq. 3.E.2)</span>
 $$ Δh/L = F·K·v^{α}·C^{β}·D^{γ}\, (ft/100\, ft) $$
 =+=
 
@@ -214,8 +214,8 @@ velocity is actually v<sub>w</sub>·
 at the onset of drag reduction is determined
 using equation 3.E.3.
 
+<div class="equation-label" >(Eq. 3.E.3)</div>
 =+=
-<span class= equation-label >(Eq. 3.E.3)</span>
 $$ v_{w} = 4.00·C^{1.40} (ft/s) $$
 =+=
 
@@ -237,8 +237,8 @@ Factor vs. Reynolds Number plot ([3],for example), or approximated
 from the following equation (based on
 the Blasius equation).
 
+<div class="equation-label" >(Eq. 3.E.4)</div>
 =+=
-<span class= equation-label >(Eq. 3.E.4)</span>
 $$ (Δh/L)_{w} = 0.58·v^{1.75}·D^{-1.25}\,(ft/100\, ft) $$
 =+=
 
@@ -309,8 +309,8 @@ The following gives supplemental information to that provided in the main text.
 
 **1) Rate of flow, Q**
 
+<div class="equation-label" >(Eq. 3.E.5)</div>
 =+=
-<span class= equation-label >(Eq. 3.E.5)</span>
 $$ Q = {{16.65·(T.P.D.)}\over C} \, (gpm) $$
 =+=
 
@@ -325,13 +325,13 @@ and
 
 **2) Bulk velocity, v**
 
+<div class="equation-label" >(Eq. 3.E.6)</div>
 =+=
-<span class= equation-label >(Eq. 3.E.6)</span>
 $$ v = {{0.321·Q}\over A}\, (ft/s),\, or $$
 =+=
 
+<div class="equation-label" >(Eq. 3.E.7)</div>
 =+=
-<span class= equation-label >(Eq. 3.E.7)</span>
 $$ v = {{0.4085·Q}\over D^2}\, (ft/s) $$
 =+=
 
@@ -343,8 +343,8 @@ where:
 
 **3) Multiplication Factor, F (included in Equation (3.E.2))**
 
+<div class="equation-label" >(Eq. 3.E.8)</div>
 =+=
-<span class= equation-label >(Eq. 3.E.8)</span>
 $$ F = {F_1}·{F_2}·{F_3}·{F_4}·{F_5,} $$
 =+=
 
@@ -352,8 +352,8 @@ where:
 
 - F<sub>1</sub> is the correction factor for temperature. Friction loss calculations are normally based on a reference pulp temperature of 95°F. The flow resistance may be increased or decreased by 1 percent for each 1.8°F below or above 95°F, respectively. This may be expressed as follows (where T = pulp temperature (°F)):
 
+<div class="equation-label" >(Eq. 3.E.9)</div>
 =+=
-<span class= equation-label >(Eq. 3.E.9)</span>
 $$ F_1 = 1.526 - 0.00556·T $$
 =+=
 

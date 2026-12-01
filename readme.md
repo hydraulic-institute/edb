@@ -393,11 +393,14 @@ You may find the following links instructive - however remember that there is a 
 Often within text content you will want to embed references to equations, figures, calculations, tables, demonstrators etc.  You may apply labels (i.e. Eq. 2.1) to equations by embedding using `<div>` element with class `figure-label`, `equation-label`, `calculation-label`, `demo-label` before, afer or in the first line within the block.  These classes are defined in `style.less`:
 
 ```
-<div class='equation-label'>Eq. 1</div>
+<div class='equation-label'>(Eq. 1)</div>
 =+= 
 $$ \sqrt {x + 9} $$
 =+= 
 ```
+
+Equation labels should be inside parentheses.
+Figure and Table labels should not be inside parentheses.
 
 ### Tables
 

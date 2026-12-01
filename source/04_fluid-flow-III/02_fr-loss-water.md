@@ -11,8 +11,8 @@ description: Loss coefficients for pipe fittings and valves and how to calculate
 
 The resistance to flow (head loss) caused by a valve or fitting may be computed from equation 3.B.1.
 
+<div class="equation-label">(Eq. 3.B.1)</div>
 =+=
-<span class= equation-label>(Eq. 3.B.1)</span>
 $$ h_f = K·{v^2 \over 2·g} $$
 =+=
 
@@ -27,8 +27,8 @@ Values of (K) for valves, fittings and bends may be referenced in Figures. 3.B.1
 
 Component (minor) losses can be summed together with the pipe losses to determine an overall frictional loss for the system, producing the equation
 
+<div class="equation-label" ><a id="eq3b2"></a>(Eq. 3.B.2)</div>
 =+=
-<span class= equation-label ><a id="eq3b2"></a>(Eq. 3.B.2)</span>
 $$ h_f = {({f·L \over D} + ΣK) · {v^2 \over 2·g}} $$
 =+=
 
@@ -43,16 +43,16 @@ Cast iron flanged elbows and drainage-type elbows may be expected to approximate
 
 ### Typical Resistance Coefficients for Fittings [2]
 ![](./images/table-32a.png#center "")
-<div class="figure-label">(Fig. 3.B.1a)</div>
+<div class="figure-label">Fig. 3.B.1a</div>
 ### Typical Resistance Coefficients for Fittings [3]
 ![](./images/table-32b.png#center "")
-<div class="figure-label">(Fig. 3.B.1b)</div>
+<div class="figure-label">Fig. 3.B.1b</div>
 
 1. The value of D given in the Figures 3.B.1a and 3.B.1b is nominal IPS (Iron Pipe Size).
 2. For velocities below <units us="15 feet per second" metric = "4.6 meters per second"></units>, check valves and foot valves will be only partially open and will exhibit higher values of K than that shown in the charts.
 ### Resistance Coefficients for Miter Bends at Reynolds Number ≈ 2.25 x 10<sup>5</sup> [4]
 ![](./images/miter-bends.png#center "")
-<div class="figure-label">(Fig. 3.B.3)</div>
+<div class="figure-label">Fig. 3.B.3</div>
 
 K<sub>s</sub> = Resistance coefficient for smooth surface
 
@@ -77,30 +77,34 @@ data: K-variation.csv
 ### Resistance Coefficients for 90 Degree Bends of Uniform Diameter [6]
 
 ![](./images/IIIB-5A.png#center "")
-<div class="figure-label">(Fig. 3.B.2)</div>
+<div class="figure-label">Fig. 3.B.2</div>
 
 Resistance coefficients for pipe bends with less than 90-degree deflection angles as reported by Wasielewski [5] are shown Fig. 3.B.3. The curves shown are for smooth surfaces but may be used as a guide to approximate the resistance coefficients for surfaces of moderate roughness such as clean steel and cast iron. Figs. 3.B.2 and 3.B.3 are not reliable below R/D = 1, where R is the radius of the elbow in feet. The approximate radius of a flanged elbow may be obtained by subtracting the flange thickness from the center-to-face dimension. The center-to-face dimension for a reducing elbow is usually identical to that of an elbow of the same straight size as the larger end.
 
 ### Resistance Coefficients for 90 Degree Bends of Uniform Diameter and Smooth Surface at Reynolds Number ≈ 2.25 x 10<sup>5</sup> [7]
 
 ![](./images/IIIB-5B.png#center "")
-<div class="figure-label">(Fig. 3.B.3)</div>
+<div class="figure-label">Fig. 3.B.3</div>
 
 The resistance to flow (head loss) caused by a sudden enlargement may be computed from equation 3.B.3a when velocities are known, equation 3.B.3b when areas are known, 3.B.3c when diameters are known, and 3.B.3d when downstream velocity is known.
+
+<div class="equation-label" >(Eq. 3.B.3a)</div>
 =+=
-<span class= equation-label >(Eq. 3.B.3a)</span>
 $$h_{f} = K·{{(v_1 - v_2)^2} \over {2·g}}$$
 =+=
+
+<div class="equation-label" >(Eq. 3.B.3b)</div>
 =+=
-<span class= equation-label >(Eq. 3.B.3b)</span>
 $$ h_{f} = K·(1 - {A_1 \over A_2})^2 · {v_1^2 \over 2·g}$$
 =+=
+
+<div class="equation-label" >(Eq. 3.B.3c)</div>
 =+=
-<span class= equation-label >(Eq. 3.B.3c)</span>
 $$ h_{f} = K·[1 - ({D_1 \over D_2})^2]^2 · {v_1^2 \over 2·g}$$
 =+=
+
+<div class="equation-label" >(Eq. 3.B.3d)</div>
 =+=
-<span class= equation-label >(Eq. 3.B.3d)</span>
 $$ h_{f} = K·[{({D_2 \over D_1})^2 - 1 }]^2 · {v_2^2 \over 2·g}$$
 =+=
 
@@ -116,8 +120,8 @@ where:
 
 Equation 3.B.3 is useful for computing the resistance to flow caused by conical increasers and diffusers. Values of (K) for conical increasers based on data reported by Gibson [8] are given in Fig. 3.B.4 or may be computed by equation 3.B.4.
 
+<div class="equation-label" >(Eq. 3.B.4)</div>
 =+=
-<span class= equation-label >(Eq. 3.B.4)</span>
 $$K = 3.50·({\tan({\theta \over 2})})^{1.22}$$
 =+=
 
@@ -129,7 +133,7 @@ Equation (3.B.4) applies only to values of θ between 7.5 and 35 degrees. Notewo
 
 ### Resistance Coefficients for Increasers and Diffusers [8][9]
 ![](./images/Resistance-Coefficients-Increasers-Diffusers.png#center "")
-<div class="figure-label">(Fig. 3.B.4)</div>
+<div class="figure-label">Fig. 3.B.4</div>
 
 ### References
 2.	Hydraulic Institute, Engineering Data Book, Second Edition, 1990, Table 32a.
