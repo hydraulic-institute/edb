@@ -42,7 +42,7 @@ Visual Studio Code allows you to open a folder - `edb` - which is the most effic
 
 To build EDB content, you will need Python installed, and you will need to install a series of dependencies.
 
-Download and install Python version 3.7 or above [here](https://www.python.org/downloads/release/python-373/)
+Download and install Python version 3.7 or above (no higher than 3.11) [here](https://www.python.org/downloads/release/python-373/)
 
 ### Do not go beyond version 3.11
 
@@ -59,11 +59,14 @@ Next, execute the following commands one by one. There are dependencies for the 
 ```
 #Install the Virtual Environment
 $> pip3 install virtualenv
-$> python3 -m venv env
+$> python3.11 -m venv env
 
 #Activate the Virtual Environment
 $> .\env\Scripts\activate <- # IF USING WINDOWS CMD or POWERSHELL
 $> source env/bin/activate  <- # IF USING LINUX or MAC or BASH SHELL
+
+#Check your python version.  It should be between 3.7 and 3.11
+$> python --version 
 
 #Open an new terminal window to confirm your virtual environment is active.  If you are using VSCode, a window may pop up and ask if you want to activate the virtual environment for your workspace.  Click on "Yes"
 
