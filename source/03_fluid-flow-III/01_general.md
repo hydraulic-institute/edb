@@ -1,7 +1,7 @@
 -----
 title:  A) Pipe Frictional Losses
 tabtitle: Pipe Frictional Losses | HI Data Tool 
-date: July 19th, 2024
+date: December 1st, 2026
 description: Calculate pipe friction loss using the Colebrook equation, which uses the Darcy Weisbach friction factor, relative roughness, reynolds number and moody diagram.
 -----
 
@@ -125,6 +125,118 @@ Additional information on viscosity can be found <a href="/fluid-properties-II/v
 
 ![](./images/Kinematic-Viscosity-Fluids.png#center "")
 <div class="figure-label">(Fig. 3.A.2)</div>
+
+### Hazen Williams Equation
+
+In addition to the Darcy Weisbach equation, the Hazen Williams equation is also used to calculate headloss in closed conduits.  The Hazen Williams equation has been used for many years in water supply engineering and became popular because it is an explicit equation providing a direction solution.   It is an easy to use, well documented, explicit equation, based upon field testing of existing pipes in service.  However, it is only applicable to water at standard temperature within a limited diameter and velocity range that generally applies to the transition zone of the Moody diagram.  The original form of the Hazen Williams equation is presented as Equation 3.A.7.
+
+=+=
+<span class= equation-label >(Eq. 3.A.7)</span>
+[units=us]
+$$v = 1.318 · C · R<sup>0.63</sup> · S<sup>0.54</sup>$$
+=+=
+
+=+=
+<span class= equation-label >(Eq. 3.A.7)</span>
+[units=metric]
+$$v = 0.849 · C · R<sup>0.63</sup> · S<sup>0.54</sup>$$
+=+=
+
+where:
+
+- v is velocity in <units us="ft/s" metric="m/s"/>
+- C is the Hazen Williams coefficient
+- R is hydraulic radius in <units us="ft" metric="m"/>
+- S is friction slop in <units us="ft/ft" metric="m/m"/>
+
+Equation 3.A.7 can be rearranged to solve for head loss (h<sub><i>l</i></sub>) as showin in Equation 3.A.8 considering the following:
+
+- Friction slope (S) is the head loss (h<sub><i>l</i></sub>) divided by length (L).
+- The hydraulic radius (R) is the area divided by the wetted perimeter; therefore, R is the diameter (D) divided by four (4) for full circular pipes.
+- Flow rate (Q) is velocity (v) times area (A).
+
+=+=
+<span class= equation-label >(Eq. 3.A.8)</span>
+[units=us]
+$$h_{l} = {{4.72 · Q<sup>1.852</sup> · L}\over C<sup>1.852</sup> · D<sup>4.87</sup>}
+=+=
+
+=+=
+<span class= equation-label >(Eq. 3.A.8)</span>
+[units=metric]
+$$h_{l} = {{10.65 · Q<sup>1.852</sup> · L}\over C<sup>1.852</sup> · D<sup>4.87</sup>}
+=+=
+
+where:
+
+- h<sub><i>l</i></sub> is friction head loss in <units us="ft" metric="m"/>
+- Q is flow rate in <units us="ft<sup>3</sup>/s" metric="m<sup>3</sup>/s"/>
+- L is pipe length in <units us="ft" metric="m"/>
+- D is diameter in <units us="ft" metric="m"/>
+
+Typical Values for C Factors for new pipes conveying clean water are provided in Table 3.A.2.  These values were obtained from fluid mechanics texts and handbooks and are generally provided with no or little guidance or background information as to how to select or apply the C factor.  So, the Engineer assumes that the C Factor is a constant and applicable to all diameters, velocities, and service water.  In addition, literature generally provides numerous values or ranges of C Factors, this variability can lead to calculation errors. 
+
+=|=
+title: Typical C Factors for New Pipe with Clean Water
+data: c-factors.csv
+scrolling: false
+=|=
+<div class="table-label">Tbl. 3.A.2</div>
+
+In addition to Table 3.A.2, AWWA Manual M-11, Steel Pipe – A Guide for Design and Installation for cement mortar lined steel pipe design offers a relationship between C Factors and pipe diameters for water service included as Equations 3.A.9 and 3.A.10 for new mortar lined steel pipe and aged pipes respectively.
+
+New mortar lined steel pipe:
+
+=+=
+<span class= equation-label >(Eq. 3.A.9)</span>
+[units=us]
+$$C = 140 + 0.17 · D
+=+=
+
+=+=
+<span class= equation-label >(Eq. 3.A.9)</span>
+[units=metric]
+$$C = 140 + 0.0066929 · D
+=+=
+
+where:
+
+- D is diameter in <units us="inches" metric="mm"/>
+
+Aged pipe conditions for long term considerations of lining deterioration, slime buildup, etc.:  
+
+=+=
+<span class= equation-label >(Eq. 3.A.10)</span>
+[units=us]
+$$C = 130 + 0.16 · D
+=+=
+
+=+=
+<span class= equation-label >(Eq. 3.A.10)</span>
+[units=metric]
+$$C = 130 + 0.0062992 · D
+=+=
+
+where:
+
+- D is diameter in <units us="inches" metric="mm"/>
+
+Chin demonstrated the Hazen Williams equation is applicable to the flow of water at <units us="61 °F" metric="16 °C"/> in pipes with diameters between <units us="2 inches and 72 inches" metric="50 mm and 1850 mm"/>, and flow velocities less than <units us="10 ft/s" metric="3 m/s"/> (Chin 1998).  However, most literature indicates that the Hazen Williams equation is most accurate for water at standard temperature of <units us="68 °F" metric="20 °C"/>, and typical pipe sizes and velocities found in water supply, <units us="24 inch" metric="0.6 m"/> diameter and less with a velocity of <units us="3.3 ft/s" metric="1 m/s"/>, indicating that the formula becomes increasingly inaccurate as Reynolds number deviates from 5x10^5.  
+
+Applying the Hazen Williams equation to very cold or hot water, or unusually high or low velocities can result in significant errors.  Field testing has shown that C varies with pipe diameter as well as pipe material type although a single value of C for each pipe material is generally presented in the literature (Table 3.A.2).  Many authors have shown that the Hazen Williams C factor has a strong Reynolds number dependence and is mostly applicable to where the pipe is relatively smooth and in the early part of the transition to rough flow.  
+
+- Jain demonstrated an error of up to 39% can be expected in the evaluation of the velocity by the Hazen Williams equation over a wide range of diameters and friction slopes (head loss) (Jain 1978).   
+- Lamont indicated that the Hazen Williams equation should not be applied to the fully turbulent flow region and when C Factors are less than 100 (Lamont 1981).  
+- Liou noted importance of understanding limitations and proper use of the Hazen Williams equation since the roughness coefficient (C), is strictly limited to a particular flow condition, pipe size, and water temperature, and application outside this range can lead to significant errors (Liou 1998).  
+
+Figure 3.A.3 illustrates how the C Factor varies with diameter assuming water at <units us="68 °F" metric="20 °C"/> and a velocity of <units us="3 ft/s" metric="0.9 m/s"/> for pipe ranging from <units us="4 to 84 inches" metric="100 to 2100 mm"/> in diameter.  As seen in Figure 3.A.3, C Factors increase between 10 and 40% with increasing diameter.  Misapplying the C Factor could therefore provide a significant error in head loss calculations.  
+
+
+![](./images/c-factor.png#center "")
+<div class="figure-label">(Fig. 3.A.3)</div>
+
+Despite the limitations identified above, the range of applicability falls into the general range of use for most municipal water conveyance systems. 
+
 =^=
 title: Pump System Optimization Guidebook (PSO)
 description: This guidebook is intended to assist those who need to understand details of pump system optimization coupled with important capital equipment decisions. It presents practical information for those who have not had broad exposure to pumping systems and for those who wish to improve the systems for which they are responsible.
@@ -136,3 +248,7 @@ hide_price: true
 
 ### References
 1. L.F. Moody, "Friction factors for Pipe Flow", Trans. A.S.M.E., Vol 66, 1944
+2. Chin, D.A., (1999), Water Resources Engineering, Prentice Hall
+3. Jain, Akalank K., D. M. Mohan, and P. Khanna. "Modified Hazen-Williams formula." Journal of the Environmental Engineering Division 104.1 (1978): 137-146.
+4. Lamont, P. A. (1981). Common pipe flow formulas compared with the theory of roughness. Journal (American Water Works Association), 73(5):274–280, URL: http://www. jstor.org/stable/41271185.
+5. Liou, C. (1998)., Limitations and Proper Use of the Hazen-Williams Equation, Journal of Hydraulic Engineering, 124(9), 951–954. 
