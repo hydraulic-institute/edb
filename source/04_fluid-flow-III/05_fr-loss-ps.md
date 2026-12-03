@@ -338,7 +338,7 @@ $$ v = {{0.4085·Q}\over D^2}\, (ft/s) $$
 where:
 
 - Q = rate of flow (gpm)
-- A = inside area of pipe (in^2^)
+- A = inside area of pipe (in<sup>2</sup>)
 - D = inside diameter of pipe (in)
 
 **3) Multiplication Factor, F (included in Equation (3.E.2))**

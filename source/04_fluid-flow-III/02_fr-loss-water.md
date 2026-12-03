@@ -156,11 +156,11 @@ $$K_v = Q{\sqrt{S\over{{\Delta}P}}}$$
 =+=
 where:
 
-- *Q* = Flow rate, m^3^/h
+- *Q* = Flow rate, m<sup>3</sup>/h
 - *s* = Specific gravity of the fluid
 - *ΔP *= Pressure drop across the valve or device, bar
 
-Valve manufacturers typically publish C<sub>v</sub> and/or K<sub>v</sub> values for their products. A published C<sub>v</sub> value represents the flow rate in gpm that results in a 1 psi pressure drop across the valve. Similarly, a published K<sub>v</sub> value represents the flow rate in m^3^/h that results in a 1 bar (1 bar = 100 kPa) pressure drop across the valve.   
+Valve manufacturers typically publish C<sub>v</sub> and/or K<sub>v</sub> values for their products. A published C<sub>v</sub> value represents the flow rate in gpm that results in a 1 psi pressure drop across the valve. Similarly, a published K<sub>v</sub> value represents the flow rate in m<sup>3</sup>/h that results in a 1 bar (1 bar = 100 kPa) pressure drop across the valve.   
 
 Note that C<sub>v</sub> and K<sub>v</sub> are related by equation 3.B.7
 <div class="equation-label" >(Eq. 3.B.7)</div>
