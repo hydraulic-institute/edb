@@ -19,7 +19,7 @@ It is **not** a typical SPA framework app. Most “pages” are generated HTML p
 
 ```bash
 # Python ≤ 3.11 (required; some deps break on newer versions)
-python3 -m venv env
+python3.11 -m venv env
 source env/bin/activate          # Windows: .\env\Scripts\activate
 pip install -r requirements.txt
 
@@ -319,6 +319,12 @@ Common content errors:
 | `generate/static/style.less` | Global styles |
 
 Do not hand-edit `build/` except for local debugging; the next build overwrites it.
+
+To serve up the code directly from the `build/` folder:
+- Open a terminal window
+- cd into the build directory
+- $> python3.11 -m http.server [port] - where [port] is an integer between 3000-9000 (typically 8080)
+- Open `http://localhost:[port]`  (ex:  `http://localhost:8080`)
 
 ---
 

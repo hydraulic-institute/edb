@@ -56,17 +56,22 @@ Next, execute the following commands one by one. There are dependencies for the 
 
 *Note, depending on how Python was installed, particularly on Windows, you may need to type* `python`*, and not* `python3` *on the command line.  Same with* `pip` */* `pip3`*.*
 
+#Check your python version.  It should be between 3.7 and 3.11
+$> python --version 
+
+If you have newer version(s) of python installed, your default version might be python3.13 or higher.  You'll need to make sure you have version 3.11:
+$> python3.11 --version
+
 ```
 #Install the Virtual Environment
 $> pip3 install virtualenv
+# Notice the python3.11 command. This will ensure your virtual environment uses python 3.11.  
 $> python3.11 -m venv env
+# Now Check the env/pyvenv.cfg file (that should have been automatically created) to make sure the path to python 3.11 is set up properly.  If so, as long as you are in the virtual environment, you can use "python" for any further python commands.
 
 #Activate the Virtual Environment
 $> .\env\Scripts\activate <- # IF USING WINDOWS CMD or POWERSHELL
 $> source env/bin/activate  <- # IF USING LINUX or MAC or BASH SHELL
-
-#Check your python version.  It should be between 3.7 and 3.11
-$> python --version 
 
 #Open an new terminal window to confirm your virtual environment is active.  If you are using VSCode, a window may pop up and ask if you want to activate the virtual environment for your workspace.  Click on "Yes"
 
@@ -107,7 +112,7 @@ set PATH=%PATH%;C:\your\path\here\
 There is already content in the EDB, so as a quick check that you have everythign setup correctly on your machine, issue the following command:
 
 ```
-python3 serve.py
+python serve.py
 ```
 
 This builds the EDB content and launches a web server locally on your machine.  The functionality of this tool is described in more detail later in this readme, but for now, open a web browser and navigate to [http://localhost:8080](http://localhost:8080).
@@ -834,16 +839,24 @@ All work should be done from within the `source` directory.  While you can build
 development is to execute the following command from the root project directory:
 
 ```
-python3 serve.py
+python serve.py
 ```
 
-This script automatically builds the EDB, and monitors file changes in the `source` directory.  Any time you save a modification, the EDB is automatically rebuilt.
+This script automatically builds the EDB and deposits files in the `build` folder, kicks off a web server, and monitors file changes in the `source` directory.  Any time you save a modification, the EDB is automatically rebuilt.
 
 *The file system monitoring is not perfect.*  When creating new files, for example, it is possible the `server.py` script will fail, as it will attempt to generate the site from partial / empty files.  If this happens, type Ctrl+c a few times to kill the script, and re-launch it when ready to view.
 
 The EDB is always built to the `build` directory.  The files contained there are suitable for viewing with a web browser - *but you shouldn't open them directly* by clicking on them.  **Instead, the** `server` **script also launches a local web server** so you can view the built EDB in your web browser exactly as if it is deployed.
 
 To view the EDB while you are developing, got to [http://localhost:8080](http://localhost:8080).  While the EDB is automatically rebuilt whenever any source files change, **you must click the refresh button on your web browser to see the changes**.
+
+### Sharing the build folder
+After you build your code, you can zip up the `build` folder and send it to someone who can then run the code on their computer:
+- Python 3.11 must be installed on the persons computer.
+- Open a terminal window
+- cd into the build directory
+- $> python3.11 -m http.server [port] - where [port] is an integer between 3000-9000 (typically 8080)
+- Open `http://localhost:[port]`  (ex:  `http://localhost:8080`)
 
 ## Version control with `git`
 
@@ -976,7 +989,7 @@ To Deploy:
 - Follow any additional instructions.  Include a description if you are able.
 - Your website will be deployed!
 
-# Website PDF Generation
+# Website PDF Generation *Needs work!*
 
 Relies on `pandoc`
 
@@ -988,7 +1001,7 @@ sudo apt-get install texlive-xetex
 ```
 
 ```
-python3 build-pdf
+python build-pdf
 ```
 
 sudo apt-get install chromium-browser
