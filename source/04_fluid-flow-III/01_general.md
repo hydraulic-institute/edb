@@ -132,14 +132,13 @@ In addition to the Darcy Weisbach equation, the Hazen Williams equation is also 
 
 <div class="equation-label" >(Eq. 3.A.7)</div>
 =+=
-[units=us]
-$$ v = 1.318 · C · R<sup>0.63</sup> · S<sup>0.54</sup> $$
+[units = us]
+$$ v = 1.318 · C · R^{0.63} · S^{0.54} $$
 =+=
 
-<div class="equation-label" >(Eq. 3.A.7)</div>
 =+=
-[units=metric]
-$$ v = 0.849 · C · R<sup>0.63</sup> · S<sup>0.54</sup> $$
+[units = metric]
+$$ v = 0.849 · C · R^{0.63} · S^{0.54} $$
 =+=
 
 where:
@@ -161,7 +160,6 @@ Equation 3.A.7 can be rearranged to solve for head loss (h<sub><i>f</i></sub>) a
 $$ h_f = {{4.72 · Q^{1.852} · L} \over {C^{1.852} · D^{4.87}}} $$
 =+=
 
-<div class="equation-label" >(Eq. 3.A.8)</div>
 =+=
 [units = metric]
 $$ h_f = {{10.65 · Q^{1.852} · L} \over {C^{1.852} · D^{4.87}}} $$
@@ -189,14 +187,13 @@ New mortar lined steel pipe:
 
 <div class="equation-label" >(Eq. 3.A.9)</div>
 =+=
-[units=us]
-$$ C = 140 + 0.17 · D $$
+[units = us]
+$$C = 140 + 0.17 · D$$
 =+=
 
-<div class="equation-label" >(Eq. 3.A.9)</div>
 =+=
-[units=metric]
-$$ C = 140 + 0.0066929 · D $$
+[units = metric]
+$$C = 140 + 0.0066929 · D$$
 =+=
 
 where:
@@ -207,13 +204,12 @@ Aged pipe conditions for long term considerations of lining deterioration, slime
 
 <div class="equation-label" >(Eq. 3.A.10)</div>
 =+=
-[units=us]
+[units = us]
 $$ C = 130 + 0.16 · D $$
 =+=
 
-<div class="equation-label" >(Eq. 3.A.10)</div>
 =+=
-[units=metric]
+[units = metric]
 $$ C = 130 + 0.0062992 · D $$
 =+=
 
@@ -221,7 +217,7 @@ where:
 
 - D is diameter in <units us="inches" metric="mm"/>
 
-Chin demonstrated the Hazen Williams equation is applicable to the flow of water at <units us="61 °F" metric="16 °C"/> in pipes with diameters between <units us="2 inches and 72 inches" metric="50 mm and 1850 mm"/>, and flow velocities less than <units us="10 ft/s" metric="3 m/s"/> (Chin 1998).  However, most literature indicates that the Hazen Williams equation is most accurate for water at standard temperature of <units us="68 °F" metric="20 °C"/>, and typical pipe sizes and velocities found in water supply, <units us="24 inch" metric="0.6 m"/> diameter and less with a velocity of <units us="3.3 ft/s" metric="1 m/s"/>, indicating that the formula becomes increasingly inaccurate as Reynolds number deviates from 5x10^5.  
+<units us="Chin demonstrated the Hazen Williams equation is applicable to the flow of water at 61 °F in pipes with diameters between 2 inches and 72 inches, and flow velocities less than 10 ft/s (Chin 1998).  However, most literature indicates that the Hazen Williams equation is most accurate for water at standard temperature of 68 °F, and typical pipe sizes and velocities found in water supply, 24 inch diameter and less with a velocity of 3.3 ft/s, indicating that the formula becomes increasingly inaccurate as Reynolds number deviates from 5x10^5." metric="Chin demonstrated the Hazen Williams equation is applicable to the flow of water at 16 °C in pipes with diameters between 50 mm and 1850 mm, and flow velocities less than 3 m/s (Chin 1998).  However, most literature indicates that the Hazen Williams equation is most accurate for water at standard temperature of 20 °C, and typical pipe sizes and velocities found in water supply, 0.6 m diameter and less with a velocity of 1 m/s, indicating that the formula becomes increasingly inaccurate as Reynolds number deviates from 5x10^5."/> 
 
 Applying the Hazen Williams equation to very cold or hot water, or unusually high or low velocities can result in significant errors.  Field testing has shown that C varies with pipe diameter as well as pipe material type although a single value of C for each pipe material is generally presented in the literature (Table 3.A.2).  Many authors have shown that the Hazen Williams C factor has a strong Reynolds number dependence and is mostly applicable to where the pipe is relatively smooth and in the early part of the transition to rough flow.  
 
@@ -229,7 +225,7 @@ Applying the Hazen Williams equation to very cold or hot water, or unusually hig
 - Lamont indicated that the Hazen Williams equation should not be applied to the fully turbulent flow region and when C Factors are less than 100 (Lamont 1981).  
 - Liou noted importance of understanding limitations and proper use of the Hazen Williams equation since the roughness coefficient (C), is strictly limited to a particular flow condition, pipe size, and water temperature, and application outside this range can lead to significant errors (Liou 1998).  
 
-Figure 3.A.3 illustrates how the C Factor varies with diameter assuming water at <units us="68 °F" metric="20 °C"/> and a velocity of <units us="3 ft/s" metric="0.9 m/s"/> for pipe ranging from <units us="4 to 84 inches" metric="100 to 2100 mm"/> in diameter.  As seen in Figure 3.A.3, C Factors increase between 10 and 40% with increasing diameter.  Misapplying the C Factor could therefore provide a significant error in head loss calculations.  
+<units us="Figure 3.A.3 illustrates how the C Factor varies with diameter assuming water at 68 °F and a velocity of 3 ft/s for pipe ranging from 4 to 84 inches in diameter.  As seen in Figure 3.A.3, C Factors increase between 10 and 40% with increasing diameter.  Misapplying the C Factor could therefore provide a significant error in headloss calculations." metric="Figure 3.A.3 illustrates how the C Factor varies with diameter assuming water at 20 °C and a velocity of 0.9 m/s for pipe ranging from 100 to 2100 mm in diameter.  As seen in Figure 3.A.3, C Factors increase between 10 and 40% with increasing diameter.  Misapplying the C Factor could therefore provide a significant error in headloss calculations."/> 
 
 
 ![](./images/c-factor.png#center "")

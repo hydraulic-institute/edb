@@ -1,7 +1,7 @@
 -----
 title:  B) Losses in Valves, Fittings, and Bends
 tabtitle: Pipe Fitting Frictional Losses | HI Data Tool 
-date: April 19th, 2024
+date: December 2nd, 2026
 description: Loss coefficients for pipe fittings and valves and how to calculate frictional head loss through fittings and valves.
 -----
 
@@ -11,7 +11,7 @@ description: Loss coefficients for pipe fittings and valves and how to calculate
 
 The resistance to flow (head loss) caused by a valve or fitting may be computed from equation 3.B.1.
 
-<div class="equation-label">(Eq. 3.B.1)</div>
+<div class="equation-label"><a id="eq3b1"></a>(Eq. 3.B.1)</div>
 =+=
 $$ h_f = K·{v^2 \over 2·g} $$
 =+=
@@ -135,6 +135,83 @@ Equation (3.B.4) applies only to values of θ between 7.5 and 35 degrees. Notewo
 ![](./images/Resistance-Coefficients-Increasers-Diffusers.png#center "")
 <div class="figure-label">Fig. 3.B.4</div>
 
+### Valve Flow Coefficient (C<sub>v</sub>/K<sub>v</sub>) to Resistance Coefficient (K) Conversions
+
+The flow coefficient (C<sub>v</sub> or K<sub>v</sub>) is a relative measure that describes the relationship between flow rate and pressure loss through a valve or device. C<sub>v</sub> is used for US units and K<sub>v</sub> is used for metric units. 
+C<sub>v</sub> is defined in equation 3.B.5.
+<div class="equation-label" >(Eq. 3.B.5)</div>
+=+=
+$$C_v = Q{\sqrt{S\over{{\Delta}P}}}$$
+=+=
+where:
+
+- *Q* = Flow rate, gpm
+- *s* = Specific gravity of the fluid
+- *ΔP* = Pressure drop across the valve or device, psi
+
+K<sub>v</sub> is defined in equation 3.B.6
+<div class="equation-label" >(Eq. 3.B.6)</div>
+=+=
+$$K_v = Q{\sqrt{S\over{{\Delta}P}}}$$
+=+=
+where:
+
+- *Q* = Flow rate, m^3^/h
+- *s* = Specific gravity of the fluid
+- *ΔP *= Pressure drop across the valve or device, bar
+
+Valve manufacturers typically publish C<sub>v</sub> and/or K<sub>v</sub> values for their products. A published C<sub>v</sub> value represents the flow rate in gpm that results in a 1 psi pressure drop across the valve. Similarly, a published K<sub>v</sub> value represents the flow rate in m^3^/h that results in a 1 bar (1 bar = 100 kPa) pressure drop across the valve.   
+
+Note that C<sub>v</sub> and K<sub>v</sub> are related by equation 3.B.7
+<div class="equation-label" >(Eq. 3.B.7)</div>
+=+=
+$$K_v = 0.865 · C_v$$
+=+=
+
+Both C<sub>v</sub> and K<sub>v</sub> can be converted to a dimensionless resistance coefficient, *K*, using the minor loss equation in conjunction with the appropriate C<sub>v</sub> or K<sub>v</sub> relationship.
+The minor loss equation is expressed in equation [Eq.3.B.1](#eq3b1). 
+
+Because a published C<sub>v</sub> represents the flow rate (gpm) that produces a 1 psi pressure drop across the valve, all required information is available to calculate the corresponding K factor. Pressure drop and headloss are equivalent, and the velocity can be determined from the valve diameter and C<sub>v</sub> value.
+
+### Conversion to K example
+
+Below is an example of converting a C<sub>v</sub> value to a minor loss coefficient (K) for a 12 inch valve with a C<sub>v</sub> of 4,140.
+
+Given:
+  
+  - C<sub>v</sub> = 4,140 gpm at a pressure drop of 1 psi
+  - Specific Gravity (s) = 1.0
+
+Step 1: Calculate headloss in feet
+=+=
+<script type="math/tex">h_f = {{\Delta P}\over\Upsilon}</script>, whereas <script type="math/tex">{\Upsilon}</script> is specific weight of the fluid.
+=+=
+
+=+=
+$$h_f = {{({{1 lb}\over{in^2}} · {{144 in^2}\over{ft^2}})}\over{62.4{lb\over{ft^3}}}} = 2.31 ft$$
+=+=
+
+Step 2: Calculate velocity using the continuity equation (Q=v · A)
+=+=
+$$v = Q\over{A}$$
+=+=
+
+=+=
+$$v = {{4,140 gpm}\over{{7.48 gal/ft^3} · 60 sec/min}}/({{\pi{(1.0 ft)^2}}\over{4}})$$
+=+=
+
+=+=
+$$v = 11.75 ft/s$$
+=+=
+
+Step 3: Calculate the K factor using the minor loss equation
+=+=
+$$K = {(2 · g · h_f)}\over{v^2}$$
+=+=
+
+=+=
+$$K = {{2 · 32.2 ft/{s^2} · 2.31 ft}\over{({11.75 ft/s})^2}} = 1.08$$
+=+=
 ### References
 2.	Hydraulic Institute, Engineering Data Book, Second Edition, 1990, Table 32a.
 3.	Hydraulic Institute, Engineering Data Book, Second Edition, 1990, Table 32b.
