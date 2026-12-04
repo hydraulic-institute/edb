@@ -89,13 +89,13 @@ data-us: pipe-roughness-ft.csv
 data-metric: pipe-roughness-mm.csv
 scrolling: false
 =|=
-<div class="table-label">Tbl. 3.A.1</div>
+<div class="table-label">Tbl. 3.A.1 - Typical absolute roughness values for select materials</div>
 
 Determining the frictional roughness of old pipes is beyond this tutorial. Increases in roughness with age depend on the particular chemical properties of the fluid and the metal with which they are in contact. Prior experience or testing should be used to determine an accurate value. For commercial installations, 15 percent should be added to the values shown above.
 
 ### Friction Factor Diagrams
 
-As previously stated, the resistance to the incompressible flow of any fluid (head loss) in any pipe may be computed from equation (3.A.1)
+As previously stated, the resistance to the incompressible flow of any fluid (head loss) in any pipe may be computed from equation 3.A.1.
 
 Values of (*f*) may be obtained directly from Fig. 3.A.1 based on the Reynolds Number (Re) and Relative Roughness (ε/D) of the pipe. Values of (ε) may be obtained from the Roughness Values in Table 3.A.1 where the pipe is new clean asphalt-dipped cast iron, new clean commercial steel or wrought iron, or other materials as shown. There will be probable variations in (ε) for these materials.
 
@@ -110,7 +110,7 @@ $$ f = {64 \over Re}$$
 If the Reynolds Number is above 4000, the flow will usually be turbulent, and the **Moody Diagram** pictured below can be used to determine the friction factor. The range Re = 2000–4000 is called the critical zone in which the flow may be highly unstable and the friction factor indeterminate.
 
 ![](./images/moody-diagram-2.png#center "")
-<div class="figure-label">Fig. 3.A.1</div>
+<div class="figure-label">Fig. 3.A.1 - Moody diagram for friction factor as a function of relative roughness and Reynolds number</div>
 
 ### Kinematic Viscosity
 
@@ -124,7 +124,7 @@ $$v(ft^2/s) = 0.00107639 · stokes = 0.0000107639 · centistokes$$
 Additional information on viscosity can be found <a href="/fluid-properties-II/viscosity.html" target="_blank">here</a>.
 
 ![](./images/Kinematic-Viscosity-Fluids.png#center "")
-<div class="figure-label">Fig. 3.A.2</div>
+<div class="figure-label">Fig. 3.A.2 – Reynolds number as a function of velocity (ft/s) and pipe inside diameter (inches) for fluids with varying viscosities</div>
 
 ### Hazen Williams Equation
 
@@ -179,7 +179,7 @@ title: Typical C Factors for New Pipe with Clean Water
 data: c-factors.csv
 scrolling: false
 =|=
-<div class="table-label">Tbl. 3.A.2</div>
+<div class="table-label">Tbl. 3.A.2 – Typical Hazen Williams C Factors for new pipe and clean water with design range for select materials</div>
 
 In addition to Table 3.A.2, AWWA Manual M-11, *Steel Pipe: A Guide for Design and Installation* for cement mortar lined steel pipe design offers a relationship between C Factors and pipe diameters for water service included as Equations 3.A.9 and 3.A.10 for new mortar lined steel pipe and aged pipes respectively.
 
@@ -229,7 +229,7 @@ Applying the Hazen Williams equation to very cold or hot water, or unusually hig
 
 
 ![](./images/c-factor.png#center "")
-<div class="figure-label">Fig. 3.A.3</div>
+<div class="figure-label">Fig. 3.A.3 – Comparison of calculated C Factor as a function of diameter and absolute roughness (Ks)</div>
 
 Despite the limitations identified above, the range of applicability falls into the general range of use for most municipal water conveyance systems. 
 

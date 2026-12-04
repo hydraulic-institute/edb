@@ -39,20 +39,18 @@ where:
 - D = pipe inside diameter in <units us = "feet" metric = "meters"/>
 - ΣK = sum of the minor losses, which includes losses across valves
 
-Cast iron flanged elbows and drainage-type elbows may be expected to approximate pipe bends. Values of the resistance coefficient (K) may be taken from Fig. 3.B.2. The solid line curves Fig. 3.B.2 are given by Reference 6 with the range of scatter of the test points as indicated. The broken line curves may be used as a guide to probable resistance coefficients for intermediate values of the relative roughness factor ε/D. A value of <units us = "ε = 0.00085 feet" metric = "ε = 0.259 mm"></units>  will be satisfactory for uncoated cast iron and cast steel elbows.
-
-### Typical Resistance Coefficients for Fittings [2]
+### Typical Resistance Coefficients for Inlet, Elbow, Tee and Bend Fittings [1]
 ![](./images/table-32a.png#center "")
-<div class="figure-label">Fig. 3.B.1a</div>
-### Typical Resistance Coefficients for Fittings [3]
+<div class="figure-label">Fig. 3.B.1a Typical Resistance Coefficients for Inlet, Elbow, Tee and Bend Fittings [1]</div>
+### Typical Resistance Coefficients for for Valves, Strainers, Coupling and Enlargement Fittings [2]
 ![](./images/table-32b.png#center "")
-<div class="figure-label">Fig. 3.B.1b</div>
+<div class="figure-label">Fig. 3.B.1b Typical Resistance Coefficients for Valves, Strainers, Coupling and Enlargement Fittings [2]</div>
 
 1. The value of D given in the Figures 3.B.1a and 3.B.1b is nominal IPS (Iron Pipe Size).
 2. For velocities below <units us="15 feet per second" metric = "4.6 meters per second"></units>, check valves and foot valves will be only partially open and will exhibit higher values of K than that shown in the charts.
-### Resistance Coefficients for Miter Bends at Reynolds Number ≈ 2.25 x 10<sup>5</sup> [4]
+### Resistance Coefficients for Miter Bends at Reynolds Number ≈ 2.25 x 10<sup>5</sup> [3]
 ![](./images/miter-bends.png#center "")
-<div class="figure-label">Fig. 3.B.3</div>
+<div class="figure-label">Fig. 3.B.1c Resistance Coefficients for Miter Bends at Reynolds Number ≈ 2.25 x 10<sup>5</sup> [3]</div>
 
 K<sub>s</sub> = Resistance coefficient for smooth surface
 
@@ -69,22 +67,24 @@ hide_price: true
 Wide differences are found in the published values of (K) for all types of valves and fittings as noted in the following table 3.B.1
 
 =|=
-title: Approximate Range of Variation for K [5]
+title: Approximate Range of Variation for K [4]
 data: K-variation.csv
 =|=
-<div class="table-label">Tbl. 3.B.1</div>
+<div class="table-label">Tbl. 3.B.1 Approximate Range of Variation for K [4]</div>
 
-### Resistance Coefficients for 90 Degree Bends of Uniform Diameter [6]
+Cast iron flanged elbows and drainage-type elbows may be expected to approximate pipe bends. Values of the resistance coefficient (K) may be taken from Fig. 3.B.2. The solid line curvesin figure 3.B.2 are given by Reference 5 with the range of scatter of the test points as indicated. The broken line curves may be used as a guide to probable resistance coefficients for intermediate values of the relative roughness factor ε/D. A value of ε = 0.00085 feet (ε = 0.259 mm) will be satisfactory for uncoated cast iron and cast steel elbows.
+
+### Resistance Coefficients for 90 Degree Bends of Uniform Diameter [5]
 
 ![](./images/IIIB-5A.png#center "")
-<div class="figure-label">Fig. 3.B.2</div>
+<div class="figure-label">Fig. 3.B.2 Resistance Coefficients for 90 Degree Bends of Uniform Diameter [5]</div>
 
-Resistance coefficients for pipe bends with less than 90-degree deflection angles as reported by Wasielewski [5] are shown Fig. 3.B.3. The curves shown are for smooth surfaces but may be used as a guide to approximate the resistance coefficients for surfaces of moderate roughness such as clean steel and cast iron. Figs. 3.B.2 and 3.B.3 are not reliable below R/D = 1, where R is the radius of the elbow in feet. The approximate radius of a flanged elbow may be obtained by subtracting the flange thickness from the center-to-face dimension. The center-to-face dimension for a reducing elbow is usually identical to that of an elbow of the same straight size as the larger end.
+Resistance coefficients for pipe bends with less than 90-degree deflection angles as reported by Wasielewski [6] are shown Fig. 3.B.3. The curves shown are for smooth surfaces but may be used as a guide to approximate the resistance coefficients for surfaces of moderate roughness such as clean steel and cast iron. Figs. 3.B.2 and 3.B.3 are not reliable below R/D = 1, where R is the radius of the elbow in feet. The approximate radius of a flanged elbow may be obtained by subtracting the flange thickness from the center-to-face dimension. The center-to-face dimension for a reducing elbow is usually identical to that of an elbow of the same straight size as the larger end.
 
-### Resistance Coefficients for 90 Degree Bends of Uniform Diameter and Smooth Surface at Reynolds Number ≈ 2.25 x 10<sup>5</sup> [7]
+### Resistance Coefficients for Bends of Uniform Diameter and Smooth Surface at Reynolds Number ≈ 2.25 x 10<sup>5</sup> [6]
 
 ![](./images/IIIB-5B.png#center "")
-<div class="figure-label">Fig. 3.B.3</div>
+<div class="figure-label">Fig. 3.B.3 Resistance Coefficients for Bends of Uniform Diameter and Smooth Surface at Reynolds Number ≈ 2.25 x 10<sup>5</sup> [6]</div>
 
 The resistance to flow (head loss) caused by a sudden enlargement may be computed from equation 3.B.3a when velocities are known, equation 3.B.3b when areas are known, 3.B.3c when diameters are known, and 3.B.3d when downstream velocity is known.
 
@@ -131,9 +131,9 @@ where:
 
 Equation (3.B.4) applies only to values of θ between 7.5 and 35 degrees. Noteworthy is the fact that above 50 degrees a sudden enlargement will be as good or better than a conical increaser. Values of (K) for conical diffusers as reported by Russell [9] are shown in Fig. 3.B.4. The values shown include the entrance mouthpiece which accounts in part for the increase over Gibson's values for conical increasers.
 
-### Resistance Coefficients for Increasers and Diffusers [8][9]
+### Resistance Coefficients for Increasers and Diffusers [7][8]
 ![](./images/Resistance-Coefficients-Increasers-Diffusers.png#center "")
-<div class="figure-label">Fig. 3.B.4</div>
+<div class="figure-label">Fig. 3.B.4 Resistance Coefficients for Increasers and Diffusers [7][8]</div>
 
 ### Valve Flow Coefficient (C<sub>v</sub>/K<sub>v</sub>) to Resistance Coefficient (K) Conversions
 
@@ -169,7 +169,7 @@ $$K_v = 0.865 · C_v$$
 =+=
 
 Both C<sub>v</sub> and K<sub>v</sub> can be converted to a dimensionless resistance coefficient, *K*, using the minor loss equation in conjunction with the appropriate C<sub>v</sub> or K<sub>v</sub> relationship.
-The minor loss equation is expressed in equation [Eq.3.B.1](#eq3b1). 
+The minor loss equation is expressed in equation [3.B.1](#eq3b1). 
 
 Because a published C<sub>v</sub> represents the flow rate (gpm) that produces a 1 psi pressure drop across the valve, all required information is available to calculate the corresponding K factor. Pressure drop and headloss are equivalent, and the velocity can be determined from the valve diameter and C<sub>v</sub> value.
 
@@ -184,29 +184,29 @@ Given:
 
 Step 1: Calculate headloss in feet
 =+=
-<script type="math/tex">h_f = {{\Delta P}\over\Upsilon}</script>, whereas <script type="math/tex">{\Upsilon}</script> is specific weight of the fluid.
+<script type="math/tex">h_f = {{\Delta P}\over\gamma}</script>, whereas <script type="math/tex">{\gamma}</script> is specific weight of the fluid.
 =+=
 
 =+=
 $$h_f = {{({{1 lb}\over{in^2}} · {{144 in^2}\over{ft^2}})}\over{62.4{lb\over{ft^3}}}} = 2.31 ft$$
 =+=
 
-Step 2: Calculate velocity using the continuity equation (Q=v · A)
+Step 2: Calculate velocity using the continuity equation (Q = v · A)
 =+=
-$$v = Q\over{A}$$
+$$v = {{Q}\over{A}} = Q({4\over{\pi{D^2}}})$$
 =+=
 
 =+=
-$$v = {{4,140 gpm}\over{{7.48 gal/ft^3} · 60 sec/min}}/({{\pi{(1.0 ft)^2}}\over{4}})$$
+$$v = ({{4140 (gal/min)}\over{{7.48 (gal/{ft^3})} · 60 (sec/min)}})({4\over{\pi{(1 ft)^2}}}) = 11.75 ft/s$$
 =+=
 
 =+=
 $$v = 11.75 ft/s$$
 =+=
 
-Step 3: Calculate the K factor using the minor loss equation
+Step 3: Calculate the K factor by rearranging the minor loss equation 3.B.1
 =+=
-$$K = {(2 · g · h_f)}\over{v^2}$$
+$$K = {{2 · g · h_f}\over{v^2}}$$
 =+=
 
 =+=
