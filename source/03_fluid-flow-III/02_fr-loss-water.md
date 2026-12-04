@@ -1,7 +1,7 @@
 -----
 title:  B) Losses in Valves, Fittings, and Bends
 tabtitle: Pipe Fitting Frictional Losses | HI Data Tool 
-date: April 19th, 2024
+date: December 4th, 2026
 description: Loss coefficients for pipe fittings and valves and how to calculate frictional head loss through fittings and valves.
 -----
 
@@ -39,20 +39,18 @@ where:
 - D = pipe inside diameter in <units us = "feet" metric = "meters"/>
 - ΣK = sum of the minor losses, which includes losses across valves
 
-Cast iron flanged elbows and drainage-type elbows may be expected to approximate pipe bends. Values of the resistance coefficient (K) may be taken from Fig. 3.B.2. The solid line curves Fig. 3.B.2 are given by Reference 6 with the range of scatter of the test points as indicated. The broken line curves may be used as a guide to probable resistance coefficients for intermediate values of the relative roughness factor ε/D. A value of <units us = "ε = 0.00085 feet" metric = "ε = 0.259 mm"></units>  will be satisfactory for uncoated cast iron and cast steel elbows.
-
-### Typical Resistance Coefficients for Fittings [2]
+### Typical Resistance Coefficients for Inlet, Elbow, Tee and Bend Fittings [1]
 ![](./images/table-32a.png#center "")
-<div class="figure-label">(Fig. 3.B.1a)</div>
-### Typical Resistance Coefficients for Fittings [3]
+<div class="figure-label">(Fig. 3.B.1a Typical Resistance Coefficients for Inlet, Elbow, Tee and Bend Fittings [1])</div>
+### Typical Resistance Coefficients for Valves, Strainers, Coupling and Enlargement Fittings [2]
 ![](./images/table-32b.png#center "")
-<div class="figure-label">(Fig. 3.B.1b)</div>
+<div class="figure-label">(Fig. 3.B.1b Typical Resistance Coefficients for Valves, Strainers, Coupling and Enlargement Fittings [2])</div>
 
 1. The value of D given in the Figures 3.B.1a and 3.B.1b is nominal IPS (Iron Pipe Size).
 2. For velocities below <units us="15 feet per second" metric = "4.6 meters per second"></units>, check valves and foot valves will be only partially open and will exhibit higher values of K than that shown in the charts.
-### Resistance Coefficients for Miter Bends at Reynolds Number ≈ 2.25 x 10<sup>5</sup> [4]
+### Resistance Coefficients for Miter Bends at Reynolds Number ≈ 2.25 x 10<sup>5</sup> [3]
 ![](./images/miter-bends.png#center "")
-<div class="figure-label">(Fig. 3.B.3)</div>
+<div class="figure-label">(Fig. 3.B.1c Resistance Coefficients for Miter Bends at Reynolds Number ≈ 2.25 x 10<sup>5</sup> [3])</div>
 
 K<sub>s</sub> = Resistance coefficient for smooth surface
 
@@ -69,22 +67,24 @@ hide_price: true
 Wide differences are found in the published values of (K) for all types of valves and fittings as noted in the following table 3.B.1
 
 =|=
-title: Approximate Range of Variation for K [5]
+title: Approximate Range of Variation for K [4]
 data: K-variation.csv
 =|=
-<div class="table-label">Tbl. 3.B.1</div>
+<div class="table-label">Tbl. 3.B.1 Approximate Range of Variation for K [4]</div>
 
-### Resistance Coefficients for 90 Degree Bends of Uniform Diameter [6]
+Cast iron flanged elbows and drainage-type elbows may be expected to approximate pipe bends. Values of the resistance coefficient (K) may be taken from Fig. 3.B.2. The solid line curves figure 3.B.2 are given by Reference 6 with the range of scatter of the test points as indicated. The broken line curves may be used as a guide to probable resistance coefficients for intermediate values of the relative roughness factor ε/D. A value of ε = 0.00085 feet (ε = 0.259 mm) will be satisfactory for uncoated cast iron and cast steel elbows.
+
+### Resistance Coefficients for 90 Degree Bends of Uniform Diameter [5]
 
 ![](./images/IIIB-5A.png#center "")
-<div class="figure-label">(Fig. 3.B.2)</div>
+<div class="figure-label">(Fig. 3.B.2 Resistance Coefficients for 90 Degree Bends of Uniform Diameter [5])</div>
 
 Resistance coefficients for pipe bends with less than 90-degree deflection angles as reported by Wasielewski [5] are shown Fig. 3.B.3. The curves shown are for smooth surfaces but may be used as a guide to approximate the resistance coefficients for surfaces of moderate roughness such as clean steel and cast iron. Figs. 3.B.2 and 3.B.3 are not reliable below R/D = 1, where R is the radius of the elbow in feet. The approximate radius of a flanged elbow may be obtained by subtracting the flange thickness from the center-to-face dimension. The center-to-face dimension for a reducing elbow is usually identical to that of an elbow of the same straight size as the larger end.
 
-### Resistance Coefficients for 90 Degree Bends of Uniform Diameter and Smooth Surface at Reynolds Number ≈ 2.25 x 10<sup>5</sup> [7]
+### Resistance Coefficients for Bends of Uniform Diameter and Smooth Surface at Reynolds Number ≈ 2.25 x 10<sup>5</sup> [6]
 
 ![](./images/IIIB-5B.png#center "")
-<div class="figure-label">(Fig. 3.B.3)</div>
+<div class="figure-label">(Fig. 3.B.3 Resistance Coefficients for Bends of Uniform Diameter and Smooth Surface at Reynolds Number ≈ 2.25 x 10<sup>5</sup> [6])</div>
 
 The resistance to flow (head loss) caused by a sudden enlargement may be computed from equation 3.B.3a when velocities are known, equation 3.B.3b when areas are known, 3.B.3c when diameters are known, and 3.B.3d when downstream velocity is known.
 =+=
@@ -114,7 +114,7 @@ where:
 - g = Acceleration due to gravity, <units us = "32.2 ft/s^2" metric = "9.81 m/s^2"/>
 - K = Resistance coefficient, usually taken as unity since the variation is almost always less than ±3 percent.
 
-Equation 3.B.3 is useful for computing the resistance to flow caused by conical increasers and diffusers. Values of (K) for conical increasers based on data reported by Gibson [8] are given in Fig. 3.B.4 or may be computed by equation 3.B.4.
+Equation 3.B.3 is useful for computing the resistance to flow caused by conical increasers and diffusers. Values of (K) for conical increasers based on data reported by Gibson [7] are given in Fig. 3.B.4 or may be computed by equation 3.B.4.
 
 =+=
 <span class= equation-label >(Eq. 3.B.4)</span>
@@ -127,9 +127,9 @@ where:
 
 Equation (3.B.4) applies only to values of θ between 7.5 and 35 degrees. Noteworthy is the fact that above 50 degrees a sudden enlargement will be as good or better than a conical increaser. Values of (K) for conical diffusers as reported by Russell [9] are shown in Fig. 3.B.4. The values shown include the entrance mouthpiece which accounts in part for the increase over Gibson's values for conical increasers.
 
-### Resistance Coefficients for Increasers and Diffusers [8][9]
+### Resistance Coefficients for Increasers and Diffusers [7][8]
 ![](./images/Resistance-Coefficients-Increasers-Diffusers.png#center "")
-<div class="figure-label">(Fig. 3.B.4)</div>
+<div class="figure-label">(Fig. 3.B.4 Resistance Coefficients for Increasers and Diffusers [7][8])</div>
 
 ### References
 2.	Hydraulic Institute, Engineering Data Book, Second Edition, 1990, Table 32a.
