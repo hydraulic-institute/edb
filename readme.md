@@ -385,10 +385,50 @@ LaTeX is a typesetting language used in many scientific and engineering fields, 
 
 The 00_latex.md page under "System Curves" was developed to help you learn the basics of using LaTeX.  Obviously we will delete this page from the EDB, but keep it around until you are comfortable with LaTex.
 
-[http://hi-edb-beta.s3-website-us-east-1.amazonaws.com/system-curves/latex.html](http://hi-edb-beta.s3-website-us-east-1.amazonaws.com/system-curves/latex.html)
+Many of the equations use Greek characters. The following table lists the LaTeX commands for Greek letters:
+
+<table border="1" cellpadding="6" cellspacing="0" style="border-collapse: collapse; width: 100%;">
+  <thead>
+    <tr>
+      <th style="border: 1px solid;">Symbol</th>
+      <th style="border: 1px solid;">Command</th>
+      <th style="border: 1px solid;">Name</th>
+      <th style="border: 1px solid;">Uppercase</th>
+      <th style="border: 1px solid;">Variant</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr><td style="border: 1px solid;">α</td><td style="border: 1px solid;"><code>\alpha</code></td><td style="border: 1px solid;">Alpha</td><td style="border: 1px solid;"></td><td style="border: 1px solid;"></td></tr>
+    <tr><td style="border: 1px solid;">β</td><td style="border: 1px solid;"><code>\beta</code></td><td style="border: 1px solid;">Beta</td><td style="border: 1px solid;"></td><td style="border: 1px solid;"></td></tr>
+    <tr><td style="border: 1px solid;">γ</td><td style="border: 1px solid;"><code>\gamma</code></td><td style="border: 1px solid;">Gamma</td><td style="border: 1px solid;">Γ <code>\Gamma</code></td><td style="border: 1px solid;"></td></tr>
+    <tr><td style="border: 1px solid;">δ</td><td style="border: 1px solid;"><code>\delta</code></td><td style="border: 1px solid;">Delta</td><td style="border: 1px solid;">Δ <code>\Delta</code></td><td style="border: 1px solid;"></td></tr>
+    <tr><td style="border: 1px solid;">ϵ</td><td style="border: 1px solid;"><code>\epsilon</code></td><td style="border: 1px solid;">Epsilon</td><td style="border: 1px solid;"></td><td style="border: 1px solid;">ε <code>\varepsilon</code></td></tr>
+    <tr><td style="border: 1px solid;">ζ</td><td style="border: 1px solid;"><code>\zeta</code></td><td style="border: 1px solid;">Zeta</td><td style="border: 1px solid;"></td><td style="border: 1px solid;"></td></tr>
+    <tr><td style="border: 1px solid;">η</td><td style="border: 1px solid;"><code>\eta</code></td><td style="border: 1px solid;">Eta</td><td style="border: 1px solid;"></td><td style="border: 1px solid;"></td></tr>
+    <tr><td style="border: 1px solid;">θ</td><td style="border: 1px solid;"><code>\theta</code></td><td style="border: 1px solid;">Theta</td><td style="border: 1px solid;">Θ <code>\Theta</code></td><td style="border: 1px solid;">ϑ <code>\vartheta</code></td></tr>
+    <tr><td style="border: 1px solid;">ι</td><td style="border: 1px solid;"><code>\iota</code></td><td style="border: 1px solid;">Iota</td><td style="border: 1px solid;"></td><td style="border: 1px solid;"></td></tr>
+    <tr><td style="border: 1px solid;">κ</td><td style="border: 1px solid;"><code>\kappa</code></td><td style="border: 1px solid;">Kappa</td><td style="border: 1px solid;"></td><td style="border: 1px solid;"></td></tr>
+    <tr><td style="border: 1px solid;">λ</td><td style="border: 1px solid;"><code>\lambda</code></td><td style="border: 1px solid;">Lambda</td><td style="border: 1px solid;">Λ <code>\Lambda</code></td><td style="border: 1px solid;"></td></tr>
+    <tr><td style="border: 1px solid;">μ</td><td style="border: 1px solid;"><code>\mu</code></td><td style="border: 1px solid;">Mu</td><td style="border: 1px solid;"></td><td style="border: 1px solid;"></td></tr>
+    <tr><td style="border: 1px solid;">ν</td><td style="border: 1px solid;"><code>\nu</code></td><td style="border: 1px solid;">Nu</td><td style="border: 1px solid;"></td><td style="border: 1px solid;"></td></tr>
+    <tr><td style="border: 1px solid;">ξ</td><td style="border: 1px solid;"><code>\xi</code></td><td style="border: 1px solid;">Xi</td><td style="border: 1px solid;">Ξ <code>\Xi</code></td><td style="border: 1px solid;"></td></tr>
+    <tr><td style="border: 1px solid;">o</td><td style="border: 1px solid;"><code>o</code></td><td style="border: 1px solid;">Omicron</td><td style="border: 1px solid;"></td><td style="border: 1px solid;"></td></tr>
+    <tr><td style="border: 1px solid;">π</td><td style="border: 1px solid;"><code>\pi</code></td><td style="border: 1px solid;">Pi</td><td style="border: 1px solid;">Π <code>\Pi</code></td><td style="border: 1px solid;"></td></tr>
+    <tr><td style="border: 1px solid;">ϖ</td><td style="border: 1px solid;"><code>\varpi</code></td><td style="border: 1px solid;">Pi (variant)</td><td style="border: 1px solid;"></td><td style="border: 1px solid;"></td></tr>
+    <tr><td style="border: 1px solid;">ρ</td><td style="border: 1px solid;"><code>\rho</code></td><td style="border: 1px solid;">Rho</td><td style="border: 1px solid;"></td><td style="border: 1px solid;">ϱ <code>\varrho</code></td></tr>
+    <tr><td style="border: 1px solid;">σ</td><td style="border: 1px solid;"><code>\sigma</code></td><td style="border: 1px solid;">Sigma</td><td style="border: 1px solid;">Σ <code>\Sigma</code></td><td style="border: 1px solid;">ς <code>\varsigma</code></td></tr>
+    <tr><td style="border: 1px solid;">τ</td><td style="border: 1px solid;"><code>\tau</code></td><td style="border: 1px solid;">Tau</td><td style="border: 1px solid;"></td><td style="border: 1px solid;"></td></tr>
+    <tr><td style="border: 1px solid;">υ</td><td style="border: 1px solid;"><code>\upsilon</code></td><td style="border: 1px solid;">Upsilon</td><td style="border: 1px solid;">Υ <code>\Upsilon</code></td><td style="border: 1px solid;"></td></tr>
+    <tr><td style="border: 1px solid;">φ</td><td style="border: 1px solid;"><code>\phi</code></td><td style="border: 1px solid;">Phi</td><td style="border: 1px solid;">Φ <code>\Phi</code></td><td style="border: 1px solid;">ϕ <code>\varphi</code></td></tr>
+    <tr><td style="border: 1px solid;">χ</td><td style="border: 1px solid;"><code>\chi</code></td><td style="border: 1px solid;">Chi</td><td style="border: 1px solid;"></td><td style="border: 1px solid;"></td></tr>
+    <tr><td style="border: 1px solid;">ψ</td><td style="border: 1px solid;"><code>\psi</code></td><td style="border: 1px solid;">Psi</td><td style="border: 1px solid;">Ψ <code>\Psi</code></td><td style="border: 1px solid;"></td></tr>
+    <tr><td style="border: 1px solid;">ω</td><td style="border: 1px solid;"><code>\omega</code></td><td style="border: 1px solid;">Omega</td><td style="border: 1px solid;">Ω <code>\Omega</code></td><td style="border: 1px solid;"></td></tr>
+  </tbody>
+</table>
 
 You may find the following links instructive - however remember that there is a lot more to LaTeX than what you need for EDB development.
 
+- [https://tools.useoctree.com/ <- Great resource](https://tools.useoctree.com/)
 - [http://www.personal.ceu.hu/tex/cookbook.html](http://www.personal.ceu.hu/tex/cookbook.html)
 - [https://en.wikibooks.org/wiki/LaTeX/Mathematics](https://en.wikibooks.org/wiki/LaTeX/Mathematics)
 - [https://www.youtube.com/watch?v=DvDO1mea1w0](https://www.youtube.com/watch?v=DvDO1mea1w0)
@@ -460,7 +500,7 @@ Tables by default do not word-wrap cell contents.  If you want to word-wrap a pa
    column_tags: Th
 =|=
 ```
-   
+
    In this example, the columns that will be included will be the ones tagged with 'Th' on the *tags* row in the CSV files.
    he CSV file(s) can be used for multiple flanges.
 
@@ -748,7 +788,7 @@ Some pages within the EDB will be interactive applications - allowing users to g
 6. Open the `edb/kb/friction-loss/Section IV - Pipe-Tube Data.csv` file.
 
    Add a new row under the header row (which is/should be at row 4)
-     On that new row, put the word *"include"* in every column that you want displayed on the tables in **Section IV** on the EDL website.
+      On that new row, put the word *"include"* in every column that you want displayed on the tables in **Section IV** on the EDL website.
    - Make sure to always *"include"* the **Group Name, Sub-Division and Sub-Division Name**.
 
 ### Build the tables and json file for the Friction Calculator
@@ -756,18 +796,18 @@ Some pages within the EDB will be interactive applications - allowing users to g
 1. Run the friction-loss build file:
 
    `$> python kb/friction-loss/build-full.py`
-     This will parse the `edb/kb/friction-loss/Section IV - Pipe-Tube Data.csv` file (filename is hard coded in the script `edb/kb/friction-loss/build-full.py`), generate .csv files for each Group Name-Sub-Division Name grouped by Sub-Division.  It will dump these files in the `edb/kb/friction-loss/piping-losses` folder. (see the file naming convention below)
-     A single file `processed.csv` will be generated in that same folder at the same time.  It will contain all of the data from the individual .csv files.
-     Finally, the individual .csv files of the same material type wil be combined into a single .csv file and will be deposited in the `edb/source/04_piping-materials-IV/table-data` folder.
-     This will generate the data tables in `edb/source/04_piping-materials-IV/table-data`.
-     These tables are referenced in the *.md files in `edb/source/04_piping-materials-IV`
+      This will parse the `edb/kb/friction-loss/Section IV - Pipe-Tube Data.csv` file (filename is hard coded in the script `edb/kb/friction-loss/build-full.py`), generate .csv files for each Group Name-Sub-Division Name grouped by Sub-Division.  It will dump these files in the `edb/kb/friction-loss/piping-losses` folder. (see the file naming convention below)
+      A single file `processed.csv` will be generated in that same folder at the same time.  It will contain all of the data from the individual .csv files.
+      Finally, the individual .csv files of the same material type wil be combined into a single .csv file and will be deposited in the `edb/source/04_piping-materials-IV/table-data` folder.
+      This will generate the data tables in `edb/source/04_piping-materials-IV/table-data`.
+      These tables are referenced in the *.md files in `edb/source/04_piping-materials-IV`
    - This build will also generate the `friction-loss-materials-full.json` file in the `edb/generate/static` folder.
      - This file is used by the friction calculator implemented in the `edb/source/javascript/calculators.js` file.  
 
        File Naming Convention:
    - The file names are auto-created based on the **Group Name** and then the **Sub-Division Name**:
 
-   `<Group Name Initials>_<First 4 letters of each of the words in the Sub-Division Name followed by '-'>.csv`
+    `<Group Name Initials>_<First 4 letters of each of the words in the Sub-Division Name followed by '-'>.csv`
    - Ex:  **Group:** Steel Pipe   
 
      **Sub-Division Name:** Welded and Seamless Wrought Steel Pipe   
@@ -792,12 +832,12 @@ Some pages within the EDB will be interactive applications - allowing users to g
 4. For each tab in the spreadsheet:
 
    There exists a CSV file for each tab in the spreadsheet in this same folder.
-     Copy JUST the data (US or Metric) and replace the data in the existing CSV file.
-     There is a row under the *header* row called *tags*.  This row is for tagging the columns you want to who on the table.
+      Copy JUST the data (US or Metric) and replace the data in the existing CSV file.
+      There is a row under the *header* row called *tags*.  This row is for tagging the columns you want to who on the table.
    - If you leave a column blank or tag it 'All', it WILL be included.
    - If you tag the column 'None', it will NOT be included
    - For the files with multiple types of flanges, the appropriate *"Section IV - Flange Data.xlsx"* tab/sheet will have a row of *tags* that can be copy/pasted into the appropriate CSV file in the *tags* row.
-   Save the file.
+    Save the file.
 
 ### Build the tables
 
@@ -851,7 +891,9 @@ The EDB is always built to the `build` directory.  The files contained there are
 To view the EDB while you are developing, got to [http://localhost:8080](http://localhost:8080).  While the EDB is automatically rebuilt whenever any source files change, **you must click the refresh button on your web browser to see the changes**.
 
 ### Sharing the build folder
+
 After you build your code, you can zip up the `build` folder and send it to someone who can then run the code on their computer:
+
 - Python 3.11 must be installed on the persons computer.
 - Open a terminal window
 - cd into the build directory
