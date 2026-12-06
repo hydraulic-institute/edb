@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    {% block head %}
+    <meta http-equiv=X-UA-Compatible content="IE=edge"/>
+    <meta name=viewport content="width=device-width,initial-scale=1"/>
+    <meta charset="UTF-8"/>
+
+    <!--Google search-->
+    <meta name="google-site-verification" content="rwXYWhW7OxIT6kYcoED1sPZ-8NpUKLFktRGGZWMU1Qc" />
+    <!--Google search-->
+
+    <!-- Global site tag (gtag.js) - Google Analytics -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-BYDF9G5TWW"></script>
+    <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    
+    gtag('config', 'G-BYDF9G5TWW');
+    </script>
+    {% if node.metadata and node.metadata['description'] %}
+        <meta name="description" content="{{node.metadata['description']}}"/>
+    {% endif %}
+    <title>{% if node.metadata['tabtitle'] %}{{node.metadata['tabtitle']}}{% else %}HI DATATOOL{% endif %}</title>
+    
+    <link rel="stylesheet" type="text/css" href="https://cdnjs.cloudflare.com/ajax/libs/bulma/0.7.5/css/bulma.min.css">
+    <link rel=icon href=/images/favicon.ico>
+   <style>
+    .columns {
+        &.is-fullheight {
+            flex: 1;
+    
+            .column {
+                overflow-y: auto;
+            }
+        }
+    }
+    .content {
+        padding-left: 0px;
+        padding-right: 0px;
+        padding-bottom: 0px;
+        margin-top: 30px;
+        transition: margin-left 0.25s;
+    }
+   .topic-content {
+        padding: 1rem;
+        padding-left: 3rem;
+        padding-right: 3rem;
+    }
+
+    .topic-source {
+        text-align: right;
+        font-size: smaller;
+        padding: 3rem;
+    
+        .date {
+            font-style: italic
+        }
+    
+    }
+    #topics {
+        padding: 1rem;
+        padding-left: 250px;
+        padding-right: 3rem;
+        margin: 0px;
+    
+        a {
+            word-wrap: break-word !important;
+        }
+    }
+    </style>
+    {% endblock %}
+</head>
+
+<body class="has-navbar-fixed-top">
+    <div id="fullpage" class="page columns is-fullheight">
+          <div id="content" class="column content">
+            {% block content %}{% endblock %}
+          </div>
+    </div>
+    </body>
+</html>

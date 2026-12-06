@@ -833,7 +833,10 @@ def write_content(graph, node, slug_override=None, path="."):
     # Last step injects the Vue markup necessary for some components - such as <units> elements.
     content = process_vue_components(content)
 
-    template = env.get_template('topic.jinja')
+    if 'use_template' in node['metadata'] and node['metadata']['use_template']:
+        template = env.get_template(node['metadata']['use_template'])
+    else:
+        template = env.get_template('topic.jinja')
     related = [section['children'] for section in sections if section['path']
                == node['path'] and section['slug'] != node['slug']]
     # Related is a list of lists with the same section (it's always size 1)
