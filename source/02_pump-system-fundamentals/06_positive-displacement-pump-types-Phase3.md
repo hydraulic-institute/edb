@@ -1,14 +1,14 @@
 -----
 tabtitle: Pump Fundamentals | HI Data Tool 
 title: F) Positive Displacement Pump Types
-date: August 31, 2026
+date: December 9th, 2026
 description: Standard pump type definition and nomenclature is provided for positive displacement pump types that include rotary and reciprocating types. 
 hide_units: true
 -----
 
 # Positive Displacement Pump Types
 
-Positive displacement (PD) pumps transfer liquid by repeatedly trapping and moving a defined volume from suction to discharge. Theoretical flow is determined by pump displacement and operating speed. Actual delivered flow can be lower because of internal leakage, called slip, and can also be affected by inlet conditions and fluid properties. The pump develops the differential pressure required by the system at the imposed flow, within its design limits. Because a PD pump continues to displace liquid when its discharge is restricted, the system requires suitable overpressure protection. PD pumps are broadly divided into reciprocating and rotary types.
+Positive displacement (PD) pumps transfer liquid by repeatedly trapping and moving a defined volume from suction to discharge. Theoretical flow is determined by pump displacement and operating speed. Actual delivered flow can be lower because of internal leakage, called slip, and can also be affected by inlet conditions and fluid properties. The pump develops the differential pressure required by the system at the delivered flow, within its design limits. Because a PD pump continues to displace liquid when its discharge is restricted, the system requires suitable overpressure protection. PD pumps are broadly divided into reciprocating and rotary types.
 
 ![Positive displacement pump hierarchy](./images/1F-PD-Pump-Hierarchy.png#center "Pump Hierarchy")
 <div class="figure-label">Fig. 1.F.1 - Positive displacement pump hierarchy</div>

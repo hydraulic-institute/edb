@@ -1,7 +1,7 @@
 -----
 title: G) Positive Displacement Pump Principles
 tabtitle: Pump Principles - Rotary and Reciprocating pumps | HI Data Tool 
-date: August 31, 2026
+date: December 9th, 2026
 description: Update
 -----
 
@@ -13,7 +13,7 @@ This section explains how positive displacement (PD) pumps establish flow, why a
 
 PD pumps include **rotary** and **reciprocating** types. They transfer liquid by repeatedly trapping and displacing a defined volume from suction to discharge. Each pumping cycle creates a change in chamber volume or moves a bounded volume of liquid toward the discharge. Theoretical flow is determined by pump displacement and operating speed. Actual delivered flow can be lower because of internal leakage, called slip, and can also be affected by inlet conditions, fluid properties, clearances, and wear.
 
-A PD pump does not create a fixed discharge pressure independently of the system. Instead, it develops the differential pressure required to move the flow through the connected system, within it's design limits. If the discharge path is restricted or closed, the pump continues to displace liquid and pressure can rise rapidly. Suitable overpressure protection is therefore an essential part of every PD pumping system.
+A PD pump does not create a fixed discharge pressure independently of the system. Instead, it develops the differential pressure required to move the flow through the connected system, within its design limits. If the discharge path is restricted or closed, the pump continues to displace liquid and pressure can rise rapidly. Suitable overpressure protection is therefore an essential part of every PD pumping system.
 
 =atag=
 Reciprocating pumps
@@ -50,9 +50,9 @@ Displacement and Flow
 
 **Actual flow rate** delivered is the liquid volume delivered per unit time under the stated operating conditions. It is lower than theoretical flow rate due to liquid leaking through internal clearances (slip) and when the pumping chamber does not fill completely. At a fixed displacement, theoretical flow rate increases with speed, but the actual flow rate is affected by slip, inlet conditions, liquid properties, and operating limits.
 
-**fixed-displacement** pumps move essentially the same theoretical volume during each cycle. Its flow is therefore controlled mainly by speed. Some rotary and reciprocating pumps can have variable-displacement. 
+**Fixed-displacement** pumps move essentially the same theoretical volume during each cycle. Their flow is therefore controlled mainly by speed. Some rotary and reciprocating pumps can have variable-displacement. 
 
-**Variable-displacement** ppumps change the theoretical volume moved per cycle by changing the geometry or effective stroke of the pumping mechanism. They are commonly rated at their maximum displacement, and delivered flow can be varied by changing displacement, speed or both within the design and operating limits.
+**Variable-displacement** pumps change the theoretical volume moved per cycle by changing the geometry or effective stroke of the pumping mechanism. They are commonly rated at their maximum displacement, and delivered flow can be varied by changing displacement, speed or both within the design and operating limits.
 
 ### What is Slip?
 =atag=
@@ -84,8 +84,8 @@ $$ η_{v} = {10^6 · Q \over 60 · D · n}  $$
 
 Where:
 
-- Q is flow rate <units us = "(gpm)" metric = "(m<sup>3</sup>/h)"/>
-- D is pump displacement per revolution <units us = "(in<sup>3</sup>)" metric = "(cm<sup>3</sup>)"/>
+- Q is flow rate <units us = "(gpm)" metric = "(m^3^/h)"/>
+- D is pump displacement per revolution <units us = "(in^3^)" metric = "(cm^3^)"/>
 - n is rotational speed (rpm)
 
 Volumetric efficiency is reduced by slip and can also be reduced when the pumping chamber does not fill completely. It can therefore vary with differential pressure, viscosity, clearances, speed, inlet pressure, liquid vapor pressure, entrained gas, temperature, and pump wear. The operating conditions associated with a stated volumetric efficiency should be identified.
@@ -102,7 +102,7 @@ Net positive inlet pressure available (**NPIPA**) in [Eq. 1.G.2](#eq1g2), descri
 
 In reciprocating systems, the instantaneous pressure at the pump inlet can be affected by cyclic flow and the associated acceleration pressure in the suction piping. In rotary systems, inlet piping losses, speed, viscosity, and the time available for chamber filling can be important. In either case, inlet conditions should be evaluated at the pump connection and for the actual liquid temperature and vapor pressure.
 
-<div class="equation-label"><a id="eq1g2"></a>(Eq. 1.G.2 Volumetric efficiency)</div>
+<div class="equation-label"><a id="eq1g2"></a>(Eq. 1.G.2 NPIPA efficiency)</div>
 
 =+=
 
@@ -142,7 +142,7 @@ $$ NPIP = 9.8 ·NPSH·s$$
 Where:
 
 - NPIP is net positive inlet pressure <units us = "(psi)" metric = "(kPa)"/>
-- NPSH is net positive suction pressure <units us = "(ft)" metric = "(n)"/>
+- NPSH is net positive suction head <units us = "(ft)" metric = "(m)"/>
 - *s* is specific gravity
 
 =atag=
