@@ -107,7 +107,7 @@ $$ \dot{m}_{sol} = 8.021 · Q_{m} · C_{v} · {{\rho_{sol}}\over 2000} = 1.8 · 
 
 where:
 
-- <script type="math/text"\dot{m}_{sol}></script> = mass-based production of dry solids <units metric="(metric-tonnes/h)" us="(ton/h)"/>
+- ṁ<sub>sol</sub> = mass-based production of dry solids <units metric="(metric-tonnes/h)" us="(ton/h)"/>
 - Q<sub>m</sub> = volumetric flowrate of slurry mixture <units metric="(m^3^/h)" us="(gpm)"/>
 - C<sub>v</sub> = delivered concentration by volume of mixture (expressed in decimal form) [-] 
 - ρ<sub>sol</sub> = density of solids <units metric="(kg/m^3^)" us="(lbm/ft^3^)"/>
