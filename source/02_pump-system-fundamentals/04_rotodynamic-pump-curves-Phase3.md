@@ -213,7 +213,7 @@ Affinity Rules
 
 ### Affinity Rules
 
-Rotodynamic pump performance can be altered to meet a design point by adjusting the pump speed as described by the affinity rules. Pump affinity rules are fundamental principles, based on kinematic, dynamic, and geometric similarity, that govern the relationships of pump scaling and modeling. Application of the affinity rules to pump speed changes are described below, and you can refer to [ANSI/HI 14.6](http://www.pumps.org/standards) for more information on pump modeling and to [ANSI/HI 14.3](https://www.pumps.org/what-we-do/standards/?pumps-search-product=14.3&hi-order=asc&hi-order-by=name) regarding limitations in using the affinity rules.
+Rotodynamic pump performance can be altered to meet a design point by adjusting the pump speed as described by the affinity rules. Pump affinity rules are fundamental principles, based on kinematic, dynamic, and geometric similarity, that govern the relationships of pump scaling and modeling. Application of the affinity rules to pump speed changes are described below, and you can refer to <a href="http://www.pumps.org/standards" target="_blank">ANSI/HI 14.6</a> for more information on pump modeling and to <a href="https://www.pumps.org/what-we-do/standards/?pumps-search-product=14.3&hi-order=asc&hi-order-by=name" target="_blank">ANSI/HI 14.3</a> regarding limitations in using the affinity rules.
 
 Because the affinity rules are based on similarity, they are applied to determine the pump performance change with respect to rotational speed change. Under the assumption that changing the speed of a pump maintains the same efficiencies, the affinity rule equations show the relationships between pump parameters, flow (Q), head (H), and power (P), as a function of rotational speed (n) change.
 
@@ -375,7 +375,7 @@ Trimming the impeller down in diameter will move the pump curve down. The same c
 
 <div class="figure-label"><a id="fig1d14"></a>Fig. 1.D.14 Impeller trim curve illustrating performance change as a function of diameter at a constant rotational speed</div>
 
-The impeller geometry changes with the pump specific speed, which may impact impeller trimming. Impeller trimming is typically applied to radial and mixed flow impellers, and the trimming methods may vary. Refer to [ANSI/HI 14.3](https://www.pumps.org/what-we-do/standards/?pumps-search-product=14.3&hi-order=asc&hi-order-by=name) for additional information and the impeller trimming section below.
+The impeller geometry changes with the pump specific speed, which may impact impeller trimming. Impeller trimming is typically applied to radial and mixed flow impellers, and the trimming methods may vary. Refer to <a href="https://www.pumps.org/what-we-do/standards/?pumps-search-product=14.3&hi-order=asc&hi-order-by=name" target="_blank">ANSI/HI 14.3</a> for additional information and the impeller trimming section below.
 
 ### Impeller Trimming and the Effect on Performance
 
