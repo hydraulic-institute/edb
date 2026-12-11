@@ -1,0 +1,4 @@
+Phase 2 Updates — December 2026
+
+Initial implementation of Phase 2 Updates
+Includes llms.txt and llms folder

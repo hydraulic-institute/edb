@@ -58,10 +58,21 @@ DefaultColspan=1
 class RenderOptions:
     def __init__(self):
         self.minified = ""
+        self.is_beta = False
+        self.build_note = ""
 
 
 global options
 options = RenderOptions()
+
+
+def load_beta_build_note():
+    note_path = os.path.join(BASE_DIR, "..", "build_notes", "beta.txt")
+    if not os.path.isfile(note_path):
+        print(f'Beta build note not found at {note_path}')
+        return ""
+    with io.open(note_path, 'r', encoding='utf8') as f:
+        return f.read().strip()
 
 
 def replace_latex_block(latex):
@@ -1055,7 +1066,15 @@ def html(graph, specials, ignores, rootspecials, production=False):
     if production:
         global OUTPUT_DIR
         options.minified = ".min"
+        options.is_beta = False
+        options.build_note = ""
         OUTPUT_DIR += '_prod'
+    else:
+        options.minified = ""
+        options.is_beta = True
+        options.build_note = load_beta_build_note()
+        if options.build_note:
+            print('Beta build note:     ', options.build_note.splitlines()[0])
     print('Base directory:      ', BASE_DIR)
     print('Output directory:    ', OUTPUT_DIR)
     print('Template directory:  ', TEMPLATE_DIR)
