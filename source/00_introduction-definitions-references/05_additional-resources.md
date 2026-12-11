@@ -1,12 +1,44 @@
 -----
 tabtitle: Resources for Pumps and Pump systems | HI Data Tool 
 title: E) Additional Resources
-date:  July 19th, 2024
+date:  December 11th, 2026
 description: Additional pump system resources are provided by the Hydraulic Institute, many of them Free. Improve your pump system knowledge.
 hide_units: true
 -----
-
-## Additional Resources
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://datatool.pumps.org/introduction-definitions-references/additional-resources"
+  },
+  "headline": "HI Data Tool Additional Resources",
+  "author": {
+    "@type": "Organization",
+    "@id": "https://www.pumps.org/#/schema/Organization",
+    "name": "Hydraulic Institute",
+    "url": "https://www.pumps.org/",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://www.pumps.org/wp-content/themes/hydraulic-institute/images/logo.svg"
+    }
+  },  
+  "publisher": {
+    "@type": "Organization",
+    "@id": "https://www.pumps.org/#/schema/Organization",
+    "name": "Hydraulic Institute",
+    "url": "https://www.pumps.org/",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://www.pumps.org/wp-content/themes/hydraulic-institute/images/logo.svg"
+    }
+  },
+  "datePublished": "2024-07-09",
+  "dateModified": "2026-12-09"
+}
+</script>
+# Additional Resources
 
 A collection of external resources (mostly free) are provided for users of the HI DATA TOOL so they can learn more about the pump industry, pump and system fundamentals, and careers within the industry.
 

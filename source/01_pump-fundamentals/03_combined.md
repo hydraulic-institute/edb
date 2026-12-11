@@ -1,12 +1,44 @@
 -----
-title: C) Combined Pump & System Curves 
+title: C) Operating Point 
 tabtitle: Pump System Operating Point | HI Data Tool 
-date: July 19th, 2024
+date: December 11th, 2026
 description: Determine the pump system operating point and the effect of parallel and series pumping, variable speed pumping, and piping and control valve changes.
 hide_units: true
 -----
-
-# Combined Pump & System Curves 
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://datatool.pumps.org/pump-fundamentals/combined"
+  },
+  "headline": "Pump System Operating Point",
+  "author": {
+    "@type": "Organization",
+    "@id": "https://www.pumps.org/#/schema/Organization",
+    "name": "Hydraulic Institute",
+    "url": "https://www.pumps.org/",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://www.pumps.org/wp-content/themes/hydraulic-institute/images/logo.svg"
+    }
+  },  
+  "publisher": {
+    "@type": "Organization",
+    "@id": "https://www.pumps.org/#/schema/Organization",
+    "name": "Hydraulic Institute",
+    "url": "https://www.pumps.org/",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://www.pumps.org/wp-content/themes/hydraulic-institute/images/logo.svg"
+    }
+  },
+  "datePublished": "2024-07-09",
+  "dateModified": "2026-12-09"
+}
+</script>
+# Pump System Operating Point
 
 ### Tutorial
 
@@ -24,7 +56,7 @@ This will also help ensure the pump operation will be as close to the Best Effic
 <!--=^=
 title: Pump System Optimization Guidebook (PSO)
 description: This guidebook is intended to assist those who need to understand details of pump system optimization coupled with important capital equipment decisions. It presents practical information for those who have not had broad exposure to pumping systems and for those who wish to improve the systems for which they are responsible.
-image: https://www.pumps.org/wp-content/uploads/2021/10/PSOHalf.png
+image: /images/pump-system-optimization.jpg
 url: https://www.pumps.org/product/pump-system-optimization-a-guide-for-improved-energy-efficiency-reliability-and-profitability/
 price: $225.00
 =^=-->
@@ -48,7 +80,7 @@ Note the static head at zero flow will still be the same. Using the revised pump
 =^=
 title: Variable Speed Pumping – On-Demand Training  
 description: Learn how variable speed operation changes the pump performance, the system operating point as it interacts with the system curve, and the effect on energy and life cycle cost.  
-image: https://www.pumps.org/wp-content/uploads/2022/02/On-Demand-for-EDL-1-e1645114699527.png
+image: /images/On-Demand-for-EDL.png
 url: https://training.pumps.org/products/variable-speed-pumping-on-demand-training
 price: 119.00
 hide_price: true
@@ -129,7 +161,7 @@ loss across the control valve, since the system flow rate has not changed.
 =^=
 title: Pump & System Fundamentals – On-Demand Curriculum   
 description: Learn the fundamentals of pumps and systems at your own pace with 12 hour long modules covering pump curves, system curves, power, efficiency, NPSHA, pump total head, POR, AOR, selection, motors, VFDs, seals, bearings, and couplings. 
-image: https://www.pumps.org/wp-content/uploads/2022/02/On-Demand-for-EDL-1-e1645114699527.png
+image: /images/On-Demand-for-EDL.png
 url: https://training.pumps.org/products/pump-and-system-fundamentals-on-demand-training-curriculum-2
 price: 119.00
 hide_price: true

@@ -1,12 +1,44 @@
 -----
 title:  D) Losses in Nozzles
 tabtitle: Frictional Losses in Nozzles | HI Data Tool 
-date: July 19th, 2024
+date: December 11th, 2026
 description: Discharge flow from nozzles based on pressure and head. Fluid nozzle velocity, head and flow rate.
 hide_units: true
 -----
-
-## Losses in Nozzles
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://datatool.pumps.org/fluid-flow-iii/fr-loss-nozzles"
+  },
+  "headline": "Frictional Losses in Nozzles",
+  "author": {
+    "@type": "Organization",
+    "@id": "https://www.pumps.org/#/schema/Organization",
+    "name": "Hydraulic Institute",
+    "url": "https://www.pumps.org/",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://www.pumps.org/wp-content/themes/hydraulic-institute/images/logo.svg"
+    }
+  },  
+  "publisher": {
+    "@type": "Organization",
+    "@id": "https://www.pumps.org/#/schema/Organization",
+    "name": "Hydraulic Institute",
+    "url": "https://www.pumps.org/",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://www.pumps.org/wp-content/themes/hydraulic-institute/images/logo.svg"
+    }
+  },
+  "datePublished": "2024-07-09",
+  "dateModified": "2026-12-09"
+}
+</script>
+# Losses in Nozzles
 
 The actual discharge from nozzles will vary from 90% to 95% of the theoretical discharge.
 
@@ -25,8 +57,8 @@ Where:
 =^=
 title: Live - Pump System Optimization & Assessment Course
 description: Building on Fundamental knowledge this course examines the economics of pumping systems, and methods to assess and optimize pumping systems.  
-image: https://a200661cdda2de08c184-8a545ee6d682984872a72f5ce2cc68be.ssl.cf2.rackcdn.com/hi_ed93f963a3d079aaabc5737d1bda7511.png
-url: https://training.pumps.org/live-courses
+image: /images/live.png
+url: https://training.pumps.org/pump-system-optimization-and-assessment-course
 price: 99.00
 hide_price: true
 =^=

@@ -1,13 +1,45 @@
 -----
 title:  A) Pipe Frictional Losses
 tabtitle: Pipe Frictional Losses | HI Data Tool 
-date: July 19th, 2024
+date: December 11th, 2026
 description: Calculate pipe friction loss using the Colebrook equation, which uses the Darcy Weisbach friction factor, relative roughness, reynolds number and moody diagram.
 -----
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://datatool.pumps.org/fluid-flow-iii/general"
+  },
+  "headline": "Pipe Frictional Losses",
+  "author": {
+    "@type": "Organization",
+    "@id": "https://www.pumps.org/#/schema/Organization",
+    "name": "Hydraulic Institute",
+    "url": "https://www.pumps.org/",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://www.pumps.org/wp-content/themes/hydraulic-institute/images/logo.svg"
+    }
+  },  
+  "publisher": {
+    "@type": "Organization",
+    "@id": "https://www.pumps.org/#/schema/Organization",
+    "name": "Hydraulic Institute",
+    "url": "https://www.pumps.org/",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://www.pumps.org/wp-content/themes/hydraulic-institute/images/logo.svg"
+    }
+  },
+  "datePublished": "2024-07-09",
+  "dateModified": "2026-12-09"
+}
+</script>
+# Pipe Frictional Head Losses 
 
-## Fluid Flow – Pipe Frictional Losses 
-
-A <a href="/tools/frictional-losses.html" target="_blank">Frictional Loss Calculator</a> is available to determine the pipe frictional losses according to the methodology outlined in this section.
+A <a href="/tools/frictional-losses.html" target="_self_">Frictional Loss Calculator</a> is available to determine the pipe frictional losses according to the methodology outlined in this section.
 
 ### Pipe Friction (Major Losses)
 
@@ -121,15 +153,15 @@ Values of the kinematic viscosity (*v*) at various temperatures are given in Fig
 $$v(ft^2/s) = 0.00107639 · stokes = 0.0000107639 · centistokes$$
 =+=
 
-Additional information on viscosity can be found <a href="/fluid-properties-II/viscosity.html" target="_blank">here</a>.
+Additional information on viscosity can be found <a href="/fluid-properties-II/viscosity.html" target="_self">here</a>.
 
 ![](./images/Kinematic-Viscosity-Fluids.png#center "")
 <div class="figure-label">(Fig. 3.A.2)</div>
 =^=
 title: Pump System Optimization Guidebook (PSO)
 description: This guidebook is intended to assist those who need to understand details of pump system optimization coupled with important capital equipment decisions. It presents practical information for those who have not had broad exposure to pumping systems and for those who wish to improve the systems for which they are responsible.
-image: https://www.pumps.org/wp-content/uploads/2021/10/PSOHalf.png
-url: https://www.pumps.org/product/pump-system-optimization-a-guide-for-improved-energy-efficiency-reliability-and-profitability/
+image: /images/pump-system-optimization.jpg
+url: https://www.pumps.org/?s=Pump+System+Optimization%3A+A+Guide+for+Improved+Energy+Efficiency%2C+Reliability%2C+and+Profitability
 price: 205.00
 hide_price: true
 =^=

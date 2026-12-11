@@ -1,21 +1,53 @@
 -----
 title: G) Motor Dimensions
 tabtitle: NEMA Motor Frame Size Dimensions | HI Data Tool 
-date: July 19th, 2024
+date: December 11th, 2026
 description: Standard frame sizes, drawnings and dimensions for Horizontal, Vertical and Close-coupled pump motors per NEMA MG1.
 hide_units: true
 -----
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://datatool.pumps.org/piping-materials-iv/motor-frame-dimension-ref-tool"
+  },
+  "headline": "NEMA Motor Frame Size Dimensions",
+  "author": {
+    "@type": "Organization",
+    "@id": "https://www.pumps.org/#/schema/Organization",
+    "name": "Hydraulic Institute",
+    "url": "https://www.pumps.org/",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://www.pumps.org/wp-content/themes/hydraulic-institute/images/logo.svg"
+    }
+  },  
+  "publisher": {
+    "@type": "Organization",
+    "@id": "https://www.pumps.org/#/schema/Organization",
+    "name": "Hydraulic Institute",
+    "url": "https://www.pumps.org/",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://www.pumps.org/wp-content/themes/hydraulic-institute/images/logo.svg"
+    }
+  },
+  "datePublished": "2024-07-09",
+  "dateModified": "2026-12-09"
+}
+</script>
+<h1>Motor Frame Size and Dimension Reference Tool</h1>
 
 =^=
-title:  Live – Motor & VFD Principles Course 
-description: Learn the general function of motors and VFDs, application considerations, and factors to consider in their installation, operation and maintenance.        
+title:  Pump System Certification (PSC) 
+description: PSC sets the standard for pump and system knowledge and validates an individuals' competencies through a proctored exam. Covering everything from pump types and performance to system design and operation, PSC provides a comprehensive understanding of the fundamentals that power reliable and efficient pumping systems.        
 image: /images/pumpsystemsmatter.png
-url: https://training.pumps.org/motor-vfd-course
+url: https://training.pumps.org/PumpSystemCertification
 price: 99.00
 hide_price: true
 =^=
-
-<h3>Motor Frame Size and Dimension Reference Tool</h3>
 
 <div id="nema-section">
 <div class="row" style="margin-top:50px">

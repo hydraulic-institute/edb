@@ -1,13 +1,45 @@
 -----
 title:  E) Losses With Paper Stock
 tabtitle: Paper Stock and Pulp | HI Data Tool 
-date: June 28th, 2019
+date: December 11th, 2026
 description: Paper stock and pulp head loss in pipes. Procedures to estimate friction head loss based on the material and pulp type.
 -----
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://datatool.pumps.org/fluid-flow-iii/fr-loss-ps"
+  },
+  "headline": "Losses With Paper Stock",
+  "author": {
+    "@type": "Organization",
+    "@id": "https://www.pumps.org/#/schema/Organization",
+    "name": "Hydraulic Institute",
+    "url": "https://www.pumps.org/",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://www.pumps.org/wp-content/themes/hydraulic-institute/images/logo.svg"
+    }
+  },  
+  "publisher": {
+    "@type": "Organization",
+    "@id": "https://www.pumps.org/#/schema/Organization",
+    "name": "Hydraulic Institute",
+    "url": "https://www.pumps.org/",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://www.pumps.org/wp-content/themes/hydraulic-institute/images/logo.svg"
+    }
+  },
+  "datePublished": "2024-07-09",
+  "dateModified": "2026-12-09"
+}
+</script>
+# Losses With Paper Stock
 
-## Losses With Paper Stock
-
-### I. Introduction
+### Introduction
 
 In any stock piping system, the pump provides flow
 and develops hydraulic pressure (head) to overcome
@@ -34,7 +66,7 @@ the frictional losses of pulp suspensions in pipe, as presented
 here, is intended to supersede the various
 methods previously issued.
 
-### II. Background
+### Background
 
 Figures 3.E.1 (chemical pulp) and 3.E.2 (mechanical pulp) show typical frictional loss curves for two different 
 consistencies (C<sub>2</sub> > C<sub>1</sub>).
@@ -44,7 +76,7 @@ consistencies (C<sub>2</sub> > C<sub>1</sub>).
 <div class="figure-label">(Fig. 3.E.1)</div>
 **Friction loss curve for mechanical pulp C<sub>2</sub> > C<sub>1</sub>** 
 ![](./images/fig3_E_2.png#center "")
-<div class="figure-label">(Fig. 3.E.1)</div>
+<div class="figure-label">(Fig. 3.E.2)</div>
 
 The frictional loss curve for chemical pulp can be conveniently divided into three regions, as illustrated by the shaded areas of Figures 3.E.3 and 3.E.4.
 
@@ -91,7 +123,7 @@ The frictional loss curve for mechanical pulp, as illustrated in Figure 3.E.4 (r
 
 **Regions 1 and 3**: For this pulp type, the frictional loss curve crosses the water curve v<sub>w</sub> and there is no true v<sub>max</sub>·
 
-### III. Design Parameters
+### Design Parameters
 
 To determine the pipe frictional loss component for a specified design basis (usually daily mass flow rate),
 the following parameters must be defined:
@@ -135,7 +167,7 @@ g) **Pipe material** — Important to specify
 design correlations and compare design
 values.
 
-### IV. Pipe Friction Estimation Procedure
+### Pipe Friction Estimation Procedure
 
 The bulk velocity (v) will depend on the daily mass
 flow rate and the pipe diameter (D) selected. The
@@ -267,7 +299,7 @@ price: 134.00
 hide_price: true
 -=^=
 
-### V. Head Losses in Valves, Bends and Fittings
+### Head Losses in Valves, Bends and Fittings
 
 The frictional head losses of pulp suspensions in valves, bends
 and fittings may be determined from the basic equation
@@ -359,7 +391,7 @@ $$ F_1 = 1.526 - 0.00556·T $$
 
 - F<sub>2</sub> is the correction factor for pipe roughness. This factor may vary due to manufacturing processes of the piping, surface roughness, age, etc. Typical values for **PVC are F<sub>2</sub>=1.0** and **stainless steel piping are F<sub>2</sub>=1.25** (please note that these are typical values; experience and/or additional data may modify these factors):
 
-- F<sub>3</sub> is the correction factor for pulp type. Typical values are **1.0 for pulps that have never been dried and reslurried** and **0.8 for pulps that have been dried and reslurried.
+- F<sub>3</sub> is the correction factor for pulp type. Typical values are **1.0 for pulps that have never been dried and reslurried** and 0.8 for pulps that have been dried and reslurried.
 
 Note: This factor has been incorporated in the numerical coefficient, K, for the pulps listed in Table II. When using Table II, F3 should not be used.
 

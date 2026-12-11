@@ -1,11 +1,11 @@
 -----
 title: H) Atmospheric Pressure Calculator
 tabtitle: Elevation effect on Atmospheric Pressure | HI Data Tool Calculator
-date: July 19th, 2024
+date: December 11th, 2026
 description: This calculator finds the standard atmospheric pressure for a given elevation above sea level. Useful for NPSHA calculations.
 -----
 
-## Calculator: Effect of Elevation on Atmospheric Pressure
+# Calculator: Effect of Elevation on Atmospheric Pressure
 
 <atmospheric-pressure-calculator v-bind:show_table='true'/>
 

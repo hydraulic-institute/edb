@@ -1,11 +1,43 @@
 -----
 title: B) Solids and Slurries
 tabtitle: Slurry Properties for Pump Systems | HI Data Tool 
-date: March 28th, 2025
+date: December 11th, 2026
 description: Explains the calculation of specific gravity of slurry mixutures and consideratiosn for slurry pumping and abrasive wear.
 -----
-
-## Solids and Slurries 
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://datatool.pumps.org/fluid-properties-ii/solids"
+  },
+  "headline": "Slurry Properties for Pump Systems",
+  "author": {
+    "@type": "Organization",
+    "@id": "https://www.pumps.org/#/schema/Organization",
+    "name": "Hydraulic Institute",
+    "url": "https://www.pumps.org/",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://www.pumps.org/wp-content/themes/hydraulic-institute/images/logo.svg"
+    }
+  },  
+  "publisher": {
+    "@type": "Organization",
+    "@id": "https://www.pumps.org/#/schema/Organization",
+    "name": "Hydraulic Institute",
+    "url": "https://www.pumps.org/",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://www.pumps.org/wp-content/themes/hydraulic-institute/images/logo.svg"
+    }
+  },
+  "datePublished": "2024-07-09",
+  "dateModified": "2026-12-09"
+}
+</script>
+# Properties of Solids and Slurries 
 
 When liquids contain solids the specific gravity of the mixture needs to be considered. The size and type of slurry will affect the abrasiveness and the type of slurry pump that is suitable. This section details methods to calculate specific gravity by concentration of solids, provides hardness values of common solids, and presents the class of pump appropriate for slurry types.
 
@@ -44,7 +76,7 @@ below.
 
 Where pumps are to be applied to mixtures which are both corrosive and abrasive, the predominant factor causing wear should be identified and the materials of construction selected accordingly. 
 This often results in a compromise and in many cases can only be decided as a result of test or operational experience.
-<a href="https://www.pumps.org/product/12-1-12-6-2022/" target="_blank">ANSI/HI 12.1-12.6 – Rotodynamic Centrifugal Slurry Pumps</a> contains more information regarding the operation 
+<a href="https://www.pumps.org/?s=ANSI%2FHI+12.1-12.6-Rotodynamic+Centrifugal+Slurry+Pumps+for+Nomenclature%2C+Definitions%2C+Application%2C+and+Operation" target="_blank">ANSI/HI 12.1-12.6 – Rotodynamic Centrifugal Slurry Pumps</a> contains more information regarding the operation 
 and applications of slurry pumps.
 
 For any slurry pump application a complete description
@@ -108,8 +140,8 @@ $$ Q_{m} = {{0.9085 × 100} \over {0.3 × 1.23}} = 246\,m^{3}/h $$
 =^=
 title: Rotodynamic Centrifugal Slurry Pumps
 description: This standard offers a basic educational overview on rotodynamic (centrifugal) slurry pumps, design and application considerations related to the selection of the right pump for a specific industry including pump installation as well as operation and maintenance procedures.
-image: https://www.pumps.org/wp-content/uploads/2022/03/ANSIHI-Standard-Front-ONLY-12.1-12.6-2021-600x776.jpg
-url: https://www.pumps.org/product/12-1-12-6-2022/
+image: ./images/ANSI-12.1-12.6-slurry.png
+url: https://www.pumps.org/?s=ANSI%2FHI+12.1-12.6-Rotodynamic+Centrifugal+Slurry+Pumps+for+Nomenclature%2C+Definitions%2C+Application%2C+and+Operation
 price: 205.00
 hide_price: true
 =^=

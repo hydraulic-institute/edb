@@ -1,9 +1,42 @@
 -----
 title: A) System Curves
 tabtitle: Pump System Curves | HI Data Tool 
-date: July 19th, 2024
+date: December 11th, 2026
 description: Demonstrates how to calculate the pump system curve, which includes friction head, static head, pressure head, pipe losses, and control losses.
 -----
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://datatool.pumps.org/pump-fundamentals/sys-curves"
+  },
+  "headline": "Pump System Curves",
+  "author": {
+    "@type": "Organization",
+    "@id": "https://www.pumps.org/#/schema/Organization",
+    "name": "Hydraulic Institute",
+    "url": "https://www.pumps.org/",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://www.pumps.org/wp-content/themes/hydraulic-institute/images/logo.svg"
+    }
+  },  
+  "publisher": {
+    "@type": "Organization",
+    "@id": "https://www.pumps.org/#/schema/Organization",
+    "name": "Hydraulic Institute",
+    "url": "https://www.pumps.org/",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://www.pumps.org/wp-content/themes/hydraulic-institute/images/logo.svg"
+    }
+  },
+  "datePublished": "2024-07-09",
+  "dateModified": "2026-12-09"
+}
+</script>
 # System Curves 
 
 ### Tutorial
@@ -32,7 +65,7 @@ where:
 - p = pressure in <units us = "pounds per square inch (psi)" metric = "kilopascals (kPa)"/>
 - s = specific gravity (unitless), see equation 1.A.2
 
-Specific gravity (s) is calculated by equation 1.A.2 and values of specific gravity for water and other liquids can be found in the <a href="/fluid-properties-II/water-properties.html" target="_blank">fluid properties section</a>.
+Specific gravity (s) is calculated by equation 1.A.2 and values of specific gravity for water and other liquids can be found in the fluid properties section.
 
 <div class="equation-label">Eq. 1.A.2</div>
 =+=
@@ -86,7 +119,7 @@ where:
 <li>v is fluid velocity, in <units us = "ft/s" metric = "m/s"/></li>
 <li>Q is volumetric flow rate, in <units us = "ft^3^/s" metric = "m^3^/s"/></li>
 <li>A is pipe cross sectional area, in <units us = "ft^2" metric = "m^2"/></li>
-<li v-if='unit_set=="us"'>144 is to convert between square inches (in<sup>2</sup>) and square feet (ft<sup>2</sup>)</li>
+<li v-if='unit_set=="us"'>144 is to convert between square inches(in<sup>2</sup>) and square feet (ft<sup>2</sup>)</li>
 <li v-if='unit_set=="us"'>32.2 is to convert mass to force</li>
 </ul>
 
@@ -147,7 +180,7 @@ equation defined in <a href="/fluid-flow-III/general.html" target="_blank">Fluid
 =^=
 title: System Hydraulics: Pump & System Curves, Control & Energy – On-Demand Training
 description: Learn the components of the system curve and how to calculate it, the pump curve, determination of the operating point(s), methods of control and their effect on energy consumption. 
-image: https://www.pumps.org/wp-content/uploads/2022/02/On-Demand-for-EDL-1-e1645114699527.png
+image: /images/On-Demand-for-EDL.png
 url: https://training.pumps.org/products/system-hydraulics-pump-system-curves-control-methods-energy-consumption-on-demand-training
 price: 119.00
 hide_price: true

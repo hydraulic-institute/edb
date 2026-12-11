@@ -1,12 +1,44 @@
 -----
 title: D) Other Fluids
 tabtitle: Fluid Properties for Pump Systems | HI Data Tool 
-date: July 19th, 2024
+date: December 11th, 2026
 description: Learn properties or oil and API gravity as well as properties for Sucrose solutions, hydrogen and helium. Units of Baume and Brix are explained.
 hide_units: true
 -----
-
-## Properties of Other Fluids 
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://datatool.pumps.org/fluid-properties-ii/other-fluids"
+  },
+  "headline": "Fluid Properties for Pump Systems",
+  "author": {
+    "@type": "Organization",
+    "@id": "https://www.pumps.org/#/schema/Organization",
+    "name": "Hydraulic Institute",
+    "url": "https://www.pumps.org/",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://www.pumps.org/wp-content/themes/hydraulic-institute/images/logo.svg"
+    }
+  },  
+  "publisher": {
+    "@type": "Organization",
+    "@id": "https://www.pumps.org/#/schema/Organization",
+    "name": "Hydraulic Institute",
+    "url": "https://www.pumps.org/",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://www.pumps.org/wp-content/themes/hydraulic-institute/images/logo.svg"
+    }
+  },
+  "datePublished": "2024-07-09",
+  "dateModified": "2026-12-09"
+}
+</script>
+# Properties of Other Fluids 
 
 ### Degrees A.P.I. vs. Specific Gravity for Oil          
 
@@ -57,8 +89,8 @@ data: IIB1-2.csv
 =^=
 title: ANSI/HI 9.6.7 Rotodynamic Pumps Guideline for Effects of Liquid Viscosity on Performance 
 description: Learn the calculation methods to adjust the tested flow, head, efficiency and power on water to the viscosity the pump will be handling. Additionally, learn how NPSHR will be affected and considerations for starting torque. 
-image: https://www.pumps.org/wp-content/uploads/2021/11/FINAL-9.6.7-CoverFrontBlackBorder-3.22.21-scaled.jpg
-url: https://www.pumps.org/product/ansi-hi-9-6-7-2021-rotodynamic-pumps-guideline-for-effects-of-liquid-viscosity-on-performance/
+image: ./images/ANSI-9.6.7-viscosity.png
+url: https://www.pumps.org/?s=+9.6.7-Rotodynamic+Pumps+Guideline+for+Effects+of+Liquid+Viscosity+on+Performance
 price: 130.00
 hide_price: true
 =^=
@@ -146,8 +178,8 @@ meter determines the °Brix as a function of the specific gravity of the solutio
 =^=
 title: Sealless Rotodynamic Pumps for Nomenclature, Definitions, Application, Operation, and Test
 description: ANSI/HI 5.1-5.6 offers a basic educational overview on sealless rotodynamic pumps including design and application considerations related to the selection of the right pump for a specific industry use, pump operating and maintenance procedures as well as different types of tests that can be conducted on pumps to ensure their performance.
-image: https://www.pumps.org/wp-content/uploads/2021/10/5156PDFCoverFrontBlackBorder107.jpg
-url: https://www.pumps.org/product/ansi-hi-5-1-5-6-2016-r2021-sealless-rotodynamic-pumps-for-nomenclature-definitions-application-operation-and-test/
+image: ./images/ANSI-5.1-5.6-sealless.png
+url: https://www.pumps.org/?s=+5.1-5.6-Sealless+Rotodynamic+Pumps+for+Nomenclature%2C+Definitions%2C+Application%2C+Operation%2C+and+Test&post_type=#page-title
 price: 90.00
 hide_price: true
 =^=

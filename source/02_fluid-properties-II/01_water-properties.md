@@ -1,11 +1,43 @@
 -----
 title: A) Water
 tabtitle: Water Properties for Pump Systems | HI Data Tool 
-date: July 19th, 2024
+date: December 11th, 2026
 description: Provides water property and water sturtation tables, including vapor pressure, density, specific volume and heat, enthalpy and visocisty vs  temperature.
 -----
-
-## Water Properties 
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://datatool.pumps.org/fluid-properties-ii/water-properties"
+  },
+  "headline": "Water Properties for Pump Systems",
+  "author": {
+    "@type": "Organization",
+    "@id": "https://www.pumps.org/#/schema/Organization",
+    "name": "Hydraulic Institute",
+    "url": "https://www.pumps.org/",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://www.pumps.org/wp-content/themes/hydraulic-institute/images/logo.svg"
+    }
+  },  
+  "publisher": {
+    "@type": "Organization",
+    "@id": "https://www.pumps.org/#/schema/Organization",
+    "name": "Hydraulic Institute",
+    "url": "https://www.pumps.org/",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://www.pumps.org/wp-content/themes/hydraulic-institute/images/logo.svg"
+    }
+  },
+  "datePublished": "2024-07-09",
+  "dateModified": "2026-12-09"
+}
+</script>
+# Properties of Water
 
 When pumping water, it is important to understand properties such as the water density or specific gravity and vapor pressure. This section provides tables and graphs of water saturation properties as a function of temperature.
 
@@ -17,8 +49,8 @@ The values for specific gravity of water based on these common reference tempera
 =^=
 title: Pump and System Fundamentals Live Course
 description: Educate and train pump engineers, technical sales, pump system owners, designers, and operators on the fundamentals of pump and system design, including system hydraulics and calculations, pump and system curves, system components, factors affecting reliably and energy consumption, and control. 
-image: https://a200661cdda2de08c184-8a545ee6d682984872a72f5ce2cc68be.ssl.cf2.rackcdn.com/hi_6ce03fc70274b2d8f6015f6a52b4f7ae.png
-url: https://training.pumps.org/live-courses
+image: ./images/course.png
+url: https://training.pumps.org/pump-and-system-fundamentals-course 
 price: 700.00
 hide_price: true
 =^=
@@ -111,5 +143,5 @@ The uncertainty in isobaric heat capacity is 0.2% in the vapor and 0.1% in the l
 The uncertainties of saturation conditions are 0.025% in vapor pressure, 0.0025% in saturated liquid density, and 0.1% in saturated vapor density. The uncertainties in the saturated densities increase substantially as the critical region is approached. 
 
 ### Reference for Data
-[Eric W. Lemmon, Mark O. McLinden and Daniel G. Friend, "Thermophysical Properties of Fluid Systems" in NIST Chemistry WebBook, NIST Standard Reference Database Number 69, Eds. P.J. Linstrom and W.G. Mallard, National Institute of Standards and Technology, Gaithersburg MD, 20899, https://doi.org/10.18434/T4D303, (retrieved February 19, 2019).](https://webbook.nist.gov/cgi/fluid.cgi?Action=Load&ID=C7732185&Type=SatP&Digits=5&THigh=705.1&TLow=32&TInc=20&RefState=DEF&TUnit=F&PUnit=psia&DUnit=lbm%2Fft3&HUnit=Btu%2Flb-mole&WUnit=ft%2Fs&VisUnit=cP&STUnit=lb%2Fin)
+<a href="https://webbook.nist.gov/cgi/fluid.cgi?Action=Load&ID=C7732185&Type=SatP&Digits=5&THigh=705.1&TLow=32&TInc=20&RefState=DEF&TUnit=F&PUnit=psia&DUnit=lbm%2Fft3&HUnit=Btu%2Flb-mole&WUnit=ft%2Fs&VisUnit=cP&STUnit=lb%2Fin" target="_blank">Eric W. Lemmon, Mark O. McLinden and Daniel G. Friend, "Thermophysical Properties of Fluid Systems" in NIST Chemistry WebBook, NIST Standard Reference Database Number 69, Eds. P.J. Linstrom and W.G. Mallard, National Institute of Standards and Technology, Gaithersburg MD, 20899, https://doi.org/10.18434/T4D303, (retrieved February 19, 2019).</a>
 

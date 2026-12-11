@@ -1,10 +1,12 @@
 -----
 title: C) Pipe Friction Loss Calculator
 tabtitle: Frictional Head Loss Calculator for Pipe and Tube |  HI Data Tool Calculator
-date: July 19th, 2024
+date: December 11th, 2026
 description: Calculator to determine the frictional head loss in pipes based on standard dimensions and roughness using the Colebrook equation.
 -----
-## Calculator: Frictional Losses in Pipes
+
+# Calculator: Frictional Head Losses in Pipes
+
 Instructions: To use this calculator, select the material and complete the subsequent drop down menus.  Further instructions and details are found below the Calculator.
 
 <friction-loss-calculator/>
@@ -12,8 +14,8 @@ Instructions: To use this calculator, select the material and complete the subse
 =^=
 title:  Pump Life Cycle Cost   
 description: Comprehensive and authoritative, HI/Europump’s LCC guide describes essential pumping system components and shows you, step-by-step, the considerations necessary to specify, design and operate the system for minimum life cycle cost.     
-image: https://www.pumps.org/wp-content/uploads/2021/10/FINAL-LCC2ndEd-Cover_Front_Black_Border-2421.jpg
-url: https://www.pumps.org/product/pump-life-cycle-costs-a-guide-to-lcc-analysis-for-pumping-systems-2nd-edition/ 
+image: ./images/life-cycle-cost.jpg
+url: https://www.pumps.org/?s=Pump+Life+Cycle+Costs:+A+Guide+to+LCC+Analysis+for+Pumping+Systems+%E2%80%93+2nd+Edition 
 price: 99.00
 hide_price: true
 =^=

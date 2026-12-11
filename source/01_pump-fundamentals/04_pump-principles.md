@@ -1,11 +1,43 @@
 -----
 title: D) Pump Principles
 tabtitle: Pump Principles - Centrifugal Mixed and Axial flow | HI Data Tool 
-date: July 19th, 2024
+date: December 11th, 2026
 description: Learn centrifugal pump operating principles including specific speed, suction specific speed, attainable efficiency, impeller types, and NPSHR and cavitation.
 -----
-
-## Pump Principles
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://datatool.pumps.org/pump-fundamentals/pump-principles"
+  },
+  "headline": "Pump Principles",
+  "author": {
+    "@type": "Organization",
+    "@id": "https://www.pumps.org/#/schema/Organization",
+    "name": "Hydraulic Institute",
+    "url": "https://www.pumps.org/",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://www.pumps.org/wp-content/themes/hydraulic-institute/images/logo.svg"
+    }
+  },  
+  "publisher": {
+    "@type": "Organization",
+    "@id": "https://www.pumps.org/#/schema/Organization",
+    "name": "Hydraulic Institute",
+    "url": "https://www.pumps.org/",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://www.pumps.org/wp-content/themes/hydraulic-institute/images/logo.svg"
+    }
+  },
+  "datePublished": "2024-07-09",
+  "dateModified": "2026-12-09"
+}
+</script>
+# Pump Principles
 
 The pump principles section focuses on rotodynamic pumps of centrifugal, mixed and axial flow types. Related to these categories of rotodynamic pumps, typical performance curve characteristics are discussed along with attainable pump efficiency, specific speed and the associated impeller profiles, net positive suction head (NPSH) and suction specific speed.
  
@@ -47,7 +79,7 @@ An alternate definition for specific speed is also used based on flow rate per i
 double suction impeller pump, the resultant value of specific speed is less by a factor of 0.707 times less.
 The user is cautioned to check carefully the basis of calculation of specific speed and suction specific speed before making comparisons because there are subtle but significant 
 differences in methods used throughout industry and in related textbooks and literature.  For more information on the specific speed definition refer to 
-<a href="https://www.pumps.org/product/ansi-hi-14-1-14-2-2019-rotodynamic-pumps-for-nomenclature-definitions/" target="_blank">ANSI/HI 14.1-14.2</a>.
+<a href="https://www.pumps.org/?s=ANSI%2FHI+14.1-14.2-2019+Rotodynamic+Pumps+for+Nomenclature+and+Definitions" target="_blank">ANSI/HI 14.1-14.2</a>.
 
 
 
@@ -59,8 +91,8 @@ Fig. 1.D.1 illustrates the approximate shape of performance curves based on the 
 =^=
 title: Rotodynamic Pump Efficiency Prediction
 description: ANSI/HI 20.3 presents a simplified method to predict normally attainable efficiency levels at the best efficiency point for selected types of rotodynamic pumps when the rate of flow, total head per stage, net positive suction head available (NPSHA), and the service conditions are known.
-image: https://www.pumps.org/wp-content/uploads/2022/01/FINAL-HI20.3-CoverFrontBlackBorder-4.6.21-600x776.jpg
-url: https://www.pumps.org/product/hi-20-3-2020-rotodynamic-pump-efficiency-prediction/
+image: ./images/HI-20.3-efficiency.png
+url: https://www.pumps.org/?s=HI+20.3-Rotodynamic+Pump+Efficiency+Prediction
 price: 50.00
 hide_price: true
 =^=
@@ -137,13 +169,13 @@ where:
 - Q' = best efficiency point flow rate per impeller eye in cubic meters per second 
     - =total flow rate for single suction impellers
     - =one half total flow rate for double suction impellers, 
-- NPSH3 = Net positive suctions head required in meters that will cause the total head (or first stage head of multistage pumps) to be reduced by 3%
+- NPSH3 = Net positive suctions head required in feet that will cause the total head (or first stage head of multistage pumps) to be reduced by 3%
 
 When converting suction specific speed values between the US and metric convention, 51.6 is the conversion factor ( 51.6 x S  = Nss )
 
 The user is cautioned to check carefully the basis of calculation of specific speed and suction specific speed before making any 
 comparisons because there are subtle but significant differences in methods used throughout industry and in related textbooks and literature. 
-For more information on the suction specific speed definition refer to <a href="https://www.pumps.org/product/ansi-hi-14-1-14-2-2019-rotodynamic-pumps-for-nomenclature-definitions/" target="_blank">ANSI/HI 14.1-14.2</a>.
+For more information on the suction specific speed definition refer to <a href="https://www.pumps.org/?s=ANSI%2FHI+14.1-14.2-2019+Rotodynamic+Pumps+for+Nomenclature+and+Definitions" target="_blank">ANSI/HI 14.1-14.2</a>.
 
 
 ![](./images/stable-window.png#center "")
@@ -173,8 +205,8 @@ setting axial distance doesn’t need to be as precise for this same reason.
 =^=
 title: Rotodynamic Pumps for Design and Application
 description: The purpose of this standard is to provide guidance and recommendations for the general application and design of rotodynamic pumps. This standard provides accepted methods for the evaluation of the hydraulic performance and design of all related and supporting equipment. It does not include detailed hydraulic design methods. This standard recognizes and identifies application requirements, principal features, performance considerations, and the necessary precautions for proper use of rotodynamic pumps.
-image: https://www.pumps.org/wp-content/uploads/2021/10/143web.jpg
-url: https://www.pumps.org/product/ansi-hi-14-3-2019-rotodynamic-pumps-for-design-and-application/
+image: ./images/ANSI-14.3-design.png
+url: https://www.pumps.org/?s=ANSI%2FHI+14.3-2019+Rotodynamic+Pumps+for+Design+and+Application
 price: 240.00
 hide_price: true
 =^=
@@ -208,7 +240,7 @@ where:
 A pump’s **net positive suction head required (NPSHR)** is important, as it allows a pump user to determine the amount of NPSHA needed at their pump site to ensure pump
 performance is met. The occurrence of visible cavitation, increase of noise and vibration due to cavitation, beginning of head or efficiency drop, and cavitation 
 erosion can occur when margin above NPSHR is present. NPSH3 is the value of NPSHR when the first-stage total head drops by 3% due to cavitation. 
-<a href="https://www.pumps.org/product/ansi-hi-9-6-1-2017-rotodynamic-pumps-guideline-for-npsh-margin/" target="_blank">ANSI/HI 9.6.1</a> establishes
+<a href="https://www.pumps.org/?s=ANSI%2FHI+9.6.1-2017+Rotodynamic+Pumps+Guideline+for+NPSH+Margin" target="_blank">ANSI/HI 9.6.1</a> establishes
 recommended NPSHA above the published NPSHR that will lead to acceptable pump performance and service life.
 
 Below is a common graph seen when testing a pump for NPSHR. This shows that as NPSHA is reduced, there is a point at which the head starts to drop off. On this test,

@@ -1,10 +1,44 @@
 -----
 title: F) Flange Dimensions
 tabtitle: Flange Dimensions | HI Data Tool 
-date: July 19th, 2024
+date: December 11th, 2026
 description: Standard flange dimensions, drawings and bolt length per AWWA C207, ASME B16.1, ASME B16.5, and ASME B16.47.
 hide_units: true
 -----
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://datatool.pumps.org/piping-materials-iv/flanges"
+  },
+  "headline": "Flange Dimensions",
+  "author": {
+    "@type": "Organization",
+    "@id": "https://www.pumps.org/#/schema/Organization",
+    "name": "Hydraulic Institute",
+    "url": "https://www.pumps.org/",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://www.pumps.org/wp-content/themes/hydraulic-institute/images/logo.svg"
+    }
+  },  
+  "publisher": {
+    "@type": "Organization",
+    "@id": "https://www.pumps.org/#/schema/Organization",
+    "name": "Hydraulic Institute",
+    "url": "https://www.pumps.org/",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://www.pumps.org/wp-content/themes/hydraulic-institute/images/logo.svg"
+    }
+  },
+  "datePublished": "2024-07-09",
+  "dateModified": "2026-12-09"
+}
+</script>
+# Steel Pipe Flange Dimensions
 
 =^=
 title: Fundamentals of Water Hammer and Surge Suppression - 1 Part Recorded Webinar
@@ -14,8 +48,6 @@ url: https://training.pumps.org/products/fundamentals-of-waterhammer-and-surge-s
 price: 59.00
 hide_price: true
 =^=
-
-## Steel Pipe Flange Dimensions
 
 <div class="accordion" id="accordionPanelsStayOpenExample">
     <div class="accordion-item mt-2 blue-accordion" >

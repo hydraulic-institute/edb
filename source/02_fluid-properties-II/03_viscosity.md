@@ -1,11 +1,43 @@
 -----
 title: C) Viscosity
 tabtitle: Fluid Viscosity for Pump Systems | HI Data Tool 
-date: July 19th, 2024
+date: December 11th, 2026
 description: Learn definitions for liquid viscosity including dynamic (absolute) and kinematic viscosity. Explore units like centipoise, centistokes, SSU, and blending.
 -----
-
-## Viscosity
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://datatool.pumps.org/fluid-properties-ii/viscosity"
+  },
+  "headline": "Fluid Viscosity for Pump Systems",
+  "author": {
+    "@type": "Organization",
+    "@id": "https://www.pumps.org/#/schema/Organization",
+    "name": "Hydraulic Institute",
+    "url": "https://www.pumps.org/",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://www.pumps.org/wp-content/themes/hydraulic-institute/images/logo.svg"
+    }
+  },  
+  "publisher": {
+    "@type": "Organization",
+    "@id": "https://www.pumps.org/#/schema/Organization",
+    "name": "Hydraulic Institute",
+    "url": "https://www.pumps.org/",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://www.pumps.org/wp-content/themes/hydraulic-institute/images/logo.svg"
+    }
+  },
+  "datePublished": "2024-07-09",
+  "dateModified": "2026-12-09"
+}
+</script>
+# Viscosity
 
 ### Definitions and Methods of Measurement
 
@@ -19,7 +51,7 @@ having the same specific gravity (1.48) and
 the same Brix rating (90) may vary in viscosity
 from 128,000 to 303,000 Seconds Saybolt Universal
 (SSU). In rotodynamic pumps, fluid viscosity can have a significant impact on performance. 
-<a href="https://www.pumps.org/product/ansi-hi-9-6-7-2021-rotodynamic-pumps-guideline-for-effects-of-liquid-viscosity-on-performance/" 
+<a href="https://www.pumps.org/?s=9.6.7-Rotodynamic+Pumps+Guideline+for+Effects+of+Liquid+Viscosity+on+Performance" 
 target="_blank">ANSI/HI 9.6.7</a> acts as a guideline that explains these effects.
 
 There are two basic viscosity parameters:
@@ -129,8 +161,8 @@ metric = "9.81 m/s^2^ at sea level and approximately 45 degrees latitude"/>
 =^=
 title: Rotary Pumps for Nomenclature, Definitions, Application, and Operation
 description: This standard offers a basic educational overview on rotary pumps, design and application considerations related to the selection of the right rotary pump for a specific industry use as well as the installation, maintenance and operating procedures.
-image: https://www.pumps.org/wp-content/uploads/2021/10/FINAL3135CoverFrontBlackBorder107.jpg
-url: https://www.pumps.org/product/ansi-hi-3-1-3-5-2021-rotary-pumps-for-nomenclature-definitions-application-and-operation/
+image: ./images/ANSI-3.1-3.5-nomenclature.png
+url: https://www.pumps.org/?s=3.1-3.5-Rotary+Pumps+for+Nomenclature%2C+Definitions%2C+Application+and+Operation
 price: 166.00
 hide_price: true
 =^=
@@ -224,8 +256,8 @@ Viscosity conversion tables for use with the above described viscosimeters are i
 =^=
 title: ANSI/HI 9.6.7 Rotodynamic Pumps Guideline for Effects of Liquid Viscosity on Performance
 description: Learn the calculation methods to adjust the tested flow, head, efficiency and power on water to the viscosity the pump will be handling. Additionally, learn how NPSHR will be affected and considerations for starting torque. 
-image: https://www.pumps.org/wp-content/uploads/2021/11/FINAL-9.6.7-CoverFrontBlackBorder-3.22.21-scaled.jpg
-url: https://www.pumps.org/product/ansi-hi-9-6-7-2021-rotodynamic-pumps-guideline-for-effects-of-liquid-viscosity-on-performance/
+image: ./images/ANSI-9.6.7-viscosity.png
+url: https://www.pumps.org/?s=9.6.7-Rotodynamic+Pumps+Guideline+for+Effects+of+Liquid+Viscosity+on+Performance
 price: 700.00
 hide_price: true
 =^=

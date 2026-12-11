@@ -1,7 +1,7 @@
 -----
 title: Members and Contributors
 tabtitle: Committee Members | HI Data Tool
-date:  July 19th, 2024
+date:  December 11th, 2026
 description: Subject experts support the development of the HI Data Tool.
 hide_units: true
 -----
@@ -15,14 +15,14 @@ hide_units: true
     </div>
 </section>
 
-### Contributors to 2024 Release 
+# Contributors to 2024 Release 
 
-#### Committee Leadership 
+## Committee Leadership 
 * Chair - Jeff Olsen, *Applied Flow Technology* 
 * Vice-chair – Michael Mueller, *Flowserve Corporation* 
 * Member, Past Chair – Trygve Dahl, *Revalize Software* 
 
-#### Members 
+## Members 
 * James Dawley, *ITT – Industrial Process*
 * Isaac Holowell, *CDM Smith – Water Services Group* 
 * Christen Mancini, *Hydro Inc.* 
@@ -33,7 +33,7 @@ hide_units: true
 * Scott Wild, *Leistritz Advanced Technologies Corp.* 
 * Clint Zentic, *SULZER*
 
-#### Special Acknowledgements 
+## Special Acknowledgements 
 * Tim Knight & Kristin Dahl Knight, Web Developers, *GladeTech Technologies* 
 * Peter Gaydon, Deputy Executive Director, *Hydraulic Institute* 
 * Athena Amato, Technical Admin, *Hydraulic Institute* 
@@ -46,13 +46,13 @@ footer_text: Site Supporters include HI member and partner organizations that ha
 footer_style: text-align:left;font-size:smaller;
 =scrolling-logos=
 
-### Contributors to 2021 Release 
+# Contributors to 2021 Release 
 
-#### Committee Leadership 
+## Committee Leadership 
 * Chair – Trygve Dahl, *Intelliquip, Inc.* 
 * Vice-chair – Christopher Felix, *Xylem Inc. – Applied Water Systems* 
 
-#### Members 
+## Members 
 * Clint Zentic, *SULZER* 
 * Daniel Boldt, *Trillium Flow Technologies* 
 * Michael Mueller, *Flowserve Corporation* 
@@ -66,11 +66,11 @@ footer_style: text-align:left;font-size:smaller;
 * Maria Elena Rodriguez, *INDAR Maquinas Hidraulicas* 
 * Matthew Rutkowski, *KSB, Inc.*
 
-#### Alternates 
+## Alternates 
 * Lucian Dobrot, *Xylem Inc. – Applied Water Systems* 
 * Randy Bennett, *Leistritz Advanced Technologies Corp.* 
 
-#### Special Acknowledgements 
+## Special Acknowledgements 
 * Scott Frees, Web Developer, *Frees Consulting and Development LLC.* 
 * Tim Knight & Kristin Dahl Knight, Web Developers, *GladeTech Technologies* 
 * Peter Gaydon, Technical Director, *Hydraulic Institute* 

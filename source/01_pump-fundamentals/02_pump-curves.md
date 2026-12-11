@@ -1,10 +1,42 @@
 -----
 title: B) Pump Curves
 tabtitle: Pump Curves | Head, Power, Efficiency, NPSHR vs flow | HI Data Tool 
-date: July 19th, 2024
+date: December 11th, 2026
 description: Demonstrates how pump curves are drawn showing TDH, pump head, power, efficiency, and NPSHR versus flow rate.
 -----
-
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://datatool.pumps.org/pump-fundamentals/pump-curves"
+  },
+  "headline": "Pump Curves: Head, Power, Efficiency, NPSHR vs flow",
+  "author": {
+    "@type": "Organization",
+    "@id": "https://www.pumps.org/#/schema/Organization",
+    "name": "Hydraulic Institute",
+    "url": "https://www.pumps.org/",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://www.pumps.org/wp-content/themes/hydraulic-institute/images/logo.svg"
+    }
+  },  
+  "publisher": {
+    "@type": "Organization",
+    "@id": "https://www.pumps.org/#/schema/Organization",
+    "name": "Hydraulic Institute",
+    "url": "https://www.pumps.org/",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://www.pumps.org/wp-content/themes/hydraulic-institute/images/logo.svg"
+    }
+  },
+  "datePublished": "2024-07-09",
+  "dateModified": "2026-12-09"
+}
+</script>
 # Pump Curves 
 
 ### Tutorial
@@ -99,7 +131,7 @@ series_title_index: 0
 ### Net Positive Suction Head Required (NPSHR) Curve
 
 The final curve typically shown on a pump performance chart is the NPSHR for different flow rates. NPSHR is the minimum NPSH needed to achieve the specified performance 
-at the specified flow rate, speed, and pumped liquid. NPSHR is further defined in <a href="/pump-fundamentals/pump-principles.html" target="blank">Pump Principles.</a> 
+at the specified flow rate, speed, and pumped liquid. NPSHR is further defined in <a href="/pump-fundamentals/pump-principles.html" target="self">Pump Principles.</a> 
 
 =/=
 title: NPSHR Curve
@@ -193,8 +225,8 @@ which is the reduction of the impeller diameter.
 =^=
 title: Application Guideline for Variable Speed Pumping
 description: This guideline has been created to provide pump industry professionals and the end user operators of pumps with the knowledge required to apply variable speed pumping so that it will result in improved energy efficiency and increased reliability. This intension of this guidebook is to educate the pumping industry and to ensure the safe, reliable, and efficient operation of the pumping equipment we all depend on every day.
-image: https://www.pumps.org/wp-content/uploads/2021/10/VSP-2017.png
-url: https://www.pumps.org/product/application-guideline-for-variable-speed-pumping/
+image: ./images/variable-speed-pumping.jpg
+url: https://www.pumps.org/?s=Application+Guideline+for+Variable+Speed+Pumping
 price: 166.00
 hide_price: true
 =^=

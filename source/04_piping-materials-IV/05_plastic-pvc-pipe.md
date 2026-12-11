@@ -1,21 +1,53 @@
 -----
 title: E) Plastic PVC Pipe
 tabtitle: Plastic PVC Pipe Dimensions | HI Data Tool 
-date: July 19th, 2024
+date: December 11th, 2026
 description: Standard dimensions and rougness for Plastic Irrigation per ASTM D2241 and D1785 and AWWA C900. PIP, IPS, CIOD, Schedule Pipe.
 hide_units: true
 -----
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://datatool.pumps.org/piping-materials-iv/plastic-pvc-pipe"
+  },
+  "headline": "Plastic PVC Pipe Dimensions",
+  "author": {
+    "@type": "Organization",
+    "@id": "https://www.pumps.org/#/schema/Organization",
+    "name": "Hydraulic Institute",
+    "url": "https://www.pumps.org/",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://www.pumps.org/wp-content/themes/hydraulic-institute/images/logo.svg"
+    }
+  },  
+  "publisher": {
+    "@type": "Organization",
+    "@id": "https://www.pumps.org/#/schema/Organization",
+    "name": "Hydraulic Institute",
+    "url": "https://www.pumps.org/",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://www.pumps.org/wp-content/themes/hydraulic-institute/images/logo.svg"
+    }
+  },
+  "datePublished": "2024-07-09",
+  "dateModified": "2026-12-09"
+}
+</script>
+# Pipe Dimensions of Plastic PVC Pipe
 
 =^=
 title: Pump Application Guideline for Commercial Building Services
 description: This guideline has been created to provide engineers, trainers, maintenance staff, and plant operators with the knowledge necessary to effectively specify pumps in North America. The material in this publication has been compiled by the Hydraulic Institute (HI) Pump Application Guidelines Committee and is intended to capture the experience and collective knowledge of pump and pumping systems experts for reference by system designers, constructors, and end users.
-image: https://www.pumps.org/wp-content/uploads/2021/10/CBS_Black_Border_Cover_92419.jpg
-url: https://www.pumps.org/product/commercial-building-services-guidelines-for-pump-selection-application-and-operation/
+image: ./images/commercial-building-services-pso.jpg
+url: https://www.pumps.org/?s=Commercial+Building+Services%3A+Guidelines+for+Pump+Selection%2C+Application%2C+and+Operation
 price: 150.00
 hide_price: true
 =^=
-
-## Pipe Dimensions of Plastic PVC Pipes
 
 ***Note: Internal diameter and area are calculated based on nominal outside diameter and minimum thickness multiplied by 1.03.***
 

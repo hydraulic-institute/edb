@@ -2,8 +2,42 @@
 tabtitle: About the HI Data Tool
 title: A) Welcome & Introduction
 description: The HI Data Tool is a must have resource for anyone working with pumps or pump systems. US customary and Metric Units. Support pump system calculations.
-date: July 19th, 2024
+date: December 11th, 2026
 -----
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://datatool.pumps.org/introduction-definitions-references/home"
+  },
+  "headline": "About the HI Data Tool",
+  "author": {
+    "@type": "Organization",
+    "@id": "https://www.pumps.org/#/schema/Organization",
+    "name": "Hydraulic Institute",
+    "url": "https://www.pumps.org/",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://www.pumps.org/wp-content/themes/hydraulic-institute/images/logo.svg"
+    }
+  },  
+  "publisher": {
+    "@type": "Organization",
+    "@id": "https://www.pumps.org/#/schema/Organization",
+    "name": "Hydraulic Institute",
+    "url": "https://www.pumps.org/",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://www.pumps.org/wp-content/themes/hydraulic-institute/images/logo.svg"
+    }
+  },
+  "datePublished": "2024-07-09",
+  "dateModified": "2026-12-09"
+}
+</script>
+
 <section class="home-background">
     <div class="row">
     <div class="col-8 col-xxl-6" style="align-content:center;padding: 3% 3% 3% 5%"><img width='100%' alt='Hydraulic Institute DATA TOOL' src='/images/HI-Data-Tool-Logo-1-line-white.png'/><br>
@@ -14,7 +48,7 @@ date: July 19th, 2024
     </div>
 </section>
 
-#
+# About the HI Data Tool
 
 The Hydraulic Institute Data Tool is a comprehensive technical resource for pump systems. It provides definitions, resources, references, pump and system fundamental knowledge, interactive pump system demonstrators, fluid property data, fluid flow equations, and easy to use pump system calculators. Covering topics like net positive suction head (NPSH), pump and system curves, frictional losses in piping systems, and much more, it is a vital tool for everyone that works in the pump and system industry.  
 
@@ -36,11 +70,11 @@ footer_text: Site Supporters include HI member and partner organizations that ha
 footer_style: text-align:left;font-size:smaller;
 =scrolling-logos=
 
-# About the Hydraulic Institute
+## About the Hydraulic Institute
 The **Hydraulic Institute (HI)** is a non-profit organization dedicated to advancing the pump industry. The Institute offers a wide variety of programs and services, each tailored to support the needs of the industry including pump and system standards, certification, training, workforce development, and advocacy.   
 
 
-# Mission
+## Mission
 Drive all pump system stakeholders toward a sustainable future by:
 
 - Advancing solutions for pump system performance and efficiency

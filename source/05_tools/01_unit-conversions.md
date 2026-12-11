@@ -1,12 +1,12 @@
 -----
 title: A) Unit Conversions
 tabtitle: Unit Conversions | HI Data Tool 
-date: July 19th, 2024
+date: December 11th, 2026
 description: Unit conversions for area, density, flow rate, force, length, power, pressure, temperature, velocity, and volume.
 hide_units: true
 -----
 
-## Unit Conversions
+# Unit Converters
 Select a dimension or measure, then input a value to convert to the desired unit.
 
 **Note:  Units included are used in practice. Some metric units are not approved SI units.**
@@ -14,7 +14,7 @@ Select a dimension or measure, then input a value to convert to the desired unit
 <converter/>
 
 ### Source
-[Ambler Thompson and Barry N. Taylor. “Guide for the Use of the International System of Units (SI)," Special Publication (NIST SP), National Institute of Standards and Technology, Gaithersburg MD, 20899.](https://doi.org/10.6028/NIST.SP.811e2008)
+<a href="https://doi.org/10.6028/NIST.SP.811e2008" target="_blank"> and Barry N. Taylor. “Guide for the Use of the International System of Units (SI)," Special Publication (NIST SP), National Institute of Standards and Technology, Gaithersburg MD, 20899.</a>
 
 =^=
 title: Effective Pump Intake Design and Troubleshooting Problem Intakes - 4 Part Webinar Series

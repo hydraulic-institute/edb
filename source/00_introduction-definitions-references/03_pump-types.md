@@ -1,12 +1,44 @@
 -----
 tabtitle: Pump Types | HI Data Tool 
 title: C) Pump Types
-date: April 19th, 2024
+date: December 11th, 2026
 description: Standard pump type definition and nomenclature is provided for centrifugal pumps, rotodynamic, reciprocating and rotary pumps. 
 hide_units: true
 -----
-
-### Pump Types
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "DefinedTermSet",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://datatool.pumps.org/introduction-definitions-references/pump-types"
+  },
+  "headline": "Pump Types",
+  "author": {
+    "@type": "Organization",
+    "@id": "https://www.pumps.org/#/schema/Organization",
+    "name": "Hydraulic Institute",
+    "url": "https://www.pumps.org/",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://www.pumps.org/wp-content/themes/hydraulic-institute/images/logo.svg"
+    }
+  },  
+  "publisher": {
+    "@type": "Organization",
+    "@id": "https://www.pumps.org/#/schema/Organization",
+    "name": "Hydraulic Institute",
+    "url": "https://www.pumps.org/",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://www.pumps.org/wp-content/themes/hydraulic-institute/images/logo.svg"
+    }
+  },
+  "datePublished": "2024-07-09",
+  "dateModified": "2026-12-09"
+}
+</script>
+# Pump Types
 
 The Hydraulic Institute standardizes rotodynamic and positive displacement pump types, definitions and nomenclature. The description for each pump type and acronym, and the related industry standard are included. 
 

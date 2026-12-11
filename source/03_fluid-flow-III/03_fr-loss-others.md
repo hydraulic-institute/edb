@@ -1,11 +1,43 @@
 -----
 title:  C) Losses With Other Fluids
 tabtitle: Frictional Loss Calculator | HI Data Tool 
-date: July 19th, 2024
+date: December 11th, 2026
 description: Use the pipe frictional head loss calculator to determine the head loss for all liquids types and viscosity.
 -----
-
-## Losses With Other Fluids
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://datatool.pumps.org/fluid-flow-iii/fr-loss-others"
+  },
+  "headline": "Calculation of Frictional Losses for Other Fluids",
+  "author": {
+    "@type": "Organization",
+    "@id": "https://www.pumps.org/#/schema/Organization",
+    "name": "Hydraulic Institute",
+    "url": "https://www.pumps.org/",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://www.pumps.org/wp-content/themes/hydraulic-institute/images/logo.svg"
+    }
+  },  
+  "publisher": {
+    "@type": "Organization",
+    "@id": "https://www.pumps.org/#/schema/Organization",
+    "name": "Hydraulic Institute",
+    "url": "https://www.pumps.org/",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://www.pumps.org/wp-content/themes/hydraulic-institute/images/logo.svg"
+    }
+  },
+  "datePublished": "2024-07-09",
+  "dateModified": "2026-12-09"
+}
+</script>
+# Losses With Other Fluids
 
 ### Calculation of Frictional Losses for Other Fluids
 
@@ -22,7 +54,7 @@ No allowance has been made for abnormal conditions of interior surface or instal
 =^=
 title: NPSHA and Total Head Calculations – On-Demand Training 
 description: Learn methods to calculate pump Total Head, Bowl Assembly Head, and Net Positive Suction Head Available, including detailed calculation examples. 
-image: https://www.pumps.org/wp-content/uploads/2022/02/On-Demand-for-EDL-1-e1645114699527.png
+image: /images/On-Demand-for-EDL.png
 url: https://training.pumps.org/products/net-positive-suction-head-npsha-total-head-calculations-on-demand-training
 price: 199.00
 hide_price: true
