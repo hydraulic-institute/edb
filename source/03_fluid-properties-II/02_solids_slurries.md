@@ -144,12 +144,12 @@ Pump Performance Derated
 =atag=
 The performance of a centrifugal pump on slurries will differ from the performance on water, which is the basis of most published curves. Head (H) and rate of flow (Q) will normally decrease as the solids size and concentration increase. Power (P) may increase and starting torque may also be affected. <a href="https://www.pumps.org/what-we-do/standards/?pumps-search-product=9.6.7&hi-order=asc&hi-order-by=name" target="_blank">ANSI/HI 9.6.7</a> gives an outline for performance corrections for homogeneous, Newtonian flow. <a href="https://www.pumps.org/product/ansi-hi-12-1-12-6-rotodynamic-centrifugal-slurry-pumps-for-nomenclature-definitions-application-and-operation/" target="_blank">ANSI/HI 12.1-12.6</a> gives additional details on performance corrections for industrial slurry applications.
 
-<a id="fig2b1"/>
+<a id="fig2b1"></a>
 ### What are Hardness Values for Ores and Minerals?
 ![Comparative hardness chart for common ore minerals and metals using Mohs and Knoop hardness scales. The chart helps users compare particle hardness with pump material hardness when assessing abrasive wear and selecting materials of construction.](./images/IIB-4.png#center "")
 <div class="figure-label">Fig. 2.B.1 Approximate Comparison of Hardness Values of Common Ores and Minerals [1] </div>
 
-<a id="fig2b2"/>
+<a id="fig2b2"></a>
 ### How are Solids Classified by Particle Size?
 ![The figure presents various solids classifications of boulders, cobbles, gravel, sand, silt and clay; including their measurements in millimeters, inches, U.S. Standard Mesh size, Tyler Mesh. Size ranges from 630 millimeters (24.8 inches) for large boulders down to less than 0.002 millimeters (less than 0.00008 inches). Footnotes provide reference to Tyler mesh designations being approximate equivalents to the ASTM E11 US standard mesh values, and solids classification are according to ISO 14688.](./images/solidsclassifiedbyparticlesize.png#center "")
 <div class="figure-label">Fig. 2.B.2 Sieve Mesh Equivalents and Solids Classification</div>
