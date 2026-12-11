@@ -1,0 +1,70 @@
+# Hydraulic Institute Data Tool BETA
+
+> The Hydraulic Institute Data Tool is a comprehensive technical resource for pump systems, providing definitions, resources, references, pump and system fundamental knowledge, interactive pump system demonstrators, fluid property data, fluid flow equations, and easy to use pump system calculators. 
+
+Base URL: https://datatool-beta.pumps.org/llms/
+
+Published by the Hydraulic Institute, the global authority on pumps and systems, and edited by a committee of subject-matter experts, the Data Tool is a vital resource for anyone working with pumps or pumping systems.
+
+Note: While pages are formatted in Markdown, many equations found within the Data Tool are written in LaTeX formatting.
+
+## Definitions & Resources
+
+- [Welcome & Introduction](00_introduction-definitions-references/01_home.md)
+- [Acronyms & Definitions](00_introduction-definitions-references/02_table-of-definitions.md): Acronyms and defintions for centrifugal, mixed flow, axial flow, rotary and reciprocating pumps, and pump system terms that are used within the HI Data Tool.
+- [Pump Types](00_introduction-definitions-references/03_pump-types.md): Lists pump types as defined by Hydraulic Institute standards.
+- [References](00_introduction-definitions-references/04_references.md): Lists referenced standards and other material, including standards from HI and other organizations.
+- [Additional Resources](00_introduction-definitions-references/05_additional-resources.md): A collection of external resources of interest to users of the Data Tool.
+
+## Pump Fundamentals
+
+- [System Curves](01_pump-fundamentals/01_sys-curves.md): How to calculate the pump system curve.
+- [Pump Curves](01_pump-fundamentals/02_pump-curves.md)
+- [Combined Pump & System Curves](01_pump-fundamentals/03_combined.md ): How to determine the pump system operating point.
+- [Pump Principles](01_pump-fundamentals/04_pump-principles.md): Pump operating principles, including specific speed, attainable efficiency, and cavitation
+- [Submergence](01_pump-fundamentals/05_submergence.md): Minimum submergence required for reliable pump operation.
+
+## Fluid Properties
+
+- [Water](02_fluid-properties-II/01_water-properties.md):  Tables and graphs of water saturation properties as a function of temperature.
+- [Solids and Slurries](02_fluid-properties-II/02_solids_slurries.md): Details methods to calculate specific gravity by concentration of solids, provides hardness values of common solids, and presents the class of pump appropriate for slurry types.
+- [Viscosity](02_fluid-properties-II/03_viscosity.md)
+- [Other Fluids](02_fluid-properties-II/04_other-fluids.md)
+
+## Fluid Flow
+
+- [Pipe Frictional Losses](03_fluid-flow-III/01_general.md): Calculating pipe friction losses with the Colebrook equation.
+- [Losses in Valves, Fittings, and Bends](03_fluid-flow-III/02_fr-loss-water.md)
+- [Losses With Other Fluids](03_fluid-flow-III/03_fr-loss-others.md)
+- [Losses in Nozzles](03_fluid-flow-III/04_fr-loss-nozzles.md)
+- [Losses With Paper Stock](03_fluid-flow-III/05_fr-loss-ps.md)
+
+## Pipe, Flange & Motor Dimensions
+
+Data in this section is not easy to represent in markdown, so links to the original HTML pages are provided.
+
+- [Steel Pipe](https://datatool-beta.pumps.org/piping-materials-iv/steel-pipe)
+- [Stainless Steel Pipe](https://datatool-beta.pumps.org/piping-materials-iv/stainlesssteel-pipe)
+- [Ductile Iron Pipe](https://datatool-beta.pumps.org/piping-materials-iv/iron-pipe)
+- [Non-Ferrous Pipe and Tube](https://datatool-beta.pumps.org/piping-materials-iv/nf-pipe)
+- [Plastic PVC Pipe](https://datatool-beta.pumps.org/piping-materials-iv/plastic-pvc-pipe)
+- [Flange Dimensions](https://datatool-beta.pumps.org/piping-materials-iv/flanges)
+- [Motor Dimensions](https://datatool-beta.pumps.org/piping-materials-iv/motor-frame-dimension-ref-tool): NEMA motor frame size and dimension reference.
+
+## Calculators
+
+Pages in this section are primarily web applications which rely on javascript and html, so markdown versions are not provided.
+
+- [Unit Conversions](https://datatool-beta.pumps.org/tools/unit-conversions)
+- [Kinematic & Dynamic Viscosity Conversion](https://datatool-beta.pumps.org/tools/viscosity)
+- [Pipe Friction Loss Calculator](https://datatool-beta.pumps.org/tools/frictional-losses)
+- [Line Shaft Bearing Loss Calculator](https://datatool-beta.pumps.org/tools/mechanical-friction-loss)
+- [Horizontal Tank Volume Calculator](https://datatool-beta.pumps.org/tools/horizontal-tank-vol-calc)
+- [Vertical Tank Volume Calculator](https://datatool-beta.pumps.org/tools/vertical-tank-vol-calc)
+- [Spherical Tank Volume Calculator](https://datatool-beta.pumps.org/tools/spherical-tank-vol-calc)
+- [Atmospheric Pressure Calculator](https://datatool-beta.pumps.org/tools/atmospheric-pressure-calc)
+
+## About the HI Data Tool
+
+- [Releases](09_about/01_updates.md)
+- [Members and Contributors](09_about/02_contributors.md)

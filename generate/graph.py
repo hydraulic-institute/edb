@@ -16,10 +16,21 @@ def build_content_graph(specials):
     graph = []
     meta = None
     sub_sections = []
+
+    def is_special_dir(path):
+        # Skip special dirs (e.g. llms, images) and any of their subdirectories.
+        # They are copied via make_specials / make_source_specials, not the content graph.
+        rel = os.path.relpath(path, rootDir)
+        if rel == os.curdir:
+            return False
+        parts = rel.split(os.sep)
+        return any(part in specials for part in parts)
+
     for dirName, subdirList, fileList in os.walk(rootDir):
         # Special folders are dealt with separately, they are not
         # part of the content graph.
-        if len([special for special in specials if dirName.endswith(special)]) > 0:
+        if is_special_dir(dirName):
+            subdirList[:] = []
             continue
 
         # don't process root,
@@ -28,7 +39,7 @@ def build_content_graph(specials):
             graph.append(meta)
 
             for sub in subdirList:
-                if len([special for special in specials if sub.endswith(special)]) > 0:
+                if sub in specials:
                     continue
                 print("---------------------")
                 print("Sub directory = [" + sub + "] in " + dirName)
