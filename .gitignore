@@ -16,6 +16,8 @@ __pycache__/
 # Distribution / packaging
 .Python
 build/
+build_updates/
+build_demo/
 build_prod/
 develop-eggs/
 dist/
