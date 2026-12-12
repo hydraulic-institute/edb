@@ -1,5 +1,6 @@
 import shutil
 import os
+import re
 import lesscpy
 import markdown
 import io
@@ -19,6 +20,7 @@ from shutil import copyfile
 from shutil import copytree
 from collections import namedtuple
 import pandas as pd
+from selenium.webdriver.common.by import By
 
 global chart_count
 chart_count = 0
@@ -33,7 +35,8 @@ global all_tables
 all_tables=[]
 
 BASE_DIR = os.path.split(os.path.realpath(__file__))[0]
-OUTPUT_DIR = os.path.join(BASE_DIR, "..", "./build")
+BASE_OUTPUT_DIR = os.path.join(BASE_DIR, "..", "./build")
+OUTPUT_DIR = BASE_OUTPUT_DIR
 TEMPLATE_DIR = os.path.join(BASE_DIR, "./templates/")
 STATICS_DIR = os.path.join(BASE_DIR, "./static")
 SOURCE_DIR = os.path.join(BASE_DIR, "..", "./source")
@@ -707,12 +710,12 @@ def process_chart_blocks_pdf(output_path, dir, markdown):
 
         options = webdriver.ChromeOptions()
         options.add_argument('headless')
-        browser = webdriver.Chrome(chrome_options=options)
+        browser = webdriver.Chrome(options=options)
         html_file = "file:///"+chart_file
         print(html_file)
         browser.get(html_file)
 
-        img = browser.find_element_by_id('vue').screenshot_as_png
+        img = browser.find_element(By.ID,'vue').screenshot_as_png
         browser.close()
 
         png_file = os.path.join(
@@ -781,23 +784,43 @@ def make_source_specials(source, dest):
         if os.path.isdir(src):
             copytree(src, dst)
 
-def make_root_specials(source_dir, production):
-    root_specials_dir = os.path.join(BASE_DIR,"..","./"+source_dir)
-    subfolders = [ f.path for f in os.scandir(root_specials_dir) if f.is_dir() ]
-    for folder in subfolders: 
+def root_special_variant(filename):
+    """Split 'name-variant' into (output_name, variant).
+
+    No '-variant' suffix means the file is production-only.
+    Examples: '_redirects' -> ('_redirects', None)
+              '_redirects-beta' -> ('_redirects', 'beta')
+    """
+    if '-' not in filename:
+        return filename, None
+    name, variant = filename.rsplit('-', 1)
+    if not name or not variant or not variant.replace('_', '').isalnum():
+        return filename, None
+    return name, variant
+
+
+def make_root_specials(source_dir, production, build_name=None):
+    # Named builds get files ending in -<build_name>; production gets unsuffixed files.
+    if build_name:
+        target_variant = build_name
+    elif production:
+        target_variant = None
+    else:
+        return
+
+    root_specials_dir = os.path.join(BASE_DIR, "..", "./" + source_dir)
+    subfolders = [f.path for f in os.scandir(root_specials_dir) if f.is_dir()]
+    for folder in subfolders:
         for special in os.listdir(folder):
             if special == '.DS_Store':
                 continue
-            if (production and '-beta' in special) or (not production and '-beta' not in special):
+            special_out, file_variant = root_special_variant(special)
+            if file_variant != target_variant:
                 continue
-            if not production:
-                special_out = special.replace('-beta', '')
-            else:
-                special_out = special
             copyfile(os.path.join(folder, special),
-                    os.path.join(OUTPUT_DIR, special_out))
-            print (f"Copying {folder}/{special} to {OUTPUT_DIR}")
-    
+                     os.path.join(OUTPUT_DIR, special_out))
+            print(f"Copying {folder}/{special} to {OUTPUT_DIR}/{special_out}")
+
 def write_content(graph, node, slug_override=None, path="."):
     # REFACTOR THIS INTO A RENDERING CLASS INSTANCE TO AVOID GLOBALS
     global options
@@ -921,9 +944,31 @@ def rewrite_image_urls(content, path="."):
     return content
 
 
+def rewrite_pdf_image_srcs(html, section_path="."):
+    """Point HTML img src values at files under build/ so pandoc can find them.
+
+    - /images/foo.png      -> ./build/images/foo.png
+    - ./images/foo.png     -> ./build/<section>/images/foo.png
+    Also strips trailing spaces and #fragments that break local file lookup.
+    """
+    def repl(match):
+        quote = match.group(1)
+        src = match.group(2).strip().split('#', 1)[0].strip()
+        if src.startswith('/images/'):
+            src = './build' + src
+        elif src.startswith('./images/'):
+            src = f'./build/{section_path}/images/{src[len("./images/"):]}'
+        elif src.startswith('images/'):
+            src = f'./build/{section_path}/images/{src[len("images/"):]}'
+        return f'src={quote}{src}{quote}'
+
+    return re.sub(r'''src=(['"])([^'"]*)\1''', repl, html)
+
+
 def write_markdown_content(graph, node, md_file, slug_override=None, path="."):
     # global options
-    print(f'Processing {node["name"]} at path {path}')
+    if "name" in node:
+        print(f'Processing {node["name"]} at path {path}')
 
     # The static resources still need to get copied... but where?  Carefuly
     # using a single directory, because naming conflicts could present an issue...
@@ -978,6 +1023,7 @@ def write_markdown_content(graph, node, md_file, slug_override=None, path="."):
     md_file.write("\n\n<h2>"+node['metadata']['title']+"</h2>\n\n<section>")
 
     html = markdown.markdown(content)
+    html = rewrite_pdf_image_srcs(html, path)
     # We want to downgrade all the headings in the actual section contents, because we already have h1, h2.
     html = html.replace("<h4>", "<h6>")
     html = html.replace("</h4>", "</h6>")
@@ -997,6 +1043,8 @@ def make_markdown_section(graph, section, md_file, parent=None):
     # os.makedirs(directory)
     md_file.write("\n\n<h1>"+section['metadata']['title']+"</h1>")
     for topic in sorted(section['children'], key=lambda x: x['sort']):
+        if topic['name'] == '.DS_Store':
+            continue
         if topic['directory']:
             print("Sub directories are currently unsupported.")
         else:
@@ -1011,7 +1059,7 @@ def pdf(graph):
     md_file = os.path.join(OUTPUT_DIR, 'edb.html')
 
     nodes = [node for node in graph if node['directory'] == False or node['sort'] == '00']
-    front_matter = None
+
     for node in nodes:
         so = None
         content_node = node
@@ -1024,24 +1072,29 @@ def pdf(graph):
                     break
         elif node['slug'] == 'home':
             so = 'index'
-        if so == 'index':
-            front_matter = content_node
-            front_matter['metadata']['title'] = "HI DATATOOL"
-            front_matter['children'] = []
 
-    with io.open(md_file, 'w', encoding='utf8') as f:
-        f.write('<!DOCTYPE html><html lang="en"><head></head><body>')
-        f.write("\n\n<h1>"+node['metadata']['title']+"</h1>")
-        write_markdown_content(graph, node, f,
-                               None, node['slug'])
-        for section in sorted([dir for dir in graph if dir['directory'] == True], key=lambda x: x['sort']):
-            make_markdown_section(graph, section, f)
-        f.write('</body></html>')
+        with io.open(md_file, 'w', encoding='utf8') as f:
+            f.write('<!DOCTYPE html><html lang="en"><head></head><body>')
+            f.write("\n\n<h1>"+node['metadata']['title']+"</h1>")
+            write_markdown_content(graph, content_node, f,
+                                None, node['slug'])
+            for section in sorted([dir for dir in graph if dir['directory'] == True], key=lambda x: x['sort']):
+                make_markdown_section(graph, section, f)
+            f.write('</body></html>')
 
     print("HTML file saved to " + md_file)
+    # TODO - having trouble with the math-italic Greek (𝜈 U+1D708); normalize to regular ν.
+    # TODO - also the ads are not rendering.  I'd suggest removing them.
+    # Times New Roman lacks math-italic Greek (𝜈 U+1D708); normalize to regular ν.
+    # with io.open(md_file, 'r', encoding='utf8') as f:
+    #     pdf_html = f.read()
+    # pdf_html = pdf_html.replace('\u1d708', '\u03bd')
+    # with io.open(md_file, 'w', encoding='utf8') as f:
+    #     f.write(pdf_html)
 
-    pdoc_args = ['--toc', '--chapters', '--latex-engine=xelatex',
-                 '-V', 'geometry:margin=1.5cm']  # '--template', 'template.latex', '--variable=subparagraph',
+    pdoc_args = ['--toc', '--top-level-division=chapter', '--pdf-engine=xelatex',
+                 '-V', 'geometry:margin=1.5cm',
+                 '-V', 'mainfont=Times New Roman']  # '--template', 'template.latex', '--variable=subparagraph',
     # print("Compiling markdown to HTML...")
     # output = pypandoc.convert_file(
     #    md_file, format='markdown_strict', to='html+markdown_in_html_blocks+raw_html', extra_args=pdoc_args, outputfile='edb.html')
@@ -1051,11 +1104,11 @@ def pdf(graph):
         md_file, format='html+tex_math_dollars', to='pdf', extra_args=pdoc_args, outputfile='./generate/static/edb.pdf')
 
 
-def html(graph, specials, ignores, rootspecials, production=False):
-    if production:
-        global OUTPUT_DIR
-        options.minified = ".min"
-        OUTPUT_DIR += '_prod'
+def html(graph, specials, ignores, rootspecials, production=False, build_name=None):
+    global OUTPUT_DIR
+    OUTPUT_DIR = BASE_OUTPUT_DIR
+
+    options.minified = ".min" if production else ""
     print('Base directory:      ', BASE_DIR)
     print('Output directory:    ', OUTPUT_DIR)
     print('Template directory:  ', TEMPLATE_DIR)
@@ -1064,7 +1117,7 @@ def html(graph, specials, ignores, rootspecials, production=False):
 
     clean()
     make_specials(specials, ignores)
-    make_root_specials(rootspecials, production)
+    make_root_specials(rootspecials, production, build_name)
     os.makedirs(os.path.join(OUTPUT_DIR, "charts"))
 
     make_root(graph)
@@ -1094,6 +1147,9 @@ def html(graph, specials, ignores, rootspecials, production=False):
         output = json.dumps([t._asdict() for t in haystack], indent=4)
         outfile.write(output)
 
+    if not production and not build_name:
+        return; # No sitemap or robots.txt needed for local development
+    
     sitemap = list()
     for section in [dir for dir in graph if dir['directory'] == True]:
         for topic in [child for child in section['children'] if child['is_topic']]:
@@ -1104,13 +1160,21 @@ def html(graph, specials, ignores, rootspecials, production=False):
             url['priority'] = '0.8'
             sitemap.append(url)
 
-    base_url = 'https://datatool.pumps.org'
+    if production:
+        domain = 'pumps.org'
+    else:
+        domain = 'netlify.app'
+    if build_name:
+        base_url = f'https://datatool-{build_name}.{domain}'
+    else:
+        base_url = f'https://datatool.{domain}'
+    
     xml = '<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'
     for s in sitemap:
         xml += f"<url><loc>{base_url}/{s['loc']}</loc><lastmod>{s['lastmod']}</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>"
     xml += "</urlset>"
 
-    robots = 'Sitemap: https://datatool.pumps.org/sitemap.xml '
+    robots = f'Sitemap: {base_url}/sitemap.xml '
 
     with io.open(os.path.join(OUTPUT_DIR, 'sitemap.xml'), 'w', encoding='utf8') as f:
         f.write(xml)

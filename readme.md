@@ -827,9 +827,9 @@ To Deploy:
 
 - Build the code for `Production` or `Beta`:
 
-  - `$> python beta.py`
+  - `$> python build-beta.py`
     - The code to deploy to `Netlify.com` will be generated and deposited in the `edb/build` folder.
-  - `$> python prod.py`
+  - `$> python build-prod.py`
     - The code to deploy to `Netlify.com` will be generated and deposited in the `edb/build_prod` folder.
   
 - Log onto `Netlify.com` with the appropriate Login and Password
@@ -841,20 +841,24 @@ To Deploy:
 - Your website will be deployed!
 
 # Website PDF Generation
+Make sure to run a normal build to generate the images in the build/ folder as the PDF generation will use the images in build/images to generate the PDF.
+
 Relies on `pandoc`
 
+(you might have to use `brew install ...` on a Mac)
 ```
-sudo apt-get install pandoc
+sudo apt-get install pandoc  (brew install --cask pandoc)
 sudo apt-get install texlive-fonts-recommended texlive-latex-recommended
 sudo apt-get install texlive-latex-extra
 sudo apt-get install texlive-xetex
+sudo apt-get install chromium-browser
+(brew install --cask basictex)
 ```
 
 ```
 python3 build-pdf
 ```
 
-sudo apt-get install chromium-browser
  
 # On Windows:
 ```

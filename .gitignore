@@ -17,6 +17,9 @@ __pycache__/
 .Python
 build/
 build_prod/
+build_demo/
+build_beta/
+build_updates/
 develop-eggs/
 dist/
 downloads/
@@ -129,3 +132,7 @@ dmypy.json
 
 # Pyre type checker
 .pyre/
+
+
+Phase2\ Updates\ -\ Ben/
+standalone/

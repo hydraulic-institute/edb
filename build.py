@@ -7,9 +7,9 @@ IGNORE_DIRS = ['table-data']
 ROOT_SPECIAL_DIRS = 'root_specials'
 
 
-def generate(production):
+def generate(production, build_name=None):
     content_graph = graph.build_content_graph(SPECIAL_DIRS)
-    output.html(content_graph, SPECIAL_DIRS, IGNORE_DIRS, ROOT_SPECIAL_DIRS, production)
+    output.html(content_graph, SPECIAL_DIRS, IGNORE_DIRS, ROOT_SPECIAL_DIRS, production, build_name)
     print("EDB generated successfully.")
 
 
