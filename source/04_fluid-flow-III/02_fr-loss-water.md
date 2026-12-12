@@ -42,7 +42,7 @@ where:
 ### Typical Resistance Coefficients for Inlet, Elbow, Tee and Bend Fittings [1]
 ![](./images/table-32a.png#center "")
 <div class="figure-label">Fig. 3.B.1a Typical Resistance Coefficients for Inlet, Elbow, Tee and Bend Fittings [1]</div>
-### Typical Resistance Coefficients for for Valves, Strainers, Coupling and Enlargement Fittings [2]
+### Typical Resistance Coefficients for Valves, Strainers, Coupling and Enlargement Fittings [2]
 ![](./images/table-32b.png#center "")
 <div class="figure-label">Fig. 3.B.1b Typical Resistance Coefficients for Valves, Strainers, Coupling and Enlargement Fittings [2]</div>
 
@@ -72,7 +72,7 @@ data: K-variation.csv
 =|=
 <div class="table-label">Tbl. 3.B.1 Approximate Range of Variation for K [4]</div>
 
-Cast iron flanged elbows and drainage-type elbows may be expected to approximate pipe bends. Values of the resistance coefficient (K) may be taken from Fig. 3.B.2. The solid line curvesin figure 3.B.2 are given by Reference 5 with the range of scatter of the test points as indicated. The broken line curves may be used as a guide to probable resistance coefficients for intermediate values of the relative roughness factor ε/D. A value of ε = 0.00085 feet (ε = 0.259 mm) will be satisfactory for uncoated cast iron and cast steel elbows.
+Cast iron flanged elbows and drainage-type elbows may be expected to approximate pipe bends. Values of the resistance coefficient (K) may be taken from Fig. 3.B.2. The solid line curves in figure 3.B.2 are given by Reference 5 with the range of scatter of the test points as indicated. The broken line curves may be used as a guide to probable resistance coefficients for intermediate values of the relative roughness factor ε/D. A value of ε = 0.00085 feet (ε = 0.259 mm) will be satisfactory for uncoated cast iron and cast steel elbows.
 
 ### Resistance Coefficients for 90 Degree Bends of Uniform Diameter [5]
 

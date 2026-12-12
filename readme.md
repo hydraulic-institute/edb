@@ -985,6 +985,14 @@ In order to implement the redirect from `edl.pumps.org` do `datatool.pumps.org`,
 
 The `_redirect*` files exist in `edb/root_specials/netlify`. One for production and one for beta.  The build process will copy the appropriate `_redirect` file and deposit in the root directory of the `build` directory.
 
+#### Beta Build Info Note
+Beta (and local non-production) builds can show a **Build info** box pinned to the bottom of the left navigation pane. Use this to describe what the current beta build contains for reviewers.
+
+- Edit the note in `edb/build_notes/beta.txt` before running the beta build.
+- The text is read at build time and injected into the generated HTML.
+- The box appears only on beta/local builds (`python beta.py`, `python serve.py`, etc.). Production builds (`python prod.py`) do not show it.
+- After changing `beta.txt`, rebuild so pages pick up the new note.
+
 Prepping for Deployment:
 
 - In your development environment, stash any local changes you have
@@ -1016,6 +1024,7 @@ To Deploy:
 - Build the code for `Production` or `Beta`:
   - `$> python beta.py`
     - The code to deploy to `Netlify.com` will be generated and deposited in the `edb/build` folder.
+    - Optional: update `edb/build_notes/beta.txt` first so the nav **Build info** box describes this beta drop.
   - `$> python prod.py`
     - The code to deploy to `Netlify.com` will be generated and deposited in the `edb/build_prod` folder.
 - Log onto `Netlify.com` with the appropriate Login and Password
