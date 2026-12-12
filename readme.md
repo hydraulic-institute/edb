@@ -806,7 +806,7 @@ In order to implement the redirect from `edl.pumps.org` do `datatool.pumps.org`,
 The `_redirect*` files exist in `edb/root_specials/netlify`. One for production and one for beta.  The build process will copy the appropriate `_redirect` file and deposit in the root directory of the `build` directory.
 
 #### Beta Build Info Note
-Beta (and local non-production) builds can show a **Build info** box pinned to the bottom of the left navigation pane. Use this to describe what the current beta build contains for reviewers.
+Beta (and local non-production) builds can show a **Build info** box in the left navigation pane, directly under the **About** menu section. Use this to describe what the current beta build contains for reviewers.
 
 - Edit the note in `edb/build_notes/beta.txt` before running the beta build.
 - The text is read at build time and injected into the generated HTML.
