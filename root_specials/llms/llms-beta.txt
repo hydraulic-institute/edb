@@ -1,8 +1,8 @@
-# Hydraulic Institute Data Tool BETA
+# Hydraulic Institute Data Tool UPDATES
 
 > The Hydraulic Institute Data Tool is a comprehensive technical resource for pump systems, providing definitions, resources, references, pump and system fundamental knowledge, interactive pump system demonstrators, fluid property data, fluid flow equations, and easy to use pump system calculators. 
 
-Base URL: https://datatool-beta.pumps.org/llms/
+Base URL: https://datatool-updates.netlify.app/llms/
 
 Published by the Hydraulic Institute, the global authority on pumps and systems, and edited by a committee of subject-matter experts, the Data Tool is a vital resource for anyone working with pumps or pumping systems.
 
@@ -43,26 +43,26 @@ Note: While pages are formatted in Markdown, many equations found within the Dat
 
 Data in this section is not easy to represent in markdown, so links to the original HTML pages are provided.
 
-- [Steel Pipe](https://datatool-beta.pumps.org/piping-materials-iv/steel-pipe)
-- [Stainless Steel Pipe](https://datatool-beta.pumps.org/piping-materials-iv/stainlesssteel-pipe)
-- [Ductile Iron Pipe](https://datatool-beta.pumps.org/piping-materials-iv/iron-pipe)
-- [Non-Ferrous Pipe and Tube](https://datatool-beta.pumps.org/piping-materials-iv/nf-pipe)
-- [Plastic PVC Pipe](https://datatool-beta.pumps.org/piping-materials-iv/plastic-pvc-pipe)
-- [Flange Dimensions](https://datatool-beta.pumps.org/piping-materials-iv/flanges)
-- [Motor Dimensions](https://datatool-beta.pumps.org/piping-materials-iv/motor-frame-dimension-ref-tool): NEMA motor frame size and dimension reference.
+- [Steel Pipe](https://datatool-updates.netlify.app/piping-materials-iv/steel-pipe)
+- [Stainless Steel Pipe](https://datatool-updates.netlify.app/piping-materials-iv/stainlesssteel-pipe)
+- [Ductile Iron Pipe](https://datatool-updates.netlify.app/piping-materials-iv/iron-pipe)
+- [Non-Ferrous Pipe and Tube](https://datatool-updates.netlify.app/piping-materials-iv/nf-pipe)
+- [Plastic PVC Pipe](https://datatool-updates.netlify.app/piping-materials-iv/plastic-pvc-pipe)
+- [Flange Dimensions](https://datatool-updates.netlify.app/piping-materials-iv/flanges)
+- [Motor Dimensions](https://datatool-updates.netlify.app/piping-materials-iv/motor-frame-dimension-ref-tool): NEMA motor frame size and dimension reference.
 
 ## Calculators
 
 Pages in this section are primarily web applications which rely on javascript and html, so markdown versions are not provided.
 
-- [Unit Conversions](https://datatool-beta.pumps.org/tools/unit-conversions)
-- [Kinematic & Dynamic Viscosity Conversion](https://datatool-beta.pumps.org/tools/viscosity)
-- [Pipe Friction Loss Calculator](https://datatool-beta.pumps.org/tools/frictional-losses)
-- [Line Shaft Bearing Loss Calculator](https://datatool-beta.pumps.org/tools/mechanical-friction-loss)
-- [Horizontal Tank Volume Calculator](https://datatool-beta.pumps.org/tools/horizontal-tank-vol-calc)
-- [Vertical Tank Volume Calculator](https://datatool-beta.pumps.org/tools/vertical-tank-vol-calc)
-- [Spherical Tank Volume Calculator](https://datatool-beta.pumps.org/tools/spherical-tank-vol-calc)
-- [Atmospheric Pressure Calculator](https://datatool-beta.pumps.org/tools/atmospheric-pressure-calc)
+- [Unit Conversions](https://datatool-updates.netlify.app/tools/unit-conversions)
+- [Kinematic & Dynamic Viscosity Conversion](https://datatool-updates.netlify.app/tools/viscosity)
+- [Pipe Friction Loss Calculator](https://datatool-updates.netlify.app/tools/frictional-losses)
+- [Line Shaft Bearing Loss Calculator](https://datatool-updates.netlify.app/tools/mechanical-friction-loss)
+- [Horizontal Tank Volume Calculator](https://datatool-updates.netlify.app/tools/horizontal-tank-vol-calc)
+- [Vertical Tank Volume Calculator](https://datatool-updates.netlify.app/tools/vertical-tank-vol-calc)
+- [Spherical Tank Volume Calculator](https://datatool-updates.netlify.app/tools/spherical-tank-vol-calc)
+- [Atmospheric Pressure Calculator](https://datatool-updates.netlify.app/tools/atmospheric-pressure-calc)
 
 ## About the HI Data Tool
 
