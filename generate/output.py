@@ -1190,12 +1190,11 @@ def html(graph, specials, ignores, rootspecials, production=False):
     else:
         options.minified = ""
         options.is_beta = True
+        version['type'] = 'BETA'
         options.build_note = load_beta_build_note()
         if options.build_note:
             print('Beta build note:     ', options.build_note.splitlines()[0])
         version['html'] += f":{version['git_hash']}"
-    else:
-        version['type'] = 'BETA'
         if len(version['git_branch']):
             version['html'] += f":{version['git_branch']}:{version['git_hash']}"
         version['html'] += f":<a href='{ version['git_repo'] }/commits/{version['git_branch']}' target='_blank' style='color:blue'>git</a>"

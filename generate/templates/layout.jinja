@@ -809,15 +809,17 @@
                                                 {% endfor %}
                                             </ul>
                                         {% endif %}
+                                        </li>
+                                    {% if options.is_beta and options.build_note and s['slug'] == 'about' %}
+                                    <li class="nav-build-footer-item mt-5">
+                                        <div class="nav-build-footer">
+                                            <p class="menu-label">Build info</p>
+                                            <p class="nav-build-note">{{ options.build_note }}</p>
+                                        </div>
                                     </li>
+                                    {% endif %}
                                 {% endfor %}
-                            </ul>
-                            {% if options.is_beta and options.build_note %}
-                            <div class="nav-build-footer">
-                                <p class="menu-label">Build info</p>
-                                <p class="nav-build-note">{{ options.build_note }}</p>
-                            </div>
-                            {% endif %}
+                                </ul>
                         </aside>
                     </div>
                 </div>
@@ -956,15 +958,15 @@
                                     </div>
                                 </div>
                             </div>
-                            {% endfor %}
+                            {% if options.is_beta and options.build_note and s['slug'] == 'about' %}
+                            <div class="nav-build-footer">
+                                <p class="menu-label">Build info</p>
+                                <p class="nav-build-note">{{ options.build_note }}</p>
+                            </div>
+                            {% endif %}
+                        {% endfor %}
                         </div>
                     </ul>
-                    {% if options.is_beta and options.build_note %}
-                    <div class="nav-build-footer">
-                        <p class="menu-label">Build info</p>
-                        <p class="nav-build-note">{{ options.build_note }}</p>
-                    </div>
-                    {% endif %}
                 </aside>
             </div>
           </div>
